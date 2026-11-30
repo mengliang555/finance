@@ -1,0 +1,992 @@
+{
+  "generated_at": "2026-11-30T17:31:13.619042+08:00",
+  "industry_news": {
+    "provider": "google-news-rss",
+    "source": "Google 新闻 RSS: 港股、A股、半导体（yfinance 无结果，已回退）",
+    "items": [
+      {
+        "title": "【11.30 ETF综述】半导体与机器人共舞，科创50年线转涨，11月放量收阳！ - Jiemian.com",
+        "publisher": "Jiemian.com",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5odHBWbHB6Mmxia1Q4SGpRcDZBczJBQVJmVG1jX3hpWjcwSFVUN3dTM09lTUpiVm1rdnZlSzBVc3FBRUdVUk1wMDZ5UEpiaUlHMEFQa25nNHQ?oc=5",
+        "published_at": "2026-11-30T17:25:23+08:00",
+        "published_display": "2026-11-30 17:25",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "中微公司联合澜起科技创立私募 聚焦半导体领域投资 - 中华网",
+        "publisher": "中华网",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLcTBMOE1wMWVtdGV5eGVtQUFmc3FuVEh5dndjVm9yWHhacFRTbDdpSk1TZ0xmVXhFZ1d2SnFyNTFqdG51Vm9KZE5LS3p3VnNYdEpiVzViZ3JlNWstMHhSMS1uOG9VczJBNzJKUzVoNlc?oc=5",
+        "published_at": "2026-11-30T17:11:34+08:00",
+        "published_display": "2026-11-30 17:11",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "Binance上线港股交易，支持逾1000只港股及ETF，HK bStocks同步上线 - BlockBeats",
+        "publisher": "BlockBeats",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CNlBGR0RqcVhSUElCcElFOVMwX0V4NkNrVi1ibjh1TjA1VG5fUkh0RkhYcFJWNlJrVk5qa3ZtaDZIY3ktLVNhRzhfQUpGVkJIcmdwblhn?oc=5",
+        "published_at": "2026-11-30T17:08:18+08:00",
+        "published_display": "2026-11-30 17:08",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "工业机器人港股翼菲科技将人形机器人交由全资子公司独立运营 - Sohu",
+        "publisher": "Sohu",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQlN1Rmc5ZXA0M0dnb3p3TFNXV1cwaUdXWVd5ZjBVTURfWW40VHFPdmRyRThlMHJweXVZUVpJcjNJN2hubjllaW96b0d3UlFZRm14c0xOUGg0STVwRVFBd1Nwb1VDVk9OdmJuOVhGM0YwVm1ENG1KQUZQaDVMSzBpSDVPQUJDZnczVURN?oc=5",
+        "published_at": "2026-11-30T17:08:15+08:00",
+        "published_display": "2026-11-30 17:08",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "拟10.76亿切入半导体存储，这家连亏五年的公司能盈利吗？_公司新闻 - 证券之星",
+        "publisher": "证券之星",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJaEcwMWYwcm4zeG5KLThrU255MHVzUEFSc0w2TG1QeFJ5OVJaSlFnWl9EeDV2cXI2ZlcyU3NTNXc3MkE3UWFOQUhhN19hbXJwS2VRSzVxa3BZZlVlUXlKdDd3?oc=5",
+        "published_at": "2026-11-30T17:07:16+08:00",
+        "published_display": "2026-11-30 17:07",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "港股收评：三大指数齐涨，半导体、人形机器人概念大涨 - 格隆汇",
+        "publisher": "格隆汇",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KNE9Ed0tnQktwMVk2THR0TkYxMURXQi1BMmhWMlppLVlnWDNXbUxWYlVMTkFkOFd3Yk50eC1STWVHWFZzSy1WRC1keGRmb00?oc=5",
+        "published_at": "2026-11-30T17:05:07+08:00",
+        "published_display": "2026-11-30 17:05",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "港股收评：三大指数齐涨，半导体、人形机器人概念大涨 - 手机搜狐网",
+        "publisher": "手机搜狐网",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObnJfS0RFcUZIa3RkWVVMWVRScEljcFNIVEN5ZmNiTHlnSUpBdWxoeEJEV0FfYW5kVzlmb3RxUEhmS1VraUpkRmhucldiNm04M19WaXU2aGZDUzM5OWlaeG9CMzVLQVU1NlY1enZRZzhDaTVveWVDLWNBbnZ0Vm9CM2NSUzloWFVC?oc=5",
+        "published_at": "2026-11-30T16:58:00+08:00",
+        "published_display": "2026-11-30 16:58",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "【港股收评】三大指数齐上扬！AI硬件、机器人概念涨势强劲 - 手机搜狐网",
+        "publisher": "手机搜狐网",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONlNVQlh2X1VCSk1QNXRqVk5FOVlMSkZFQWZhX1VVRzZIYkxzdmpIQnRNd0kxME9fTHc4c0JTVXk1RVdyUFdINThSejlFeHdsV0FqempXaTNudW1Bc0o0blNJZXZQTm1LLWIxVjFKaTRIX1ZMUmthN29nQkJUMXJSUEpOSlZid3B0?oc=5",
+        "published_at": "2026-11-30T16:48:13+08:00",
+        "published_display": "2026-11-30 16:48",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      }
+    ],
+    "error": null,
+    "window": {
+      "start": "2026-11-30 16:00:00 CST",
+      "end": "2026-11-30 17:31:13 CST"
+    }
+  },
+  "results": [
+    {
+      "company_id": "xiaomi",
+      "company_name": "小米集团",
+      "ticker": "1810.HK",
+      "market": "港股",
+      "industry": "消费电子/智能硬件",
+      "analysis_focus": [
+        "智能手机",
+        "IoT",
+        "汽车业务",
+        "海外市场"
+      ],
+      "analysis_date": "2026-11-30",
+      "analysis_time": "2026-11-30 17:31:13 CST",
+      "news_window": {
+        "start": "2026-11-30 16:00:00 CST",
+        "end": "2026-11-30 17:31:13 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-11-17",
+          "open": 29.079999923706055,
+          "high": 30.520000457763672,
+          "low": 28.459999084472656,
+          "close": 29.700000762939453,
+          "volume": 166780913
+        },
+        {
+          "date": "2026-11-18",
+          "open": 29.920000076293945,
+          "high": 30.100000381469727,
+          "low": 29.420000076293945,
+          "close": 29.65999984741211,
+          "volume": 100207665
+        },
+        {
+          "date": "2026-11-19",
+          "open": 29.0,
+          "high": 29.139999389648438,
+          "low": 28.260000228881836,
+          "close": 28.520000457763672,
+          "volume": 134914060
+        },
+        {
+          "date": "2026-11-20",
+          "open": 28.200000762939453,
+          "high": 28.299999237060547,
+          "low": 27.399999618530273,
+          "close": 27.639999389648438,
+          "volume": 157739608
+        },
+        {
+          "date": "2026-11-23",
+          "open": 27.15999984741211,
+          "high": 27.700000762939453,
+          "low": 26.799999237060547,
+          "close": 27.520000457763672,
+          "volume": 132508409
+        },
+        {
+          "date": "2026-11-24",
+          "open": 27.520000457763672,
+          "high": 27.84000015258789,
+          "low": 25.899999618530273,
+          "close": 26.5,
+          "volume": 232838214
+        },
+        {
+          "date": "2026-11-25",
+          "open": 26.860000610351562,
+          "high": 28.65999984741211,
+          "low": 26.459999084472656,
+          "close": 26.559999465942383,
+          "volume": 247095958
+        },
+        {
+          "date": "2026-11-26",
+          "open": 27.200000762939453,
+          "high": 27.719999313354492,
+          "low": 26.579999923706055,
+          "close": 26.600000381469727,
+          "volume": 127000381
+        },
+        {
+          "date": "2026-11-27",
+          "open": 26.299999237060547,
+          "high": 27.84000015258789,
+          "low": 26.239999771118164,
+          "close": 27.799999237060547,
+          "volume": 181971325
+        },
+        {
+          "date": "2026-11-30",
+          "open": 27.68000030517578,
+          "high": 27.700000762939453,
+          "low": 25.959999084472656,
+          "close": 26.719999313354492,
+          "volume": 287110512
+        }
+      ],
+      "price": {
+        "current": 26.72,
+        "previous": 27.8,
+        "change": -1.08,
+        "change_pct": -3.88,
+        "trend": "下跌"
+      },
+      "previous_session": {
+        "date": "2026-11-30",
+        "close": 26.72,
+        "previous_close": 27.8,
+        "change": -1.08,
+        "change_pct": -3.88,
+        "volume": 287110512
+      },
+      "fundamentals": {
+        "market_cap": 687270068224,
+        "pe_ratio": 20.242422,
+        "pb_ratio": 2.1674376,
+        "dividend_yield": 0.0,
+        "beta": 0.662,
+        "volume": 287110512,
+        "avg_volume": 146713061,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 小米集团（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "恒指升207点中国人寿涨半成小米逆市挫近4%｜即时新闻｜产经｜on.cc东网 - on.cc東網",
+            "publisher": "on.cc東網",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeDFWT3JvTFV4bDUzeE9mWUZiN1o2ZmRLSnlVU1RXODFoU3ZxdzhtYk1fLUd3Z09CanNDaC1JeUI4Uks2WG5UbDFvTVppaTBkaGpRT3JpYjdxY1JieVVWQmR1aFBwMnRXUlFhdmd1THJXWDFTUTNKMExKY2FyeE5WMmFhYTUteFRFRzIwWmFMZ1EzbkpDNXp2c0V4b0pFdTJ3?oc=5",
+            "published_at": "2026-11-30T17:03:06+08:00",
+            "published_display": "2026-11-30 17:03",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米自建5C 超充桩曝光，线缆纤细指向液冷方案|小米|5C 充电桩|超充_新浪新闻 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RU3NTOVhDZURMeHJHN2djbjlOXzZaYXIzMEIzQU1JcXc3UTZsQmZYc1hzelpoVzdSVUk0bFU4N3dvYU9MQTRBbVllelAzamhMV2ZUckZLRTVJcmJMcEJjdXJzZw?oc=5",
+            "published_at": "2026-11-30T16:56:00+08:00",
+            "published_display": "2026-11-30 16:56",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米自建5C 充电桩曝光，时间点匹配保有量|小米|5C 充电桩_新浪新闻 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yRjN3NmJOeWppbDZKWGwxaUZHLWlyUUp0c1l5aUdQUW1pSXhuSXU3NHRMMlcxUm01LXQ3c0hTR2lfOXl3VU9LeVIxZVZ5am1PV2loTFNxazR1XzhuTFVNMHlqZw?oc=5",
+            "published_at": "2026-11-30T16:33:00+08:00",
+            "published_display": "2026-11-30 16:33",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 港股、A股、半导体（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "【11.30 ETF综述】半导体与机器人共舞，科创50年线转涨，11月放量收阳！ - Jiemian.com",
+            "publisher": "Jiemian.com",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5odHBWbHB6Mmxia1Q4SGpRcDZBczJBQVJmVG1jX3hpWjcwSFVUN3dTM09lTUpiVm1rdnZlSzBVc3FBRUdVUk1wMDZ5UEpiaUlHMEFQa25nNHQ?oc=5",
+            "published_at": "2026-11-30T17:25:23+08:00",
+            "published_display": "2026-11-30 17:25",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "中微公司联合澜起科技创立私募 聚焦半导体领域投资 - 中华网",
+            "publisher": "中华网",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLcTBMOE1wMWVtdGV5eGVtQUFmc3FuVEh5dndjVm9yWHhacFRTbDdpSk1TZ0xmVXhFZ1d2SnFyNTFqdG51Vm9KZE5LS3p3VnNYdEpiVzViZ3JlNWstMHhSMS1uOG9VczJBNzJKUzVoNlc?oc=5",
+            "published_at": "2026-11-30T17:11:34+08:00",
+            "published_display": "2026-11-30 17:11",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "Binance上线港股交易，支持逾1000只港股及ETF，HK bStocks同步上线 - BlockBeats",
+            "publisher": "BlockBeats",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CNlBGR0RqcVhSUElCcElFOVMwX0V4NkNrVi1ibjh1TjA1VG5fUkh0RkhYcFJWNlJrVk5qa3ZtaDZIY3ktLVNhRzhfQUpGVkJIcmdwblhn?oc=5",
+            "published_at": "2026-11-30T17:08:18+08:00",
+            "published_display": "2026-11-30 17:08",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "工业机器人港股翼菲科技将人形机器人交由全资子公司独立运营 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQlN1Rmc5ZXA0M0dnb3p3TFNXV1cwaUdXWVd5ZjBVTURfWW40VHFPdmRyRThlMHJweXVZUVpJcjNJN2hubjllaW96b0d3UlFZRm14c0xOUGg0STVwRVFBd1Nwb1VDVk9OdmJuOVhGM0YwVm1ENG1KQUZQaDVMSzBpSDVPQUJDZnczVURN?oc=5",
+            "published_at": "2026-11-30T17:08:15+08:00",
+            "published_display": "2026-11-30 17:08",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "拟10.76亿切入半导体存储，这家连亏五年的公司能盈利吗？_公司新闻 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJaEcwMWYwcm4zeG5KLThrU255MHVzUEFSc0w2TG1QeFJ5OVJaSlFnWl9EeDV2cXI2ZlcyU3NTNXc3MkE3UWFOQUhhN19hbXJwS2VRSzVxa3BZZlVlUXlKdDd3?oc=5",
+            "published_at": "2026-11-30T17:07:16+08:00",
+            "published_display": "2026-11-30 17:07",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "港股收评：三大指数齐涨，半导体、人形机器人概念大涨 - 格隆汇",
+            "publisher": "格隆汇",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KNE9Ed0tnQktwMVk2THR0TkYxMURXQi1BMmhWMlppLVlnWDNXbUxWYlVMTkFkOFd3Yk50eC1STWVHWFZzSy1WRC1keGRmb00?oc=5",
+            "published_at": "2026-11-30T17:05:07+08:00",
+            "published_display": "2026-11-30 17:05",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "港股收评：三大指数齐涨，半导体、人形机器人概念大涨 - 手机搜狐网",
+            "publisher": "手机搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObnJfS0RFcUZIa3RkWVVMWVRScEljcFNIVEN5ZmNiTHlnSUpBdWxoeEJEV0FfYW5kVzlmb3RxUEhmS1VraUpkRmhucldiNm04M19WaXU2aGZDUzM5OWlaeG9CMzVLQVU1NlY1enZRZzhDaTVveWVDLWNBbnZ0Vm9CM2NSUzloWFVC?oc=5",
+            "published_at": "2026-11-30T16:58:00+08:00",
+            "published_display": "2026-11-30 16:58",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "【港股收评】三大指数齐上扬！AI硬件、机器人概念涨势强劲 - 手机搜狐网",
+            "publisher": "手机搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONlNVQlh2X1VCSk1QNXRqVk5FOVlMSkZFQWZhX1VVRzZIYkxzdmpIQnRNd0kxME9fTHc4c0JTVXk1RVdyUFdINThSejlFeHdsV0FqempXaTNudW1Bc0o0blNJZXZQTm1LLWIxVjFKaTRIX1ZMUmthN29nQkJUMXJSUEpOSlZid3B0?oc=5",
+            "published_at": "2026-11-30T16:48:13+08:00",
+            "published_display": "2026-11-30 16:48",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-11-30 16:00:00 CST",
+          "end": "2026-11-30 17:31:13 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘跌幅 3.88%，短线承压",
+        "窗口期内抓取到 3 条公司消息，需评估事件影响",
+        "窗口期内抓取到 8 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "meituan",
+      "company_name": "美团",
+      "ticker": "3690.HK",
+      "market": "港股",
+      "industry": "本地生活服务",
+      "analysis_focus": [
+        "外卖业务",
+        "到店服务",
+        "酒店旅游",
+        "新业务"
+      ],
+      "analysis_date": "2026-11-30",
+      "analysis_time": "2026-11-30 17:31:13 CST",
+      "news_window": {
+        "start": "2026-11-30 16:00:00 CST",
+        "end": "2026-11-30 17:31:13 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-11-17",
+          "open": 71.0,
+          "high": 71.8499984741211,
+          "low": 69.25,
+          "close": 70.5,
+          "volume": 29653449
+        },
+        {
+          "date": "2026-11-18",
+          "open": 70.5,
+          "high": 72.94999694824219,
+          "low": 69.8499984741211,
+          "close": 70.1500015258789,
+          "volume": 31806940
+        },
+        {
+          "date": "2026-11-19",
+          "open": 69.55000305175781,
+          "high": 69.55000305175781,
+          "low": 66.9000015258789,
+          "close": 67.55000305175781,
+          "volume": 43469374
+        },
+        {
+          "date": "2026-11-20",
+          "open": 66.5999984741211,
+          "high": 67.80000305175781,
+          "low": 66.0999984741211,
+          "close": 66.5,
+          "volume": 42500195
+        },
+        {
+          "date": "2026-11-23",
+          "open": 65.94999694824219,
+          "high": 67.05000305175781,
+          "low": 63.0,
+          "close": 66.4000015258789,
+          "volume": 67897948
+        },
+        {
+          "date": "2026-11-24",
+          "open": 67.0,
+          "high": 68.19999694824219,
+          "low": 63.849998474121094,
+          "close": 64.19999694824219,
+          "volume": 42339005
+        },
+        {
+          "date": "2026-11-25",
+          "open": 63.79999923706055,
+          "high": 66.25,
+          "low": 61.04999923706055,
+          "close": 61.45000076293945,
+          "volume": 80397323
+        },
+        {
+          "date": "2026-11-26",
+          "open": 63.150001525878906,
+          "high": 64.9000015258789,
+          "low": 62.650001525878906,
+          "close": 62.70000076293945,
+          "volume": 57115727
+        },
+        {
+          "date": "2026-11-27",
+          "open": 63.0,
+          "high": 68.55000305175781,
+          "low": 62.849998474121094,
+          "close": 67.8499984741211,
+          "volume": 59995795
+        },
+        {
+          "date": "2026-11-30",
+          "open": 69.5,
+          "high": 69.9000015258789,
+          "low": 67.44999694824219,
+          "close": 69.05000305175781,
+          "volume": 101071885
+        }
+      ],
+      "price": {
+        "current": 69.05,
+        "previous": 67.85,
+        "change": 1.2,
+        "change_pct": 1.77,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-11-30",
+        "close": 69.05,
+        "previous_close": 67.85,
+        "change": 1.2,
+        "change_pct": 1.77,
+        "volume": 101071885
+      },
+      "fundamentals": {
+        "market_cap": 426165633024,
+        "pe_ratio": null,
+        "pb_ratio": 2.3766253,
+        "dividend_yield": 0.0,
+        "beta": 0.185,
+        "volume": 101071885,
+        "avg_volume": 33755494,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 美团（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "外卖员终于不用“超速”换“准时”了！美团取消超时扣款-证券之星 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yS2NaNnAwRm5FXzAwWmkxZVVqeDgtVzJWVUdJNjAtNi1UWHhfZWRHRGVtMkFSajI3OXpNTF9senM0X29mVUtTTmVXQndERFFyRWNjQkdSQVU0OHZLTFE?oc=5",
+            "published_at": "2026-11-30T17:18:12+08:00",
+            "published_display": "2026-11-30 17:18",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "外卖员终于不用“超速”换“准时”了！美团取消超时扣款 - 网易新闻客户端",
+            "publisher": "网易新闻客户端",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzTnROV0hGTkZ5ZUR2THljd1hoR1lIb0V2S0xtSnJuNXNvZ3F5MmZGV3lEZ3Bkb2NHZTh5aDVsYURqTk92UWxYaVNqXzZRNXNtRkROWUJTODlmWGZH?oc=5",
+            "published_at": "2026-11-30T17:17:00+08:00",
+            "published_display": "2026-11-30 17:17",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "零售日报：美团Q3扭亏为盈食杂零售与AI接棒长期增长- 栏目 - 亿邦动力",
+            "publisher": "亿邦动力",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKVzdZTWhhYUJaZGxsOXVCSElLYVFtc0lEbGFmRXVNd19xZWxtNlhUM3p0NTBoUGdFeXRzQ3pramNlUktmeEFfM0hhN0dkNHJTYU44SkdB?oc=5",
+            "published_at": "2026-11-30T17:02:40+08:00",
+            "published_display": "2026-11-30 17:02",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团Q3营收增长21.6%，强劲动力从何而来？ - 手机搜狐网",
+            "publisher": "手机搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb1lOQ21tTnBUNTN1dFU5bFMtWjNvaU9xNkh0OW93WHlpYUR3VVU3Qnd4ZUROQ3M0N2pFVXFvWlRsTjJnbXZkS3JHNkNCLTVQYTZjR2taREZjUFhWSDdMZG9WUzREaElfM2Vhc1k4aWJRM3otUUtMTFNUYVhweHd4TmwyWUdhTXV6UW95Qg?oc=5",
+            "published_at": "2026-11-30T16:37:34+08:00",
+            "published_display": "2026-11-30 16:37",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "厉害了！南宁明壹智颜成为广西唯一连续两年上榜北极星医美榜的机构 - 中华网",
+            "publisher": "中华网",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXaHFFal82QVR4NDZmMXNpbWJ2eDB0RG5LOGNJS1J2akQ2Z3lfRGJ3dzg1Y1F1b1NWdGNjYjA3Q3drQ200cHNJUVNaUE84ZDRKdDRFRDRvOVpuSjY3Z2dZdC15ZFljZDFQZnNEdHln?oc=5",
+            "published_at": "2026-11-30T16:31:42+08:00",
+            "published_display": "2026-11-30 16:31",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团 淘宝闪购宣布全面取消骑手超时扣款 “数字监工”走向“算法向善” - 潮新闻客户端",
+            "publisher": "潮新闻客户端",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1YlBXNHI0VEtrYVY2RzNEQ09mODRjYmkyZG5ONFJDckFlbkhpTFNGWmxuV0NzaEdHV1NDRHQ4a0ZwOHNiREZ0SGJ1NFFLN0ZQNHZ5MUxURUlQakp1T2JpeXItbnREaUxqREtoVGRKc3dQNDQ?oc=5",
+            "published_at": "2026-11-30T16:04:05+08:00",
+            "published_display": "2026-11-30 16:04",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "里昂：维持美团-W(03690)“跑赢大市”评级目标价115港元_市场分析 - 中金在线",
+            "publisher": "中金在线",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUM1JIVW14NDBWOGRxRHd2RFFZNmFGSVY5X1hYT2VmUDFyUGpBLTJaaThxaVhUZmc4Nm0xN09UNk9xWkRRVjRwVGxWS05kbDNTNVVWV0FqRFJ5Zm9Zay11cW8xYXo1S3ZSaFVjQ055Yw?oc=5",
+            "published_at": "2026-11-30T16:03:15+08:00",
+            "published_display": "2026-11-30 16:03",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 港股、A股、半导体（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "【11.30 ETF综述】半导体与机器人共舞，科创50年线转涨，11月放量收阳！ - Jiemian.com",
+            "publisher": "Jiemian.com",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5odHBWbHB6Mmxia1Q4SGpRcDZBczJBQVJmVG1jX3hpWjcwSFVUN3dTM09lTUpiVm1rdnZlSzBVc3FBRUdVUk1wMDZ5UEpiaUlHMEFQa25nNHQ?oc=5",
+            "published_at": "2026-11-30T17:25:23+08:00",
+            "published_display": "2026-11-30 17:25",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "中微公司联合澜起科技创立私募 聚焦半导体领域投资 - 中华网",
+            "publisher": "中华网",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLcTBMOE1wMWVtdGV5eGVtQUFmc3FuVEh5dndjVm9yWHhacFRTbDdpSk1TZ0xmVXhFZ1d2SnFyNTFqdG51Vm9KZE5LS3p3VnNYdEpiVzViZ3JlNWstMHhSMS1uOG9VczJBNzJKUzVoNlc?oc=5",
+            "published_at": "2026-11-30T17:11:34+08:00",
+            "published_display": "2026-11-30 17:11",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "Binance上线港股交易，支持逾1000只港股及ETF，HK bStocks同步上线 - BlockBeats",
+            "publisher": "BlockBeats",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CNlBGR0RqcVhSUElCcElFOVMwX0V4NkNrVi1ibjh1TjA1VG5fUkh0RkhYcFJWNlJrVk5qa3ZtaDZIY3ktLVNhRzhfQUpGVkJIcmdwblhn?oc=5",
+            "published_at": "2026-11-30T17:08:18+08:00",
+            "published_display": "2026-11-30 17:08",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "工业机器人港股翼菲科技将人形机器人交由全资子公司独立运营 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQlN1Rmc5ZXA0M0dnb3p3TFNXV1cwaUdXWVd5ZjBVTURfWW40VHFPdmRyRThlMHJweXVZUVpJcjNJN2hubjllaW96b0d3UlFZRm14c0xOUGg0STVwRVFBd1Nwb1VDVk9OdmJuOVhGM0YwVm1ENG1KQUZQaDVMSzBpSDVPQUJDZnczVURN?oc=5",
+            "published_at": "2026-11-30T17:08:15+08:00",
+            "published_display": "2026-11-30 17:08",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "拟10.76亿切入半导体存储，这家连亏五年的公司能盈利吗？_公司新闻 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJaEcwMWYwcm4zeG5KLThrU255MHVzUEFSc0w2TG1QeFJ5OVJaSlFnWl9EeDV2cXI2ZlcyU3NTNXc3MkE3UWFOQUhhN19hbXJwS2VRSzVxa3BZZlVlUXlKdDd3?oc=5",
+            "published_at": "2026-11-30T17:07:16+08:00",
+            "published_display": "2026-11-30 17:07",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "港股收评：三大指数齐涨，半导体、人形机器人概念大涨 - 格隆汇",
+            "publisher": "格隆汇",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KNE9Ed0tnQktwMVk2THR0TkYxMURXQi1BMmhWMlppLVlnWDNXbUxWYlVMTkFkOFd3Yk50eC1STWVHWFZzSy1WRC1keGRmb00?oc=5",
+            "published_at": "2026-11-30T17:05:07+08:00",
+            "published_display": "2026-11-30 17:05",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "港股收评：三大指数齐涨，半导体、人形机器人概念大涨 - 手机搜狐网",
+            "publisher": "手机搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObnJfS0RFcUZIa3RkWVVMWVRScEljcFNIVEN5ZmNiTHlnSUpBdWxoeEJEV0FfYW5kVzlmb3RxUEhmS1VraUpkRmhucldiNm04M19WaXU2aGZDUzM5OWlaeG9CMzVLQVU1NlY1enZRZzhDaTVveWVDLWNBbnZ0Vm9CM2NSUzloWFVC?oc=5",
+            "published_at": "2026-11-30T16:58:00+08:00",
+            "published_display": "2026-11-30 16:58",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "【港股收评】三大指数齐上扬！AI硬件、机器人概念涨势强劲 - 手机搜狐网",
+            "publisher": "手机搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONlNVQlh2X1VCSk1QNXRqVk5FOVlMSkZFQWZhX1VVRzZIYkxzdmpIQnRNd0kxME9fTHc4c0JTVXk1RVdyUFdINThSejlFeHdsV0FqempXaTNudW1Bc0o0blNJZXZQTm1LLWIxVjFKaTRIX1ZMUmthN29nQkJUMXJSUEpOSlZid3B0?oc=5",
+            "published_at": "2026-11-30T16:48:13+08:00",
+            "published_display": "2026-11-30 16:48",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-11-30 16:00:00 CST",
+          "end": "2026-11-30 17:31:13 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 1.77%，价格相对平稳",
+        "窗口期内抓取到 7 条公司消息，需评估事件影响",
+        "窗口期内抓取到 8 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "horizon",
+      "company_name": "地平线机器人",
+      "ticker": "09660.HK",
+      "market": "港股",
+      "industry": "自动驾驶/AI芯片",
+      "analysis_focus": [
+        "AI芯片",
+        "自动驾驶",
+        "合作伙伴",
+        "技术优势"
+      ],
+      "analysis_date": "2026-11-30",
+      "analysis_time": "2026-11-30 17:31:13 CST",
+      "news_window": {
+        "start": "2026-11-30 16:00:00 CST",
+        "end": "2026-11-30 17:31:13 CST"
+      },
+      "success": true,
+      "history": [],
+      "price": {
+        "current": 3.27,
+        "previous": 3.13,
+        "change": 0.14,
+        "change_pct": 4.47,
+        "trend": "上涨",
+        "source": "Sina Finance"
+      },
+      "previous_session": {
+        "date": "2026-11-30",
+        "close": 3.27,
+        "previous_close": 3.13,
+        "change": 0.14,
+        "change_pct": 4.47,
+        "volume": 205565884,
+        "source": "Sina Finance",
+        "source_symbol": "hk09660",
+        "source_url": "https://hq.sinajs.cn/list=hk09660",
+        "open": 3.18,
+        "high": 3.34,
+        "low": 3.135,
+        "raw_name": "地平线机器人－Ｗ"
+      },
+      "fundamentals": {
+        "volume": 205565884
+      },
+      "market_data_source": "Sina Finance",
+      "market_data_notes": [
+        "配置为优先使用新浪财经行情"
+      ],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 09660.HK",
+        "items": [],
+        "error": "google-news-rss: 地平线机器人: HTTP Error 429: Too Many Requests"
+      },
+      "industry_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 港股、A股、半导体（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "【11.30 ETF综述】半导体与机器人共舞，科创50年线转涨，11月放量收阳！ - Jiemian.com",
+            "publisher": "Jiemian.com",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5odHBWbHB6Mmxia1Q4SGpRcDZBczJBQVJmVG1jX3hpWjcwSFVUN3dTM09lTUpiVm1rdnZlSzBVc3FBRUdVUk1wMDZ5UEpiaUlHMEFQa25nNHQ?oc=5",
+            "published_at": "2026-11-30T17:25:23+08:00",
+            "published_display": "2026-11-30 17:25",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "中微公司联合澜起科技创立私募 聚焦半导体领域投资 - 中华网",
+            "publisher": "中华网",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLcTBMOE1wMWVtdGV5eGVtQUFmc3FuVEh5dndjVm9yWHhacFRTbDdpSk1TZ0xmVXhFZ1d2SnFyNTFqdG51Vm9KZE5LS3p3VnNYdEpiVzViZ3JlNWstMHhSMS1uOG9VczJBNzJKUzVoNlc?oc=5",
+            "published_at": "2026-11-30T17:11:34+08:00",
+            "published_display": "2026-11-30 17:11",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "Binance上线港股交易，支持逾1000只港股及ETF，HK bStocks同步上线 - BlockBeats",
+            "publisher": "BlockBeats",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CNlBGR0RqcVhSUElCcElFOVMwX0V4NkNrVi1ibjh1TjA1VG5fUkh0RkhYcFJWNlJrVk5qa3ZtaDZIY3ktLVNhRzhfQUpGVkJIcmdwblhn?oc=5",
+            "published_at": "2026-11-30T17:08:18+08:00",
+            "published_display": "2026-11-30 17:08",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "工业机器人港股翼菲科技将人形机器人交由全资子公司独立运营 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQlN1Rmc5ZXA0M0dnb3p3TFNXV1cwaUdXWVd5ZjBVTURfWW40VHFPdmRyRThlMHJweXVZUVpJcjNJN2hubjllaW96b0d3UlFZRm14c0xOUGg0STVwRVFBd1Nwb1VDVk9OdmJuOVhGM0YwVm1ENG1KQUZQaDVMSzBpSDVPQUJDZnczVURN?oc=5",
+            "published_at": "2026-11-30T17:08:15+08:00",
+            "published_display": "2026-11-30 17:08",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "拟10.76亿切入半导体存储，这家连亏五年的公司能盈利吗？_公司新闻 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJaEcwMWYwcm4zeG5KLThrU255MHVzUEFSc0w2TG1QeFJ5OVJaSlFnWl9EeDV2cXI2ZlcyU3NTNXc3MkE3UWFOQUhhN19hbXJwS2VRSzVxa3BZZlVlUXlKdDd3?oc=5",
+            "published_at": "2026-11-30T17:07:16+08:00",
+            "published_display": "2026-11-30 17:07",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "港股收评：三大指数齐涨，半导体、人形机器人概念大涨 - 格隆汇",
+            "publisher": "格隆汇",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KNE9Ed0tnQktwMVk2THR0TkYxMURXQi1BMmhWMlppLVlnWDNXbUxWYlVMTkFkOFd3Yk50eC1STWVHWFZzSy1WRC1keGRmb00?oc=5",
+            "published_at": "2026-11-30T17:05:07+08:00",
+            "published_display": "2026-11-30 17:05",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "港股收评：三大指数齐涨，半导体、人形机器人概念大涨 - 手机搜狐网",
+            "publisher": "手机搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObnJfS0RFcUZIa3RkWVVMWVRScEljcFNIVEN5ZmNiTHlnSUpBdWxoeEJEV0FfYW5kVzlmb3RxUEhmS1VraUpkRmhucldiNm04M19WaXU2aGZDUzM5OWlaeG9CMzVLQVU1NlY1enZRZzhDaTVveWVDLWNBbnZ0Vm9CM2NSUzloWFVC?oc=5",
+            "published_at": "2026-11-30T16:58:00+08:00",
+            "published_display": "2026-11-30 16:58",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "【港股收评】三大指数齐上扬！AI硬件、机器人概念涨势强劲 - 手机搜狐网",
+            "publisher": "手机搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONlNVQlh2X1VCSk1QNXRqVk5FOVlMSkZFQWZhX1VVRzZIYkxzdmpIQnRNd0kxME9fTHc4c0JTVXk1RVdyUFdINThSejlFeHdsV0FqempXaTNudW1Bc0o0blNJZXZQTm1LLWIxVjFKaTRIX1ZMUmthN29nQkJUMXJSUEpOSlZid3B0?oc=5",
+            "published_at": "2026-11-30T16:48:13+08:00",
+            "published_display": "2026-11-30 16:48",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-11-30 16:00:00 CST",
+          "end": "2026-11-30 17:31:13 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘涨幅 4.47%，短线动能偏强",
+        "窗口期内抓取到 8 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "sanan",
+      "company_name": "三安光电",
+      "ticker": "600703.SS",
+      "market": "A股",
+      "industry": "LED芯片/化合物半导体",
+      "analysis_focus": [
+        "LED芯片",
+        "化合物半导体",
+        "Mini/Micro LED",
+        "碳化硅"
+      ],
+      "analysis_date": "2026-11-30",
+      "analysis_time": "2026-11-30 17:31:13 CST",
+      "news_window": {
+        "start": "2026-11-30 15:00:00 CST",
+        "end": "2026-11-30 17:31:13 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-11-17",
+          "open": 8.569999694824219,
+          "high": 9.0,
+          "low": 8.520000457763672,
+          "close": 8.8100004196167,
+          "volume": 66003642
+        },
+        {
+          "date": "2026-11-18",
+          "open": 8.850000381469727,
+          "high": 8.930000305175781,
+          "low": 8.640000343322754,
+          "close": 8.819999694824219,
+          "volume": 44861575
+        },
+        {
+          "date": "2026-11-19",
+          "open": 8.819999694824219,
+          "high": 8.869999885559082,
+          "low": 8.680000305175781,
+          "close": 8.75,
+          "volume": 38159544
+        },
+        {
+          "date": "2026-11-20",
+          "open": 8.5600004196167,
+          "high": 8.710000038146973,
+          "low": 8.300000190734863,
+          "close": 8.3100004196167,
+          "volume": 62436284
+        },
+        {
+          "date": "2026-11-23",
+          "open": 8.050000190734863,
+          "high": 8.210000038146973,
+          "low": 7.670000076293945,
+          "close": 8.0600004196167,
+          "volume": 122212769
+        },
+        {
+          "date": "2026-11-24",
+          "open": 8.350000381469727,
+          "high": 8.470000267028809,
+          "low": 7.940000057220459,
+          "close": 7.980000019073486,
+          "volume": 90185975
+        },
+        {
+          "date": "2026-11-25",
+          "open": 7.800000190734863,
+          "high": 7.96999979019165,
+          "low": 7.380000114440918,
+          "close": 7.400000095367432,
+          "volume": 87132273
+        },
+        {
+          "date": "2026-11-26",
+          "open": 7.489999771118164,
+          "high": 7.539999961853027,
+          "low": 7.190000057220459,
+          "close": 7.300000190734863,
+          "volume": 77124133
+        },
+        {
+          "date": "2026-11-27",
+          "open": 7.409999847412109,
+          "high": 8.020000457763672,
+          "low": 7.289999961853027,
+          "close": 8.0,
+          "volume": 126378293
+        },
+        {
+          "date": "2026-11-30",
+          "open": 8.109999656677246,
+          "high": 8.449999809265137,
+          "low": 7.96999979019165,
+          "close": 8.420000076293945,
+          "volume": 136475471
+        }
+      ],
+      "price": {
+        "current": 8.42,
+        "previous": 8.0,
+        "change": 0.42,
+        "change_pct": 5.25,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-11-30",
+        "close": 8.42,
+        "previous_close": 8.0,
+        "change": 0.42,
+        "change_pct": 5.25,
+        "volume": 136475471
+      },
+      "fundamentals": {
+        "market_cap": 42007535616,
+        "pe_ratio": null,
+        "pb_ratio": 1.1441772,
+        "dividend_yield": 0.0,
+        "beta": 1.197,
+        "volume": 136475471,
+        "avg_volume": 85718652,
+        "currency": "CNY"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 600703.SS",
+        "items": [],
+        "error": "所有新闻源在当前窗口内均无结果"
+      },
+      "industry_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 港股、A股、半导体（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "【11.30 ETF综述】半导体与机器人共舞，科创50年线转涨，11月放量收阳！ - Jiemian.com",
+            "publisher": "Jiemian.com",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5odHBWbHB6Mmxia1Q4SGpRcDZBczJBQVJmVG1jX3hpWjcwSFVUN3dTM09lTUpiVm1rdnZlSzBVc3FBRUdVUk1wMDZ5UEpiaUlHMEFQa25nNHQ?oc=5",
+            "published_at": "2026-11-30T17:25:23+08:00",
+            "published_display": "2026-11-30 17:25",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "中微公司联合澜起科技创立私募 聚焦半导体领域投资 - 中华网",
+            "publisher": "中华网",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLcTBMOE1wMWVtdGV5eGVtQUFmc3FuVEh5dndjVm9yWHhacFRTbDdpSk1TZ0xmVXhFZ1d2SnFyNTFqdG51Vm9KZE5LS3p3VnNYdEpiVzViZ3JlNWstMHhSMS1uOG9VczJBNzJKUzVoNlc?oc=5",
+            "published_at": "2026-11-30T17:11:34+08:00",
+            "published_display": "2026-11-30 17:11",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "Binance上线港股交易，支持逾1000只港股及ETF，HK bStocks同步上线 - BlockBeats",
+            "publisher": "BlockBeats",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CNlBGR0RqcVhSUElCcElFOVMwX0V4NkNrVi1ibjh1TjA1VG5fUkh0RkhYcFJWNlJrVk5qa3ZtaDZIY3ktLVNhRzhfQUpGVkJIcmdwblhn?oc=5",
+            "published_at": "2026-11-30T17:08:18+08:00",
+            "published_display": "2026-11-30 17:08",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "工业机器人港股翼菲科技将人形机器人交由全资子公司独立运营 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQlN1Rmc5ZXA0M0dnb3p3TFNXV1cwaUdXWVd5ZjBVTURfWW40VHFPdmRyRThlMHJweXVZUVpJcjNJN2hubjllaW96b0d3UlFZRm14c0xOUGg0STVwRVFBd1Nwb1VDVk9OdmJuOVhGM0YwVm1ENG1KQUZQaDVMSzBpSDVPQUJDZnczVURN?oc=5",
+            "published_at": "2026-11-30T17:08:15+08:00",
+            "published_display": "2026-11-30 17:08",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "拟10.76亿切入半导体存储，这家连亏五年的公司能盈利吗？_公司新闻 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJaEcwMWYwcm4zeG5KLThrU255MHVzUEFSc0w2TG1QeFJ5OVJaSlFnWl9EeDV2cXI2ZlcyU3NTNXc3MkE3UWFOQUhhN19hbXJwS2VRSzVxa3BZZlVlUXlKdDd3?oc=5",
+            "published_at": "2026-11-30T17:07:16+08:00",
+            "published_display": "2026-11-30 17:07",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "港股收评：三大指数齐涨，半导体、人形机器人概念大涨 - 格隆汇",
+            "publisher": "格隆汇",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KNE9Ed0tnQktwMVk2THR0TkYxMURXQi1BMmhWMlppLVlnWDNXbUxWYlVMTkFkOFd3Yk50eC1STWVHWFZzSy1WRC1keGRmb00?oc=5",
+            "published_at": "2026-11-30T17:05:07+08:00",
+            "published_display": "2026-11-30 17:05",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "港股收评：三大指数齐涨，半导体、人形机器人概念大涨 - 手机搜狐网",
+            "publisher": "手机搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObnJfS0RFcUZIa3RkWVVMWVRScEljcFNIVEN5ZmNiTHlnSUpBdWxoeEJEV0FfYW5kVzlmb3RxUEhmS1VraUpkRmhucldiNm04M19WaXU2aGZDUzM5OWlaeG9CMzVLQVU1NlY1enZRZzhDaTVveWVDLWNBbnZ0Vm9CM2NSUzloWFVC?oc=5",
+            "published_at": "2026-11-30T16:58:00+08:00",
+            "published_display": "2026-11-30 16:58",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "【港股收评】三大指数齐上扬！AI硬件、机器人概念涨势强劲 - 手机搜狐网",
+            "publisher": "手机搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONlNVQlh2X1VCSk1QNXRqVk5FOVlMSkZFQWZhX1VVRzZIYkxzdmpIQnRNd0kxME9fTHc4c0JTVXk1RVdyUFdINThSejlFeHdsV0FqempXaTNudW1Bc0o0blNJZXZQTm1LLWIxVjFKaTRIX1ZMUmthN29nQkJUMXJSUEpOSlZid3B0?oc=5",
+            "published_at": "2026-11-30T16:48:13+08:00",
+            "published_display": "2026-11-30 16:48",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-11-30 16:00:00 CST",
+          "end": "2026-11-30 17:31:13 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘涨幅 5.25%，短线动能偏强",
+        "窗口期内抓取到 8 条行业消息，需关注板块情绪"
+      ]
+    }
+  ]
+}
