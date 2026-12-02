@@ -1,0 +1,688 @@
+{
+  "generated_at": "2026-12-03T06:27:31.163083+08:00",
+  "industry_news": {
+    "provider": "yfinance",
+    "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+    "items": [
+      {
+        "title": "Tech Rebound, Higher Oil Bills Churn Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-higher-oil-bills-103807346.html",
+        "published_at": "2026-12-02T18:38:07+08:00",
+        "published_display": "2026-12-02 18:38",
+        "source": "yfinance news",
+        "source_symbol": "^HSI"
+      }
+    ],
+    "error": null,
+    "window": {
+      "start": "2026-12-02 16:00:00 CST",
+      "end": "2026-12-03 06:27:31 CST"
+    }
+  },
+  "results": [
+    {
+      "company_id": "xiaomi",
+      "company_name": "小米集团",
+      "ticker": "1810.HK",
+      "market": "港股",
+      "industry": "消费电子/智能硬件",
+      "analysis_focus": [
+        "智能手机",
+        "IoT",
+        "汽车业务",
+        "海外市场"
+      ],
+      "analysis_date": "2026-12-03",
+      "analysis_time": "2026-12-03 06:27:31 CST",
+      "news_window": {
+        "start": "2026-12-02 16:00:00 CST",
+        "end": "2026-12-03 06:27:31 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "open": 29.0,
+          "high": 29.139999389648438,
+          "low": 28.260000228881836,
+          "close": 28.520000457763672,
+          "volume": 134914060
+        },
+        {
+          "date": "2026-11-20",
+          "open": 28.200000762939453,
+          "high": 28.299999237060547,
+          "low": 27.399999618530273,
+          "close": 27.639999389648438,
+          "volume": 157739608
+        },
+        {
+          "date": "2026-11-23",
+          "open": 27.15999984741211,
+          "high": 27.700000762939453,
+          "low": 26.799999237060547,
+          "close": 27.520000457763672,
+          "volume": 132508409
+        },
+        {
+          "date": "2026-11-24",
+          "open": 27.520000457763672,
+          "high": 27.84000015258789,
+          "low": 25.899999618530273,
+          "close": 26.5,
+          "volume": 232838214
+        },
+        {
+          "date": "2026-11-25",
+          "open": 26.860000610351562,
+          "high": 28.65999984741211,
+          "low": 26.459999084472656,
+          "close": 26.559999465942383,
+          "volume": 247095958
+        },
+        {
+          "date": "2026-11-26",
+          "open": 27.200000762939453,
+          "high": 27.719999313354492,
+          "low": 26.579999923706055,
+          "close": 26.600000381469727,
+          "volume": 127000381
+        },
+        {
+          "date": "2026-11-27",
+          "open": 26.299999237060547,
+          "high": 27.84000015258789,
+          "low": 26.239999771118164,
+          "close": 27.799999237060547,
+          "volume": 181971325
+        },
+        {
+          "date": "2026-11-30",
+          "open": 27.68000030517578,
+          "high": 27.700000762939453,
+          "low": 25.959999084472656,
+          "close": 26.719999313354492,
+          "volume": 287109512
+        },
+        {
+          "date": "2026-12-01",
+          "open": 26.0,
+          "high": 26.15999984741211,
+          "low": 25.3799991607666,
+          "close": 25.65999984741211,
+          "volume": 181098766
+        },
+        {
+          "date": "2026-12-02",
+          "open": 25.34000015258789,
+          "high": 25.739999771118164,
+          "low": 24.780000686645508,
+          "close": 24.920000076293945,
+          "volume": 181749918
+        }
+      ],
+      "price": {
+        "current": 24.92,
+        "previous": 25.66,
+        "change": -0.74,
+        "change_pct": -2.88,
+        "trend": "下跌"
+      },
+      "previous_session": {
+        "date": "2026-12-02",
+        "close": 24.92,
+        "previous_close": 25.66,
+        "change": -0.74,
+        "change_pct": -2.88,
+        "volume": 181749918
+      },
+      "fundamentals": {
+        "market_cap": 640971964416,
+        "pe_ratio": 19.022902,
+        "pb_ratio": 1.9970639,
+        "dividend_yield": 0.0,
+        "beta": 0.662,
+        "volume": 181749718,
+        "avg_volume": 151909349,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 1810.HK",
+        "items": [
+          {
+            "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
+            "publisher": "Motley Fool",
+            "link": "https://www.fool.com/coverage/better-buy/2026/12/02/qualcomm-vs-taiwan-semiconductor-manufacturing-which-chip-stock-is-a-better-buy-for-2027/",
+            "published_at": "2026-12-03T04:50:02+08:00",
+            "published_display": "2026-12-03 04:50",
+            "source": "yfinance news",
+            "source_symbol": "1810.HK"
+          },
+          {
+            "title": "Chinese EV investment gathers pace as Gulf pushes for local production",
+            "publisher": "Fortune",
+            "link": "https://finance.yahoo.com/energy/articles/chinese-ev-investment-gathers-pace-105730305.html",
+            "published_at": "2026-12-02T18:57:30+08:00",
+            "published_display": "2026-12-02 18:57",
+            "source": "yfinance news",
+            "source_symbol": "1810.HK"
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Tech Rebound, Higher Oil Bills Churn Asian Stock Markets",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-higher-oil-bills-103807346.html",
+            "published_at": "2026-12-02T18:38:07+08:00",
+            "published_display": "2026-12-02 18:38",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-02 16:00:00 CST",
+          "end": "2026-12-03 06:27:31 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘跌幅 2.88%，短线承压",
+        "窗口期内抓取到 2 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "meituan",
+      "company_name": "美团",
+      "ticker": "3690.HK",
+      "market": "港股",
+      "industry": "本地生活服务",
+      "analysis_focus": [
+        "外卖业务",
+        "到店服务",
+        "酒店旅游",
+        "新业务"
+      ],
+      "analysis_date": "2026-12-03",
+      "analysis_time": "2026-12-03 06:27:31 CST",
+      "news_window": {
+        "start": "2026-12-02 16:00:00 CST",
+        "end": "2026-12-03 06:27:31 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "open": 69.55000305175781,
+          "high": 69.55000305175781,
+          "low": 66.9000015258789,
+          "close": 67.55000305175781,
+          "volume": 43469374
+        },
+        {
+          "date": "2026-11-20",
+          "open": 66.5999984741211,
+          "high": 67.80000305175781,
+          "low": 66.0999984741211,
+          "close": 66.5,
+          "volume": 42500195
+        },
+        {
+          "date": "2026-11-23",
+          "open": 65.94999694824219,
+          "high": 67.05000305175781,
+          "low": 63.0,
+          "close": 66.4000015258789,
+          "volume": 67897948
+        },
+        {
+          "date": "2026-11-24",
+          "open": 67.0,
+          "high": 68.19999694824219,
+          "low": 63.849998474121094,
+          "close": 64.19999694824219,
+          "volume": 42339005
+        },
+        {
+          "date": "2026-11-25",
+          "open": 63.79999923706055,
+          "high": 66.25,
+          "low": 61.04999923706055,
+          "close": 61.45000076293945,
+          "volume": 80397323
+        },
+        {
+          "date": "2026-11-26",
+          "open": 63.150001525878906,
+          "high": 64.9000015258789,
+          "low": 62.650001525878906,
+          "close": 62.70000076293945,
+          "volume": 57115727
+        },
+        {
+          "date": "2026-11-27",
+          "open": 63.0,
+          "high": 68.55000305175781,
+          "low": 62.849998474121094,
+          "close": 67.8499984741211,
+          "volume": 59995795
+        },
+        {
+          "date": "2026-11-30",
+          "open": 69.5,
+          "high": 69.9000015258789,
+          "low": 67.44999694824219,
+          "close": 69.05000305175781,
+          "volume": 101067085
+        },
+        {
+          "date": "2026-12-01",
+          "open": 67.0999984741211,
+          "high": 67.0999984741211,
+          "low": 65.19999694824219,
+          "close": 66.1500015258789,
+          "volume": 51439538
+        },
+        {
+          "date": "2026-12-02",
+          "open": 65.30000305175781,
+          "high": 67.25,
+          "low": 64.0999984741211,
+          "close": 66.5,
+          "volume": 41324830
+        }
+      ],
+      "price": {
+        "current": 66.5,
+        "previous": 66.15,
+        "change": 0.35,
+        "change_pct": 0.53,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-02",
+        "close": 66.5,
+        "previous_close": 66.15,
+        "change": 0.35,
+        "change_pct": 0.53,
+        "volume": 41324830
+      },
+      "fundamentals": {
+        "market_cap": 410427424768,
+        "pe_ratio": null,
+        "pb_ratio": 2.288857,
+        "dividend_yield": 0.0,
+        "beta": 0.185,
+        "volume": 41266230,
+        "avg_volume": 33595553,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 美团（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "阿里、美团同时入股湖北星辰技术 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYms0cVNSR2E1SHNxUWttVHhkRkNwQ3ZMVU92eDlvSW1JSlFVNUlkZjV1SG44WmFGRV9KcWhxUFBZenBfVzNnc1RVaExxSEJlUHZ3VTNRSmhoMU9takRmTE80cEhNbkhmQ0k2RjV3aWtIVEdvUUU3ZlFEdFVfdlIwdUtOdll6amU3ZWpOVg?oc=5",
+            "published_at": "2026-12-02T23:39:07+08:00",
+            "published_display": "2026-12-02 23:39",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团骑手被陈奕迅烧腿毛名场面 - 手机新浪网",
+            "publisher": "手机新浪网",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JUFhZTWxDQ0JqLUtkX1FDaGhoNW8wbHZSY0lwRWRNTmthcTd3Vi1xSF9nM0plVURpcnZ3VzJSeFkzdFZIdHdySS1jRzVKbmN5LTF0MFFpODZYWnItdjlUNmxpblJXaWlwWHlSWThkVjNYcWc?oc=5",
+            "published_at": "2026-12-02T23:05:58+08:00",
+            "published_display": "2026-12-02 23:05",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "超时免罚、红灯停表陆续落地，骑手们关心的问题有哪些 - Meituan",
+            "publisher": "Meituan",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00OXE2bWc1MHN2cHhMR1NMSXdoSzg0ajNLQUJYR1FEOG5rZFRoNGRlSTZ1VFdiajc3cHNkNnhkdkVGM0ZfbUczb21JV1JRLWZjT3VsRi1pZ04wQQ?oc=5",
+            "published_at": "2026-12-02T22:41:44+08:00",
+            "published_display": "2026-12-02 22:41",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "对话美团龙珠合伙人王新宇：AI 的终极价值，是让普通人负担得起稀缺服务 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PTk5McWVvQXVCeEgwV3ZaTldnN0pMRjRQVDVCNXlqVXR0R0FQVDloU1YzWUpDLUNZaElpU1ZaWl9yajhCVE5CVzhlaw?oc=5",
+            "published_at": "2026-12-02T21:49:32+08:00",
+            "published_display": "2026-12-02 21:49",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "2026年全国交通安全日 美团全国开展宣导恳谈持续改进骑手安全措施 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWI3NUp5eENZaFF4YzZDVnI5SUIyVmhkRUwwaEVjZVM2NW9OcFV4LVczVWxuelJnYVcxQ3Zia2VWc2NwQTlYR2RzV1ZaV3dpc1BveE5fQ1FYOUxPYjVxLTFvSHFUU0hDcE40QV9VQjE4Y09xcUVnbWIwV3hnQkhYM2hmRGpNa1VYT1dEeA?oc=5",
+            "published_at": "2026-12-02T20:19:29+08:00",
+            "published_display": "2026-12-02 20:19",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "阿里美团联手，押注湖北3D先进封装黑马 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZnpUcTNKTmZ1ZVdYMGRSSG5FT0U3M0s4alNlTGFyYlhualZnQTVrZno5UEtMTHBCLUtBX0tXQTF1NG5GTDRLV3pmQ2pBQVVfNEZBaGtycmFjSE91Zk9jQUVGVGJQMzVfOWtIcFpaZTRvTDlDRmxIRnlSQUJWS3RXNklta2V0bVN3?oc=5",
+            "published_at": "2026-12-02T18:58:29+08:00",
+            "published_display": "2026-12-02 18:58",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "至诚山东 品质生活丨美团研究院执行院长刘佳昊：传统鲁菜展现新活力，“好客山东”品牌优势正带来切实市场增量 - 大众网",
+            "publisher": "大众网",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LaTNKU3NsaUVrSlBOLVZQUzh2WVZjV0J1eWZLemttQnNjRTEzdy1zbzdPem5NMmp0V05PVDIzVnF1eEVORm9icjVESE1XWVhQRHlWRHVoUW81eExTSW1EWkw0YWNjNDY2?oc=5",
+            "published_at": "2026-12-02T18:34:00+08:00",
+            "published_display": "2026-12-02 18:34",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "等红灯不怕送超时了 美团试点4个月：骑手单均补时63秒 - 驱动之家",
+            "publisher": "驱动之家",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pSjI3bVVHQ2lRaE5zQXVTaWZKd2pHNGg2cmRjMW1qUUNvdm1WS1NYMEVuN21WeTdZY3lfWEJXX2dPa1ZvVmNmUWdjM2NDV3BoTFhVelVMQl8?oc=5",
+            "published_at": "2026-12-02T18:32:00+08:00",
+            "published_display": "2026-12-02 18:32",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Tech Rebound, Higher Oil Bills Churn Asian Stock Markets",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-higher-oil-bills-103807346.html",
+            "published_at": "2026-12-02T18:38:07+08:00",
+            "published_display": "2026-12-02 18:38",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-02 16:00:00 CST",
+          "end": "2026-12-03 06:27:31 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 0.53%，价格相对平稳",
+        "窗口期内抓取到 8 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "horizon",
+      "company_name": "地平线机器人",
+      "ticker": "09660.HK",
+      "market": "港股",
+      "industry": "自动驾驶/AI芯片",
+      "analysis_focus": [
+        "AI芯片",
+        "自动驾驶",
+        "合作伙伴",
+        "技术优势"
+      ],
+      "analysis_date": "2026-12-03",
+      "analysis_time": "2026-12-03 06:27:31 CST",
+      "news_window": {
+        "start": "2026-12-02 16:00:00 CST",
+        "end": "2026-12-03 06:27:31 CST"
+      },
+      "success": true,
+      "history": [],
+      "price": {
+        "current": 3.035,
+        "previous": 3.155,
+        "change": -0.12,
+        "change_pct": -3.8,
+        "trend": "下跌",
+        "source": "Sina Finance"
+      },
+      "previous_session": {
+        "date": "2026-12-02",
+        "close": 3.035,
+        "previous_close": 3.155,
+        "change": -0.12,
+        "change_pct": -3.8,
+        "volume": 164701623,
+        "source": "Sina Finance",
+        "source_symbol": "hk09660",
+        "source_url": "https://hq.sinajs.cn/list=hk09660",
+        "open": 3.18,
+        "high": 3.22,
+        "low": 2.965,
+        "raw_name": "地平线机器人－Ｗ"
+      },
+      "fundamentals": {
+        "volume": 164701623
+      },
+      "market_data_source": "Sina Finance",
+      "market_data_notes": [
+        "配置为优先使用新浪财经行情"
+      ],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 09660.HK",
+        "items": [],
+        "error": "所有新闻源在当前窗口内均无结果"
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Tech Rebound, Higher Oil Bills Churn Asian Stock Markets",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-higher-oil-bills-103807346.html",
+            "published_at": "2026-12-02T18:38:07+08:00",
+            "published_display": "2026-12-02 18:38",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-02 16:00:00 CST",
+          "end": "2026-12-03 06:27:31 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘跌幅 3.80%，短线承压",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "sanan",
+      "company_name": "三安光电",
+      "ticker": "600703.SS",
+      "market": "A股",
+      "industry": "LED芯片/化合物半导体",
+      "analysis_focus": [
+        "LED芯片",
+        "化合物半导体",
+        "Mini/Micro LED",
+        "碳化硅"
+      ],
+      "analysis_date": "2026-12-03",
+      "analysis_time": "2026-12-03 06:27:31 CST",
+      "news_window": {
+        "start": "2026-12-02 15:00:00 CST",
+        "end": "2026-12-03 06:27:31 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-11-19",
+          "open": 8.819999694824219,
+          "high": 8.869999885559082,
+          "low": 8.680000305175781,
+          "close": 8.75,
+          "volume": 38159544
+        },
+        {
+          "date": "2026-11-20",
+          "open": 8.5600004196167,
+          "high": 8.710000038146973,
+          "low": 8.300000190734863,
+          "close": 8.3100004196167,
+          "volume": 62436284
+        },
+        {
+          "date": "2026-11-23",
+          "open": 8.050000190734863,
+          "high": 8.210000038146973,
+          "low": 7.670000076293945,
+          "close": 8.0600004196167,
+          "volume": 122212769
+        },
+        {
+          "date": "2026-11-24",
+          "open": 8.350000381469727,
+          "high": 8.470000267028809,
+          "low": 7.940000057220459,
+          "close": 7.980000019073486,
+          "volume": 90185975
+        },
+        {
+          "date": "2026-11-25",
+          "open": 7.800000190734863,
+          "high": 7.96999979019165,
+          "low": 7.380000114440918,
+          "close": 7.400000095367432,
+          "volume": 87132273
+        },
+        {
+          "date": "2026-11-26",
+          "open": 7.489999771118164,
+          "high": 7.539999961853027,
+          "low": 7.190000057220459,
+          "close": 7.300000190734863,
+          "volume": 77124133
+        },
+        {
+          "date": "2026-11-27",
+          "open": 7.409999847412109,
+          "high": 8.020000457763672,
+          "low": 7.289999961853027,
+          "close": 8.0,
+          "volume": 126378293
+        },
+        {
+          "date": "2026-11-30",
+          "open": 8.109999656677246,
+          "high": 8.449999809265137,
+          "low": 7.96999979019165,
+          "close": 8.420000076293945,
+          "volume": 136475471
+        },
+        {
+          "date": "2026-12-01",
+          "open": 8.369999885559082,
+          "high": 8.449999809265137,
+          "low": 8.15999984741211,
+          "close": 8.220000267028809,
+          "volume": 78965709
+        },
+        {
+          "date": "2026-12-02",
+          "open": 8.350000381469727,
+          "high": 8.399999618530273,
+          "low": 8.170000076293945,
+          "close": 8.329999923706055,
+          "volume": 79323303
+        }
+      ],
+      "price": {
+        "current": 8.33,
+        "previous": 8.22,
+        "change": 0.11,
+        "change_pct": 1.34,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-02",
+        "close": 8.33,
+        "previous_close": 8.22,
+        "change": 0.11,
+        "change_pct": 1.34,
+        "volume": 79323303
+      },
+      "fundamentals": {
+        "market_cap": 41558523904,
+        "pe_ratio": null,
+        "pb_ratio": 1.1319473,
+        "dividend_yield": 0.0,
+        "beta": 1.197,
+        "volume": 79323303,
+        "avg_volume": 86954577,
+        "currency": "CNY"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 三安光电（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "三安光电人事生变：谁能扛起大旗？ - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdUlVdUJCSm1JR0M5bHhjRjlsOFduWEpTcWNfaFlxUjR0RVY2clVlRDFfb1p2NE5RQWk3RnF2cTVpUjNOdXdiMjFpWDkzOEdwYXo1M3VDOG5CUUlUUEwzdVcwd0hickFmMVFkNmVxS3NoWmd5OGJybmFyRVU3Sk9zamtVRzlyRDdw?oc=5",
+            "published_at": "2026-12-02T20:03:05+08:00",
+            "published_display": "2026-12-02 20:03",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Tech Rebound, Higher Oil Bills Churn Asian Stock Markets",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-higher-oil-bills-103807346.html",
+            "published_at": "2026-12-02T18:38:07+08:00",
+            "published_display": "2026-12-02 18:38",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-02 16:00:00 CST",
+          "end": "2026-12-03 06:27:31 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 1.34%，价格相对平稳",
+        "窗口期内抓取到 1 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    }
+  ]
+}
