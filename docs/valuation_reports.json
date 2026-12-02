@@ -1,6 +1,132 @@
 {
   "reports": [
     {
+      "id": "valuation-20261203_075842",
+      "sequence": 15,
+      "version": "v15",
+      "date": "2026-12-03",
+      "generated_at": "2026-12-03T07:58:42.159664+08:00",
+      "htmlPath": "valuation/valuation_20261203_075842.html",
+      "items": [
+        {
+          "name": "小米集团",
+          "ticker": "1810.HK",
+          "market": "港股",
+          "price": 24.92,
+          "pe_ratio": 18.32353,
+          "pb_ratio": 1.9970639,
+          "range_position": 0.162,
+          "rating": "合理",
+          "action": "持有",
+          "position_hint": "持有，单一标的控制在总仓位 10% 以内，暂不加仓",
+          "action_reason": "股价接近 52 周低位但低于均线，盈利与营收双降、自由现金流为负，估值缺乏安全边际，暂观望",
+          "fair_value_range": "22-27 HKD",
+          "confidence": "低",
+          "thesis": "PE 约 18 倍、PB 约 2 倍，对盈利下滑、营收负增长的公司并不便宜；股价处 52 周区间 16% 分位、跌破 20 日均线，趋势偏弱，需等盈利企稳信号",
+          "drivers": [
+            "估值处历史区间偏低位置，PB 约 2 倍",
+            "智能手机提价应对存储成本，或改善毛利",
+            "AI 硬件与汽车业务提供长期想象空间"
+          ],
+          "risks": [
+            "盈利同比大幅下滑，自由现金流为负",
+            "存储成本上升挤压手机毛利",
+            "营收负增长，行业需求疲软"
+          ],
+          "data_source": "Yahoo Finance",
+          "source": "LLM",
+          "error": ""
+        },
+        {
+          "name": "美团",
+          "ticker": "3690.HK",
+          "market": "港股",
+          "price": 66.5,
+          "pe_ratio": null,
+          "pb_ratio": 2.288857,
+          "range_position": 0.113,
+          "rating": "低估",
+          "action": "持有",
+          "position_hint": "分批加仓 5%-8%，单一标的控制在总仓位 15% 以内",
+          "action_reason": "股价接近52周低点、破净附近且远低于均线，但ROE与利润率为负、自由现金流为负，基本面尚未确认反转，宜小仓试探而非重仓。",
+          "fair_value_range": "72-85 HKD",
+          "confidence": "低",
+          "thesis": "股价处于52周区间11%分位，较SMA20/60折价约5%-8%，前瞻PE约16倍、PB约2.3倍，估值已计入较多悲观预期；但当前仍亏损、自由现金流为负，盈利拐点未在数据中确认，仅具备估值修复空间。",
+          "drivers": [
+            "股价接近52周低点，估值分位极低",
+            "营收同比增长21.6%，收入端仍具韧性",
+            "前瞻PE约16倍，相对历史区间偏低"
+          ],
+          "risks": [
+            "ROE为-10.7%、净利率-4.4%，盈利能力未修复",
+            "自由现金流为-73亿港元，现金消耗压力大",
+            "年化波动率43.75%，股价趋势仍偏弱"
+          ],
+          "data_source": "Yahoo Finance",
+          "source": "LLM",
+          "error": ""
+        },
+        {
+          "name": "地平线机器人",
+          "ticker": "09660.HK",
+          "market": "港股",
+          "price": 3.055,
+          "pe_ratio": null,
+          "pb_ratio": null,
+          "range_position": 0.031,
+          "rating": "高估",
+          "action": "减仓",
+          "position_hint": "减仓至 5% 以下，暂不加仓",
+          "action_reason": "股价接近 52 周低点、处于区间 3% 分位，但缺乏盈利与估值数据，且 BIS 新规与南向资金减持构成压力，风险收益比不佳。",
+          "fair_value_range": "数据不足",
+          "confidence": "低",
+          "thesis": "仅有价格与动量数据，无 PE/PB、营收增速等基本面指标，无法判断内在价值；技术面持续走弱、政策不确定性高，宜降低敞口等待数据明朗。",
+          "drivers": [
+            "股价处于 52 周区间 3% 分位，短期超跌",
+            "BIS 14nm 管制新规对智驾芯片供应链的潜在冲击",
+            "南向资金大幅减持，资金面偏弱"
+          ],
+          "risks": [
+            "超跌后可能出现技术性反弹，减仓或错失反弹",
+            "公司称未断货，政策实际影响可能小于预期",
+            "自动驾驶芯片需求长期成长性仍存"
+          ],
+          "data_source": "Tencent Finance",
+          "source": "LLM",
+          "error": ""
+        },
+        {
+          "name": "三安光电",
+          "ticker": "600703.SS",
+          "market": "A股",
+          "price": 8.33,
+          "pe_ratio": null,
+          "pb_ratio": 1.1319473,
+          "range_position": 0.071,
+          "rating": "高估",
+          "action": "减仓",
+          "position_hint": "减仓至不超过总仓位5%，暂不加仓",
+          "action_reason": "股价贴近52周低点、3个月跌37%，但公司亏损、营收下滑26%、forward PE近279倍，估值缺乏盈利支撑，治理风险未明。",
+          "fair_value_range": "6.5-8.0 CNY",
+          "confidence": "中",
+          "thesis": "PB仅1.13倍提供一定资产底，但ROE为负、净利率-4%、营收同比-26%，盈利端尚未见底；SiC项目投入大、回报周期长，叠加高管变动与治理不确定性，当前价格未充分反映基本面风险。",
+          "drivers": [
+            "PB 1.13倍处于历史偏低区间，资产端有支撑",
+            "8英寸SiC项目推进，长期化合物半导体成长逻辑仍在",
+            "股价接近52周低点，短期超跌"
+          ],
+          "risks": [
+            "持续亏损、营收下滑，盈利拐点不明",
+            "forward PE近279倍，估值与盈利严重脱节",
+            "高管被批捕等治理事件，战略执行存不确定性"
+          ],
+          "data_source": "Yahoo Finance",
+          "source": "LLM",
+          "error": ""
+        }
+      ]
+    },
+    {
       "id": "valuation-20261202_024837",
       "sequence": 14,
       "version": "v14",
