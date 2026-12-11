@@ -1,0 +1,677 @@
+{
+  "generated_at": "2026-12-12T00:07:24.634565+08:00",
+  "industry_news": {
+    "provider": "yfinance",
+    "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+    "items": [
+      {
+        "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-nscale-outlooks-blunt-asian-103805138.html",
+        "published_at": "2026-12-11T18:38:05+08:00",
+        "published_display": "2026-12-11 18:38",
+        "source": "yfinance news",
+        "source_symbol": "^HSI"
+      }
+    ],
+    "error": null,
+    "window": {
+      "start": "2026-12-11 16:00:00 CST",
+      "end": "2026-12-12 00:07:24 CST"
+    }
+  },
+  "results": [
+    {
+      "company_id": "xiaomi",
+      "company_name": "小米集团",
+      "ticker": "1810.HK",
+      "market": "港股",
+      "industry": "消费电子/智能硬件",
+      "analysis_focus": [
+        "智能手机",
+        "IoT",
+        "汽车业务",
+        "海外市场"
+      ],
+      "analysis_date": "2026-12-12",
+      "analysis_time": "2026-12-12 00:07:24 CST",
+      "news_window": {
+        "start": "2026-12-11 16:00:00 CST",
+        "end": "2026-12-12 00:07:24 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-11-30",
+          "open": 27.68000030517578,
+          "high": 27.700000762939453,
+          "low": 25.959999084472656,
+          "close": 26.719999313354492,
+          "volume": 287109512
+        },
+        {
+          "date": "2026-12-01",
+          "open": 26.0,
+          "high": 26.15999984741211,
+          "low": 25.3799991607666,
+          "close": 25.65999984741211,
+          "volume": 181098766
+        },
+        {
+          "date": "2026-12-02",
+          "open": 25.34000015258789,
+          "high": 25.739999771118164,
+          "low": 24.780000686645508,
+          "close": 24.920000076293945,
+          "volume": 181749918
+        },
+        {
+          "date": "2026-12-03",
+          "open": 25.0,
+          "high": 25.239999771118164,
+          "low": 24.18000030517578,
+          "close": 24.440000534057617,
+          "volume": 164718155
+        },
+        {
+          "date": "2026-12-04",
+          "open": 24.219999313354492,
+          "high": 24.8799991607666,
+          "low": 23.719999313354492,
+          "close": 24.020000457763672,
+          "volume": 258593674
+        },
+        {
+          "date": "2026-12-07",
+          "open": 24.020000457763672,
+          "high": 24.68000030517578,
+          "low": 23.559999465942383,
+          "close": 24.200000762939453,
+          "volume": 201846970
+        },
+        {
+          "date": "2026-12-08",
+          "open": 24.239999771118164,
+          "high": 25.360000610351562,
+          "low": 24.239999771118164,
+          "close": 24.959999084472656,
+          "volume": 176629048
+        },
+        {
+          "date": "2026-12-09",
+          "open": 25.020000457763672,
+          "high": 25.3799991607666,
+          "low": 24.639999389648438,
+          "close": 24.65999984741211,
+          "volume": 104596583
+        },
+        {
+          "date": "2026-12-10",
+          "open": 24.520000457763672,
+          "high": 24.719999313354492,
+          "low": 24.239999771118164,
+          "close": 24.280000686645508,
+          "volume": 86986340
+        },
+        {
+          "date": "2026-12-11",
+          "open": 23.799999237060547,
+          "high": 24.280000686645508,
+          "low": 23.719999313354492,
+          "close": null,
+          "volume": 114900714
+        }
+      ],
+      "price": {
+        "current": 24.28,
+        "previous": 24.66,
+        "change": -0.38,
+        "change_pct": -1.54,
+        "trend": "下跌"
+      },
+      "previous_session": {
+        "date": "2026-12-10",
+        "close": 24.28,
+        "previous_close": 24.66,
+        "change": -0.38,
+        "change_pct": -1.54,
+        "volume": 86986340
+      },
+      "fundamentals": {
+        "market_cap": 619629838336,
+        "pe_ratio": 17.720589,
+        "pb_ratio": 1.9313499,
+        "dividend_yield": 0.0,
+        "beta": 0.655,
+        "volume": 114900714,
+        "avg_volume": 154390246,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 小米集团（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "小米AI眼镜Pro搭载恒玄科技BES2800BP芯片 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1czdvN2hoTVZGcHR1M3NRWUtuR3RmSVl1ZFdZdHZXZ0lzWHRtanBuM3ZBaGJCOFExV25mcWJpZ1BKVzNjZl9nZVBOWQ?oc=5",
+            "published_at": "2026-12-11T20:33:38+08:00",
+            "published_display": "2026-12-11 20:33",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区 - CSDN",
+            "publisher": "CSDN",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81NEpfcXJZUmk1UUxFZW01Q3A5aHRTMWN1QVVEVnZmTFV0NnpxNDRHRHI5eVN0dTF0TXM4TklsRlFuQlFua2liXy1TZ1RqaUZaUGE4d0xieUJCSmo2LWc?oc=5",
+            "published_at": "2026-12-11T19:13:02+08:00",
+            "published_display": "2026-12-11 19:13",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米18上市4小时销量已超上代同期28小时 - 广州日报新花城",
+            "publisher": "广州日报新花城",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzA3UTR4QTh3RkV3THI5aGIyblZ2T3NwZFptbk9pVzVTYXZsLWs2bE10cTdOVHA5SXJhRDlRbWlKVW9CRTVaLUdCOG9ycTRNMXpxNDQwNjU1dlpaYUNIdXVucV94aVZLUG05aThBX3h1a09QV3VtUWRfamVWdEUtUXpFNUZvQmFienc?oc=5",
+            "published_at": "2026-12-11T19:01:27+08:00",
+            "published_display": "2026-12-11 19:01",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区 - 驱动之家",
+            "publisher": "驱动之家",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOYzlQNlRINUdCNkRhM1FhZFRCY0UwSTI1aXZwS1l5Q3phaE5mdFBFTGttalR1RjE0ZnJ0MlIyb0szeW1LY0ZtY3lCTXB3S3lKelgxQzU3bHg?oc=5",
+            "published_at": "2026-12-11T18:54:00+08:00",
+            "published_display": "2026-12-11 18:54",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米18的价格，你猜对了吗？_公司新闻_财经 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSU2hKcDVSQWUyYS1WUWFSRGdFQTV4N29zbVJjakJ4V0RtNWlvekFhS3lvcVFuYkZ2VW45dDdjRmx2MUJqQlJrUWFCM3RrVjhkMC11QTE0ZkJTTUtUOGVqRg?oc=5",
+            "published_at": "2026-12-11T18:52:28+08:00",
+            "published_display": "2026-12-11 18:52",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米集团-W(01810.HK)12月11日斥资4819.73万港元回购200万股 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRUxFaUxPckVjLVl2SUw1NFJOeURFVlBDQ1E5cW5mSWRIVnh4YjVfV3JDM0EyYXpnUHN6SDVWeVZIZHhhWUFvQTBhM3VZWGdnUS1ZcjR0UFBHRHBDRXBsU1pQUG45amtveEk3aUtkX2xhU19pU2FBTFlxTF9DUGhVUEdWVXdLaEhoOGFZbw?oc=5",
+            "published_at": "2026-12-11T18:40:31+08:00",
+            "published_display": "2026-12-11 18:40",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米集团-W(01810)12月11日斥资4819.73万港元回购200万股_经济时评_财经 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tVmJRTjlxRHlWMml0MnU0UmlTRnpMd2FLVTFpcjNBaWwtSkdxVlpJaHZGS3lwQjcyemFOS2hoUFh3MnhzZVdjNkJ5WjA2THZMMTF6cTZKNXdTLTJtZEh3cg?oc=5",
+            "published_at": "2026-12-11T18:30:35+08:00",
+            "published_display": "2026-12-11 18:30",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米集团-W(01810)12月11日斥资4819.73万港元回购200万股 - 富途牛牛",
+            "publisher": "富途牛牛",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTBkLUZXVFJtQUg4ZHhwcXZNMnNmX0ExNHA3UWJOZEhiZllJdndKQWs0bkU3XzVZczQyOFdGWHFEMEVRZFk5UTgzTllSWGg2T0xGS0FRdzgyVUpyV3VzNlEzdUE5NWM5VGVLelRJVVhxQnJ6eU1yUXZFb3N6ZkZHTmNhZDEwYkFhSzZMUlU5Z1pmak5aeFd0RDVJVGplZw?oc=5",
+            "published_at": "2026-12-11T18:30:35+08:00",
+            "published_display": "2026-12-11 18:30",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-nscale-outlooks-blunt-asian-103805138.html",
+            "published_at": "2026-12-11T18:38:05+08:00",
+            "published_display": "2026-12-11 18:38",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-11 16:00:00 CST",
+          "end": "2026-12-12 00:07:24 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 -1.54%，价格相对平稳",
+        "窗口期内抓取到 8 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "meituan",
+      "company_name": "美团",
+      "ticker": "3690.HK",
+      "market": "港股",
+      "industry": "本地生活服务",
+      "analysis_focus": [
+        "外卖业务",
+        "到店服务",
+        "酒店旅游",
+        "新业务"
+      ],
+      "analysis_date": "2026-12-12",
+      "analysis_time": "2026-12-12 00:07:24 CST",
+      "news_window": {
+        "start": "2026-12-11 16:00:00 CST",
+        "end": "2026-12-12 00:07:24 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-11-30",
+          "open": 69.5,
+          "high": 69.9000015258789,
+          "low": 67.44999694824219,
+          "close": 69.05000305175781,
+          "volume": 101067085
+        },
+        {
+          "date": "2026-12-01",
+          "open": 67.0999984741211,
+          "high": 67.0999984741211,
+          "low": 65.19999694824219,
+          "close": 66.1500015258789,
+          "volume": 51439538
+        },
+        {
+          "date": "2026-12-02",
+          "open": 65.30000305175781,
+          "high": 67.25,
+          "low": 64.0999984741211,
+          "close": 66.5,
+          "volume": 41324830
+        },
+        {
+          "date": "2026-12-03",
+          "open": 66.5,
+          "high": 66.94999694824219,
+          "low": 64.25,
+          "close": 64.94999694824219,
+          "volume": 28214233
+        },
+        {
+          "date": "2026-12-04",
+          "open": 64.19999694824219,
+          "high": 65.0999984741211,
+          "low": 63.0,
+          "close": 63.95000076293945,
+          "volume": 52187273
+        },
+        {
+          "date": "2026-12-07",
+          "open": 63.95000076293945,
+          "high": 67.4000015258789,
+          "low": 63.25,
+          "close": 66.05000305175781,
+          "volume": 43318556
+        },
+        {
+          "date": "2026-12-08",
+          "open": 66.80000305175781,
+          "high": 68.0999984741211,
+          "low": 65.8499984741211,
+          "close": 67.80000305175781,
+          "volume": 33839467
+        },
+        {
+          "date": "2026-12-09",
+          "open": 67.0,
+          "high": 67.5999984741211,
+          "low": 66.0999984741211,
+          "close": 67.19999694824219,
+          "volume": 20892985
+        },
+        {
+          "date": "2026-12-10",
+          "open": 66.5999984741211,
+          "high": 68.9000015258789,
+          "low": 65.80000305175781,
+          "close": 67.75,
+          "volume": 24382142
+        },
+        {
+          "date": "2026-12-11",
+          "open": 67.8499984741211,
+          "high": 72.1500015258789,
+          "low": 67.0999984741211,
+          "close": null,
+          "volume": 71358479
+        }
+      ],
+      "price": {
+        "current": 67.75,
+        "previous": 67.2,
+        "change": 0.55,
+        "change_pct": 0.82,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-10",
+        "close": 67.75,
+        "previous_close": 67.2,
+        "change": 0.55,
+        "change_pct": 0.82,
+        "volume": 24382142
+      },
+      "fundamentals": {
+        "market_cap": 443755364352,
+        "pe_ratio": null,
+        "pb_ratio": 2.474719,
+        "dividend_yield": 0.0,
+        "beta": 0.19,
+        "volume": 71358479,
+        "avg_volume": 33723131,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 美团（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "港股收评：恒科指强势回升涨0.31%，汽车股、航空股成反弹急先锋，美团大涨超6% 提供者格隆汇 - 英为财情 Investing.com",
+            "publisher": "英为财情 Investing.com",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TX0xoNXgyeVVvMXhPVzFTOV8wRFRBUWpRLWppTXNEQ2xXalA3RTR3MThCRTdZTFpDcDFLNEI2SGI1OXZVYndDaXpKRkdSeElzTmxUUndMN25nMmEzVWdhMDBZamZnakZlc2JMb0J5T0s?oc=5",
+            "published_at": "2026-12-11T16:43:00+08:00",
+            "published_display": "2026-12-11 16:43",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "【零售】美团小象超市扬州首店12月11日开业，全国线下门店增至第十家 - 快消品网",
+            "publisher": "快消品网",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KeWpITFJESG5QRmk2YVVzcE82WTV4c2tSVXk5UzB2LVFBLW9QdWlBVVlNVDB6SEdwRTlMdHlvODV4eGZzcHNROHpfMG8zdTF5Z19kZHppWktUMWc?oc=5",
+            "published_at": "2026-12-11T16:33:00+08:00",
+            "published_display": "2026-12-11 16:33",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-nscale-outlooks-blunt-asian-103805138.html",
+            "published_at": "2026-12-11T18:38:05+08:00",
+            "published_display": "2026-12-11 18:38",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-11 16:00:00 CST",
+          "end": "2026-12-12 00:07:24 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 0.82%，价格相对平稳",
+        "窗口期内抓取到 2 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "horizon",
+      "company_name": "地平线机器人",
+      "ticker": "09660.HK",
+      "market": "港股",
+      "industry": "自动驾驶/AI芯片",
+      "analysis_focus": [
+        "AI芯片",
+        "自动驾驶",
+        "合作伙伴",
+        "技术优势"
+      ],
+      "analysis_date": "2026-12-12",
+      "analysis_time": "2026-12-12 00:07:24 CST",
+      "news_window": {
+        "start": "2026-12-11 16:00:00 CST",
+        "end": "2026-12-12 00:07:24 CST"
+      },
+      "success": true,
+      "history": [],
+      "price": {
+        "current": 3.275,
+        "previous": 3.29,
+        "change": -0.015,
+        "change_pct": -0.46,
+        "trend": "下跌",
+        "source": "Sina Finance"
+      },
+      "previous_session": {
+        "date": "2026-12-11",
+        "close": 3.275,
+        "previous_close": 3.29,
+        "change": -0.015,
+        "change_pct": -0.46,
+        "volume": 75488014,
+        "source": "Sina Finance",
+        "source_symbol": "hk09660",
+        "source_url": "https://hq.sinajs.cn/list=hk09660",
+        "open": 3.21,
+        "high": 3.285,
+        "low": 3.14,
+        "raw_name": "地平线机器人－Ｗ"
+      },
+      "fundamentals": {
+        "volume": 75488014
+      },
+      "market_data_source": "Sina Finance",
+      "market_data_notes": [
+        "配置为优先使用新浪财经行情"
+      ],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 09660.HK",
+        "items": [],
+        "error": "所有新闻源在当前窗口内均无结果"
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-nscale-outlooks-blunt-asian-103805138.html",
+            "published_at": "2026-12-11T18:38:05+08:00",
+            "published_display": "2026-12-11 18:38",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-11 16:00:00 CST",
+          "end": "2026-12-12 00:07:24 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 -0.46%，价格相对平稳",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "sanan",
+      "company_name": "三安光电",
+      "ticker": "600703.SS",
+      "market": "A股",
+      "industry": "LED芯片/化合物半导体",
+      "analysis_focus": [
+        "LED芯片",
+        "化合物半导体",
+        "Mini/Micro LED",
+        "碳化硅"
+      ],
+      "analysis_date": "2026-12-12",
+      "analysis_time": "2026-12-12 00:07:24 CST",
+      "news_window": {
+        "start": "2026-12-11 15:00:00 CST",
+        "end": "2026-12-12 00:07:24 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-11-30",
+          "open": 8.109999656677246,
+          "high": 8.449999809265137,
+          "low": 7.96999979019165,
+          "close": 8.420000076293945,
+          "volume": 136475471
+        },
+        {
+          "date": "2026-12-01",
+          "open": 8.369999885559082,
+          "high": 8.449999809265137,
+          "low": 8.15999984741211,
+          "close": 8.220000267028809,
+          "volume": 78965709
+        },
+        {
+          "date": "2026-12-02",
+          "open": 8.350000381469727,
+          "high": 8.399999618530273,
+          "low": 8.170000076293945,
+          "close": 8.329999923706055,
+          "volume": 79323303
+        },
+        {
+          "date": "2026-12-03",
+          "open": 8.260000228881836,
+          "high": 8.4399995803833,
+          "low": 8.180000305175781,
+          "close": 8.34000015258789,
+          "volume": 61816339
+        },
+        {
+          "date": "2026-12-04",
+          "open": 8.359999656677246,
+          "high": 8.449999809265137,
+          "low": 7.860000133514404,
+          "close": 7.880000114440918,
+          "volume": 86444989
+        },
+        {
+          "date": "2026-12-07",
+          "open": 7.800000190734863,
+          "high": 8.25,
+          "low": 7.630000114440918,
+          "close": 7.710000038146973,
+          "volume": 78981049
+        },
+        {
+          "date": "2026-12-08",
+          "open": 7.739999771118164,
+          "high": 8.140000343322754,
+          "low": 7.590000152587891,
+          "close": 8.09000015258789,
+          "volume": 77573562
+        },
+        {
+          "date": "2026-12-09",
+          "open": 8.0,
+          "high": 8.069999694824219,
+          "low": 7.820000171661377,
+          "close": 7.940000057220459,
+          "volume": 53680088
+        },
+        {
+          "date": "2026-12-10",
+          "open": 8.050000190734863,
+          "high": 8.220000267028809,
+          "low": 7.929999828338623,
+          "close": 8.039999961853027,
+          "volume": 67089978
+        },
+        {
+          "date": "2026-12-11",
+          "open": 7.869999885559082,
+          "high": 8.010000228881836,
+          "low": 7.800000190734863,
+          "close": null,
+          "volume": 55925188
+        }
+      ],
+      "price": {
+        "current": 8.04,
+        "previous": 7.94,
+        "change": 0.1,
+        "change_pct": 1.26,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-10",
+        "close": 8.04,
+        "previous_close": 7.94,
+        "change": 0.1,
+        "change_pct": 1.26,
+        "volume": 67089978
+      },
+      "fundamentals": {
+        "market_cap": 39912148992,
+        "pe_ratio": null,
+        "pb_ratio": 1.0871042,
+        "dividend_yield": 0.0,
+        "beta": 1.2,
+        "volume": 55925188,
+        "avg_volume": 78227118,
+        "currency": "CNY"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 600703.SS",
+        "items": [],
+        "error": "所有新闻源在当前窗口内均无结果"
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-nscale-outlooks-blunt-asian-103805138.html",
+            "published_at": "2026-12-11T18:38:05+08:00",
+            "published_display": "2026-12-11 18:38",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-11 16:00:00 CST",
+          "end": "2026-12-12 00:07:24 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 1.26%，价格相对平稳",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    }
+  ]
+}
