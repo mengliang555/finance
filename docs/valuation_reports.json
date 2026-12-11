@@ -1,6 +1,132 @@
 {
   "reports": [
     {
+      "id": "valuation-20261212_014519",
+      "sequence": 21,
+      "version": "v21",
+      "date": "2026-12-12",
+      "generated_at": "2026-12-12T01:45:19.466338+08:00",
+      "htmlPath": "valuation/valuation_20261212_014519.html",
+      "items": [
+        {
+          "name": "小米集团",
+          "ticker": "1810.HK",
+          "market": "港股",
+          "price": 24.28,
+          "pe_ratio": 17.720589,
+          "pb_ratio": 1.9313499,
+          "range_position": 0.133,
+          "rating": "合理",
+          "action": "持有",
+          "position_hint": "持有，单一标的控制在总仓位10%以内，暂不加仓",
+          "action_reason": "股价接近52周低位但低于均线，营收与盈利下滑、自由现金流为负，估值缺乏安全边际，暂观望",
+          "fair_value_range": "22-27 HKD",
+          "confidence": "低",
+          "thesis": "PE约17.7倍、PB约1.9倍对盈利下滑、现金流为负的硬件公司不算便宜；股价处52周区间13%分位、跌破20/60日均线，趋势偏弱，需等业绩企稳信号",
+          "drivers": [
+            "小米18首销超上代同期，手机需求有韧性",
+            "AI眼镜等新品类拓展生态",
+            "股价接近52周低位，估值已部分回落"
+          ],
+          "risks": [
+            "盈利同比大幅下滑，利润率仅约5.7%",
+            "自由现金流为负，经营质量承压",
+            "年化波动率44%，短期趋势偏弱"
+          ],
+          "data_source": "Yahoo Finance",
+          "source": "LLM",
+          "error": ""
+        },
+        {
+          "name": "美团",
+          "ticker": "3690.HK",
+          "market": "港股",
+          "price": 67.75,
+          "pe_ratio": null,
+          "pb_ratio": 2.474719,
+          "range_position": 0.141,
+          "rating": "合理",
+          "action": "持有",
+          "position_hint": "持有，暂不加仓；若回落至61-63 HKD区间可分批建仓不超过5%",
+          "action_reason": "股价接近52周低位但已站上20日均线，估值缺乏PE等核心数据支撑，ROE与自由现金流为负，宜观望",
+          "fair_value_range": "数据不足",
+          "confidence": "低",
+          "thesis": "收入增长21.6%显示业务扩张，但净利率-4.4%、ROE-10.7%、自由现金流为负，盈利质量待验证；股价处52周区间14%分位，前瞻PE约17.7倍，估值中性偏低但缺乏盈利数据佐证",
+          "drivers": [
+            "营收同比增长21.6%",
+            "股价接近52周低位，前瞻PE约17.7倍",
+            "小象超市等新零售线下扩张"
+          ],
+          "risks": [
+            "净利率与ROE为负，盈利能力承压",
+            "自由现金流为负，资本开支压力大",
+            "年化波动率43.9%，股价趋势偏弱"
+          ],
+          "data_source": "Yahoo Finance",
+          "source": "LLM",
+          "error": ""
+        },
+        {
+          "name": "地平线机器人",
+          "ticker": "09660.HK",
+          "market": "港股",
+          "price": 3.275,
+          "pe_ratio": null,
+          "pb_ratio": null,
+          "range_position": 0.064,
+          "rating": "合理",
+          "action": "持有",
+          "position_hint": "持有，暂不加仓，单一标的控制在总仓位10%以内",
+          "action_reason": "股价接近52周低位但缺估值与财务数据，无法判断低估，仅技术面超跌，宜观望",
+          "fair_value_range": "数据不足",
+          "confidence": "低",
+          "thesis": "股价处52周区间6%分位、年内跌三成，技术面超跌；但PE、PB、营收增速等基本面数据全缺，无法做估值锚定，仅能判定当前无高估证据，维持持有",
+          "drivers": [
+            "股价接近52周低位，短期超跌反弹可能",
+            "具身智能世界模型等新品进展带来题材催化",
+            "日均成交量大，流动性尚可"
+          ],
+          "risks": [
+            "缺乏盈利与估值数据，基本面不确定性高",
+            "年化波动率54%，回撤风险大",
+            "A类转B类股份增加流通盘，或带来抛压"
+          ],
+          "data_source": "Tencent Finance",
+          "source": "LLM",
+          "error": ""
+        },
+        {
+          "name": "三安光电",
+          "ticker": "600703.SS",
+          "market": "A股",
+          "price": 8.04,
+          "pe_ratio": null,
+          "pb_ratio": 1.0871042,
+          "range_position": 0.051,
+          "rating": "高估",
+          "action": "减仓",
+          "position_hint": "减仓至不超过总仓位5%，暂不加仓",
+          "action_reason": "亏损且营收下滑26%，股价处52周低位但PB仅1.09，缺乏盈利支撑，趋势仍弱，宜降低暴露。",
+          "fair_value_range": "6.5-8.0 CNY",
+          "confidence": "低",
+          "thesis": "公司处于碳化硅与光芯片扩产期，但当前净利率为负、营收同比下滑26%，forward PE为负说明盈利预期缺失。PB约1.09接近历史低位，估值更多由资产与扩产预期支撑，缺乏盈利锚，短期难言低估。",
+          "drivers": [
+            "8吋碳化硅衬底与外延产能持续扩张",
+            "光芯片产能规划扩至4500片/月",
+            "PB约1.09，资产端提供一定支撑"
+          ],
+          "risks": [
+            "持续亏损、营收下滑，盈利拐点不明",
+            "股价接近52周低点，年化波动率约66%",
+            "扩产资本开支大，回报周期长"
+          ],
+          "data_source": "Yahoo Finance",
+          "source": "LLM",
+          "error": ""
+        }
+      ]
+    },
+    {
       "id": "valuation-20261211_003011",
       "sequence": 20,
       "version": "v20",
