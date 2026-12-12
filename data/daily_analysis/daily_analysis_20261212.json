@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:07:24.634565+08:00",
+  "generated_at": "2026-12-12T23:24:25.346497+08:00",
   "industry_news": {
     "provider": "yfinance",
     "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
@@ -17,7 +17,7 @@
     "error": null,
     "window": {
       "start": "2026-12-11 16:00:00 CST",
-      "end": "2026-12-12 00:07:24 CST"
+      "end": "2026-12-12 23:24:25 CST"
     }
   },
   "results": [
@@ -34,10 +34,10 @@
         "海外市场"
       ],
       "analysis_date": "2026-12-12",
-      "analysis_time": "2026-12-12 00:07:24 CST",
+      "analysis_time": "2026-12-12 23:24:25 CST",
       "news_window": {
         "start": "2026-12-11 16:00:00 CST",
-        "end": "2026-12-12 00:07:24 CST"
+        "end": "2026-12-12 23:24:25 CST"
       },
       "success": true,
       "history": [
@@ -118,33 +118,33 @@
           "open": 23.799999237060547,
           "high": 24.280000686645508,
           "low": 23.719999313354492,
-          "close": null,
-          "volume": 114900714
+          "close": 24.100000381469727,
+          "volume": 114900514
         }
       ],
       "price": {
-        "current": 24.28,
-        "previous": 24.66,
-        "change": -0.38,
-        "change_pct": -1.54,
+        "current": 24.1,
+        "previous": 24.28,
+        "change": -0.18,
+        "change_pct": -0.74,
         "trend": "下跌"
       },
       "previous_session": {
-        "date": "2026-12-10",
-        "close": 24.28,
-        "previous_close": 24.66,
-        "change": -0.38,
-        "change_pct": -1.54,
-        "volume": 86986340
+        "date": "2026-12-11",
+        "close": 24.1,
+        "previous_close": 24.28,
+        "change": -0.18,
+        "change_pct": -0.74,
+        "volume": 114900514
       },
       "fundamentals": {
-        "market_cap": 619629838336,
+        "market_cap": 619583045632,
         "pe_ratio": 17.720589,
         "pb_ratio": 1.9313499,
         "dividend_yield": 0.0,
         "beta": 0.655,
         "volume": 114900714,
-        "avg_volume": 154390246,
+        "avg_volume": 153763425,
         "currency": "HKD"
       },
       "market_data_source": "Yahoo Finance / yfinance",
@@ -154,74 +154,74 @@
         "source": "Google 新闻 RSS: 小米集团（yfinance 无结果，已回退）",
         "items": [
           {
-            "title": "小米AI眼镜Pro搭载恒玄科技BES2800BP芯片 - 新浪网",
-            "publisher": "新浪网",
-            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1czdvN2hoTVZGcHR1M3NRWUtuR3RmSVl1ZFdZdHZXZ0lzWHRtanBuM3ZBaGJCOFExV25mcWJpZ1BKVzNjZl9nZVBOWQ?oc=5",
-            "published_at": "2026-12-11T20:33:38+08:00",
-            "published_display": "2026-12-11 20:33",
-            "source": "google-news-rss",
-            "source_symbol": ""
-          },
-          {
-            "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区 - CSDN",
-            "publisher": "CSDN",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81NEpfcXJZUmk1UUxFZW01Q3A5aHRTMWN1QVVEVnZmTFV0NnpxNDRHRHI5eVN0dTF0TXM4TklsRlFuQlFua2liXy1TZ1RqaUZaUGE4d0xieUJCSmo2LWc?oc=5",
-            "published_at": "2026-12-11T19:13:02+08:00",
-            "published_display": "2026-12-11 19:13",
-            "source": "google-news-rss",
-            "source_symbol": ""
-          },
-          {
-            "title": "小米18上市4小时销量已超上代同期28小时 - 广州日报新花城",
-            "publisher": "广州日报新花城",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzA3UTR4QTh3RkV3THI5aGIyblZ2T3NwZFptbk9pVzVTYXZsLWs2bE10cTdOVHA5SXJhRDlRbWlKVW9CRTVaLUdCOG9ycTRNMXpxNDQwNjU1dlpaYUNIdXVucV94aVZLUG05aThBX3h1a09QV3VtUWRfamVWdEUtUXpFNUZvQmFienc?oc=5",
-            "published_at": "2026-12-11T19:01:27+08:00",
-            "published_display": "2026-12-11 19:01",
-            "source": "google-news-rss",
-            "source_symbol": ""
-          },
-          {
-            "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区 - 驱动之家",
+            "title": "小米18还能逆势卖爆！博主：12+512GB版真香 买了真不亏 - 驱动之家",
             "publisher": "驱动之家",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOYzlQNlRINUdCNkRhM1FhZFRCY0UwSTI1aXZwS1l5Q3phaE5mdFBFTGttalR1RjE0ZnJ0MlIyb0szeW1LY0ZtY3lCTXB3S3lKelgxQzU3bHg?oc=5",
-            "published_at": "2026-12-11T18:54:00+08:00",
-            "published_display": "2026-12-11 18:54",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BZ0FvSG11UHdNVWxZRHRWYUdCdXZIS0VzTDZ4TFdoSkJDSU9TRzZwOEhMeG9NRG9QY001QTFmX19mblBzeDhmX2s3aVV3WXNGMzBkRE5QSmc?oc=5",
+            "published_at": "2026-12-12T21:12:00+08:00",
+            "published_display": "2026-12-12 21:12",
             "source": "google-news-rss",
             "source_symbol": ""
           },
           {
-            "title": "小米18的价格，你猜对了吗？_公司新闻_财经 - 证券之星",
-            "publisher": "证券之星",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSU2hKcDVSQWUyYS1WUWFSRGdFQTV4N29zbVJjakJ4V0RtNWlvekFhS3lvcVFuYkZ2VW45dDdjRmx2MUJqQlJrUWFCM3RrVjhkMC11QTE0ZkJTTUtUOGVqRg?oc=5",
-            "published_at": "2026-12-11T18:52:28+08:00",
-            "published_display": "2026-12-11 18:52",
-            "source": "google-news-rss",
-            "source_symbol": ""
-          },
-          {
-            "title": "小米集团-W(01810.HK)12月11日斥资4819.73万港元回购200万股 - Sohu",
+            "title": "小米投诉删帖！是删还是留？ - Sohu",
             "publisher": "Sohu",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRUxFaUxPckVjLVl2SUw1NFJOeURFVlBDQ1E5cW5mSWRIVnh4YjVfV3JDM0EyYXpnUHN6SDVWeVZIZHhhWUFvQTBhM3VZWGdnUS1ZcjR0UFBHRHBDRXBsU1pQUG45amtveEk3aUtkX2xhU19pU2FBTFlxTF9DUGhVUEdWVXdLaEhoOGFZbw?oc=5",
-            "published_at": "2026-12-11T18:40:31+08:00",
-            "published_display": "2026-12-11 18:40",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPczJNZHJTbURBTVVnR1Q3bnU5NHVhR1FqMXB0VFkwOTRNdXJNdl9NbEJRZnRWcXlRR0d2d0M4czI5TnY1a01UeHoxT29LTExBeVJhdTJoQktDOU5GVmZ6b01nRWNFemk3akdhUkhUd3JOQ3VNSmIxd1h2ZHc5YUJ4YnJaT29xdzd0?oc=5",
+            "published_at": "2026-12-12T16:00:09+08:00",
+            "published_display": "2026-12-12 16:00",
             "source": "google-news-rss",
             "source_symbol": ""
           },
           {
-            "title": "小米集团-W(01810)12月11日斥资4819.73万港元回购200万股_经济时评_财经 - 证券之星",
+            "title": "小米投诉删帖！是删还是留？ - 电子工程专辑EE Times China",
+            "publisher": "电子工程专辑EE Times China",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mOEctTks2NW1YbnJZSGJTMlZLcGFiUXQ3OEpaY3F5NEg1a2RrUDB4TFhyUUYzMEV5MFhlVi1ZdU5BZW1ha0o1a0R6U0IxZ2hENllJ?oc=5",
+            "published_at": "2026-12-12T16:00:00+08:00",
+            "published_display": "2026-12-12 16:00",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "“抢苹果用户”大战！手机内存价格暴涨4倍，小米、华为等加码兼容苹果生态 - 21财经",
+            "publisher": "21财经",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0ZKMWI0aFgweEE1bWRlRzFfaWoyekd2VzFuaG1RMm51eVRDbS04b2h5eHFtXzZmWDZGS055UUR0aTUyTWtLOTFZZkZsOTU0WHNxbS1hMHpkUkp4cHRDdms0bjR3SnJjMnpVcTZuYzJ0T1ppamV6cUlBWEx6cTRiUFlOMnRGaV9VQXpndA?oc=5",
+            "published_at": "2026-12-12T15:45:00+08:00",
+            "published_display": "2026-12-12 15:45",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米发布新一代AI眼镜，为其最高端眼镜产品 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY0l5TGVmMlZQaU1fdzZSTDdUem1fY1UtRkhDS0NjQV9rMEo2eTdTOWNJRU1oNTVpYWNoN2cyaGt6TlhiaFJ1ZEwycC1HMFo4Wmo4cTUySHl6R0ZZemZIX1Rua2ttY0xMYUhTNlBBVEN1QmNrYkh6VlloLWpNYWd0cDViM0ttZ19iOHVkQQ?oc=5",
+            "published_at": "2026-12-12T11:09:00+08:00",
+            "published_display": "2026-12-12 11:09",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米集团期货2701 (MIU2701) 新闻动态 - Moomoo",
+            "publisher": "Moomoo",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lS3otQUwwYm8zaVF0Vi1RdHExcWRORE9BOHRGcUtLekVfX0lyRHpTZS1jRFhzcnFGT0M5WElzY0hiWTBNelNFNElkS1FsSGFYQnhOajZ3TXk0X1BYVC0yZm9wbnlJWGFOaDA2Zk5TVHRUZ281QjMw?oc=5",
+            "published_at": "2026-12-12T07:42:23+08:00",
+            "published_display": "2026-12-12 07:42",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "12月11日港股通信息技术ETF华宝基金份额增加2.19亿份，重仓股联想集团、小米集团-W、中芯国际 - 证券之星",
             "publisher": "证券之星",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tVmJRTjlxRHlWMml0MnU0UmlTRnpMd2FLVTFpcjNBaWwtSkdxVlpJaHZGS3lwQjcyemFOS2hoUFh3MnhzZVdjNkJ5WjA2THZMMTF6cTZKNXdTLTJtZEh3cg?oc=5",
-            "published_at": "2026-12-11T18:30:35+08:00",
-            "published_display": "2026-12-11 18:30",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YV1IzTU50UDNPeEJreGotWHY3WS1Vb3U3cFRCaVdIZzJ4ZGwwZVFOSGo0QVJFbzk0Z05kNXM0SDkzRGR4Yzl4di1aTVI3SjNuejlGM25OdjdlUXpzT29TbEd3?oc=5",
+            "published_at": "2026-12-12T06:34:37+08:00",
+            "published_display": "2026-12-12 06:34",
             "source": "google-news-rss",
             "source_symbol": ""
           },
           {
-            "title": "小米集团-W(01810)12月11日斥资4819.73万港元回购200万股 - 富途牛牛",
-            "publisher": "富途牛牛",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTBkLUZXVFJtQUg4ZHhwcXZNMnNmX0ExNHA3UWJOZEhiZllJdndKQWs0bkU3XzVZczQyOFdGWHFEMEVRZFk5UTgzTllSWGg2T0xGS0FRdzgyVUpyV3VzNlEzdUE5NWM5VGVLelRJVVhxQnJ6eU1yUXZFb3N6ZkZHTmNhZDEwYkFhSzZMUlU5Z1pmak5aeFd0RDVJVGplZw?oc=5",
-            "published_at": "2026-12-11T18:30:35+08:00",
-            "published_display": "2026-12-11 18:30",
+            "title": "投了3500万，浮盈超70亿，雷军的小米又押中一家千亿公司 - 凤凰网财经",
+            "publisher": "凤凰网财经",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9saVVSNXFBTEgxUUJmaDc5VWpOSGtHRFpQa0NBY2JFZ0h6X0xGTGFaVTQ3RDk5Sk1IWlQ3cWRKTWVBbk9wMF93QWRkSnE0cEhM?oc=5",
+            "published_at": "2026-12-11T23:00:00+08:00",
+            "published_display": "2026-12-11 23:00",
             "source": "google-news-rss",
             "source_symbol": ""
           }
@@ -245,11 +245,11 @@
         "error": null,
         "window": {
           "start": "2026-12-11 16:00:00 CST",
-          "end": "2026-12-12 00:07:24 CST"
+          "end": "2026-12-12 23:24:25 CST"
         }
       },
       "conclusion": [
-        "上一交易日收盘波动 -1.54%，价格相对平稳",
+        "上一交易日收盘波动 -0.74%，价格相对平稳",
         "窗口期内抓取到 8 条公司消息，需评估事件影响",
         "窗口期内抓取到 1 条行业消息，需关注板块情绪"
       ]
@@ -267,10 +267,10 @@
         "新业务"
       ],
       "analysis_date": "2026-12-12",
-      "analysis_time": "2026-12-12 00:07:24 CST",
+      "analysis_time": "2026-12-12 23:24:25 CST",
       "news_window": {
         "start": "2026-12-11 16:00:00 CST",
-        "end": "2026-12-12 00:07:24 CST"
+        "end": "2026-12-12 23:24:25 CST"
       },
       "success": true,
       "history": [
@@ -351,24 +351,24 @@
           "open": 67.8499984741211,
           "high": 72.1500015258789,
           "low": 67.0999984741211,
-          "close": null,
-          "volume": 71358479
+          "close": 71.9000015258789,
+          "volume": 71382279
         }
       ],
       "price": {
-        "current": 67.75,
-        "previous": 67.2,
-        "change": 0.55,
-        "change_pct": 0.82,
+        "current": 71.9,
+        "previous": 67.75,
+        "change": 4.15,
+        "change_pct": 6.13,
         "trend": "上涨"
       },
       "previous_session": {
-        "date": "2026-12-10",
-        "close": 67.75,
-        "previous_close": 67.2,
-        "change": 0.55,
-        "change_pct": 0.82,
-        "volume": 24382142
+        "date": "2026-12-11",
+        "close": 71.9,
+        "previous_close": 67.75,
+        "change": 4.15,
+        "change_pct": 6.13,
+        "volume": 71382279
       },
       "fundamentals": {
         "market_cap": 443755364352,
@@ -377,30 +377,113 @@
         "dividend_yield": 0.0,
         "beta": 0.19,
         "volume": 71358479,
-        "avg_volume": 33723131,
+        "avg_volume": 34320895,
         "currency": "HKD"
       },
       "market_data_source": "Yahoo Finance / yfinance",
       "market_data_notes": [],
       "company_news": {
-        "provider": "google-news-rss",
-        "source": "Google 新闻 RSS: 美团（yfinance 无结果，已回退）",
+        "provider": "yfinance",
+        "source": "yfinance news: 3690.HK",
         "items": [
           {
-            "title": "港股收评：恒科指强势回升涨0.31%，汽车股、航空股成反弹急先锋，美团大涨超6% 提供者格隆汇 - 英为财情 Investing.com",
-            "publisher": "英为财情 Investing.com",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TX0xoNXgyeVVvMXhPVzFTOV8wRFRBUWpRLWppTXNEQ2xXalA3RTR3MThCRTdZTFpDcDFLNEI2SGI1OXZVYndDaXpKRkdSeElzTmxUUndMN25nMmEzVWdhMDBZamZnakZlc2JMb0J5T0s?oc=5",
-            "published_at": "2026-12-11T16:43:00+08:00",
-            "published_display": "2026-12-11 16:43",
-            "source": "google-news-rss",
-            "source_symbol": ""
-          },
+            "title": "Meituan’s Billionaire Founder Just Sold $20 Million of Li Auto Stock",
+            "publisher": "24/7 Wall St.",
+            "link": "https://247wallst.com/investing/2026/12/12/meituans-billionaire-founder-just-sold-20-million-of-li-auto-stock/",
+            "published_at": "2026-12-12T20:02:37+08:00",
+            "published_display": "2026-12-12 20:02",
+            "source": "yfinance news",
+            "source_symbol": "3690.HK"
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
           {
-            "title": "【零售】美团小象超市扬州首店12月11日开业，全国线下门店增至第十家 - 快消品网",
-            "publisher": "快消品网",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KeWpITFJESG5QRmk2YVVzcE82WTV4c2tSVXk5UzB2LVFBLW9QdWlBVVlNVDB6SEdwRTlMdHlvODV4eGZzcHNROHpfMG8zdTF5Z19kZHppWktUMWc?oc=5",
-            "published_at": "2026-12-11T16:33:00+08:00",
-            "published_display": "2026-12-11 16:33",
+            "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-nscale-outlooks-blunt-asian-103805138.html",
+            "published_at": "2026-12-11T18:38:05+08:00",
+            "published_display": "2026-12-11 18:38",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-11 16:00:00 CST",
+          "end": "2026-12-12 23:24:25 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘涨幅 6.13%，短线动能偏强",
+        "窗口期内抓取到 1 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "horizon",
+      "company_name": "地平线机器人",
+      "ticker": "09660.HK",
+      "market": "港股",
+      "industry": "自动驾驶/AI芯片",
+      "analysis_focus": [
+        "AI芯片",
+        "自动驾驶",
+        "合作伙伴",
+        "技术优势"
+      ],
+      "analysis_date": "2026-12-12",
+      "analysis_time": "2026-12-12 23:24:25 CST",
+      "news_window": {
+        "start": "2026-12-11 16:00:00 CST",
+        "end": "2026-12-12 23:24:25 CST"
+      },
+      "success": true,
+      "history": [],
+      "price": {
+        "current": 3.275,
+        "previous": 3.29,
+        "change": -0.015,
+        "change_pct": -0.46,
+        "trend": "下跌",
+        "source": "Sina Finance"
+      },
+      "previous_session": {
+        "date": "2026-12-11",
+        "close": 3.275,
+        "previous_close": 3.29,
+        "change": -0.015,
+        "change_pct": -0.46,
+        "volume": 82830814,
+        "source": "Sina Finance",
+        "source_symbol": "hk09660",
+        "source_url": "https://hq.sinajs.cn/list=hk09660",
+        "open": 3.21,
+        "high": 3.285,
+        "low": 3.14,
+        "raw_name": "地平线机器人－Ｗ"
+      },
+      "fundamentals": {
+        "volume": 82830814
+      },
+      "market_data_source": "Sina Finance",
+      "market_data_notes": [
+        "配置为优先使用新浪财经行情"
+      ],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 地平线机器人（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "前地平线世界模型负责人尹炜创业，LogicOrigin拿下超亿元天使轮，牵手Sharpa - 机器人大讲堂",
+            "publisher": "机器人大讲堂",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53aURhVWp4QUhwZXZwckNPSVZrb2Z2MHp4YXJDbFVDS01ZZzF5RldGTEx1RFdiZGJPT2VUSkhIYTAxQ3ZwQnRhdTl6YXlvUQ?oc=5",
+            "published_at": "2026-12-12T02:43:35+08:00",
+            "published_display": "2026-12-12 02:43",
             "source": "google-news-rss",
             "source_symbol": ""
           }
@@ -424,93 +507,12 @@
         "error": null,
         "window": {
           "start": "2026-12-11 16:00:00 CST",
-          "end": "2026-12-12 00:07:24 CST"
-        }
-      },
-      "conclusion": [
-        "上一交易日收盘波动 0.82%，价格相对平稳",
-        "窗口期内抓取到 2 条公司消息，需评估事件影响",
-        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
-      ]
-    },
-    {
-      "company_id": "horizon",
-      "company_name": "地平线机器人",
-      "ticker": "09660.HK",
-      "market": "港股",
-      "industry": "自动驾驶/AI芯片",
-      "analysis_focus": [
-        "AI芯片",
-        "自动驾驶",
-        "合作伙伴",
-        "技术优势"
-      ],
-      "analysis_date": "2026-12-12",
-      "analysis_time": "2026-12-12 00:07:24 CST",
-      "news_window": {
-        "start": "2026-12-11 16:00:00 CST",
-        "end": "2026-12-12 00:07:24 CST"
-      },
-      "success": true,
-      "history": [],
-      "price": {
-        "current": 3.275,
-        "previous": 3.29,
-        "change": -0.015,
-        "change_pct": -0.46,
-        "trend": "下跌",
-        "source": "Sina Finance"
-      },
-      "previous_session": {
-        "date": "2026-12-11",
-        "close": 3.275,
-        "previous_close": 3.29,
-        "change": -0.015,
-        "change_pct": -0.46,
-        "volume": 75488014,
-        "source": "Sina Finance",
-        "source_symbol": "hk09660",
-        "source_url": "https://hq.sinajs.cn/list=hk09660",
-        "open": 3.21,
-        "high": 3.285,
-        "low": 3.14,
-        "raw_name": "地平线机器人－Ｗ"
-      },
-      "fundamentals": {
-        "volume": 75488014
-      },
-      "market_data_source": "Sina Finance",
-      "market_data_notes": [
-        "配置为优先使用新浪财经行情"
-      ],
-      "company_news": {
-        "provider": "yfinance",
-        "source": "yfinance news: 09660.HK",
-        "items": [],
-        "error": "所有新闻源在当前窗口内均无结果"
-      },
-      "industry_news": {
-        "provider": "yfinance",
-        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
-        "items": [
-          {
-            "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
-            "publisher": "MT Newswires",
-            "link": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-nscale-outlooks-blunt-asian-103805138.html",
-            "published_at": "2026-12-11T18:38:05+08:00",
-            "published_display": "2026-12-11 18:38",
-            "source": "yfinance news",
-            "source_symbol": "^HSI"
-          }
-        ],
-        "error": null,
-        "window": {
-          "start": "2026-12-11 16:00:00 CST",
-          "end": "2026-12-12 00:07:24 CST"
+          "end": "2026-12-12 23:24:25 CST"
         }
       },
       "conclusion": [
         "上一交易日收盘波动 -0.46%，价格相对平稳",
+        "窗口期内抓取到 1 条公司消息，需评估事件影响",
         "窗口期内抓取到 1 条行业消息，需关注板块情绪"
       ]
     },
@@ -527,10 +529,10 @@
         "碳化硅"
       ],
       "analysis_date": "2026-12-12",
-      "analysis_time": "2026-12-12 00:07:24 CST",
+      "analysis_time": "2026-12-12 23:24:25 CST",
       "news_window": {
         "start": "2026-12-11 15:00:00 CST",
-        "end": "2026-12-12 00:07:24 CST"
+        "end": "2026-12-12 23:24:25 CST"
       },
       "success": true,
       "history": [
@@ -611,24 +613,24 @@
           "open": 7.869999885559082,
           "high": 8.010000228881836,
           "low": 7.800000190734863,
-          "close": null,
+          "close": 8.0,
           "volume": 55925188
         }
       ],
       "price": {
-        "current": 8.04,
-        "previous": 7.94,
-        "change": 0.1,
-        "change_pct": 1.26,
-        "trend": "上涨"
+        "current": 8.0,
+        "previous": 8.04,
+        "change": -0.04,
+        "change_pct": -0.5,
+        "trend": "下跌"
       },
       "previous_session": {
-        "date": "2026-12-10",
-        "close": 8.04,
-        "previous_close": 7.94,
-        "change": 0.1,
-        "change_pct": 1.26,
-        "volume": 67089978
+        "date": "2026-12-11",
+        "close": 8.0,
+        "previous_close": 8.04,
+        "change": -0.04,
+        "change_pct": -0.5,
+        "volume": 55925188
       },
       "fundamentals": {
         "market_cap": 39912148992,
@@ -637,7 +639,7 @@
         "dividend_yield": 0.0,
         "beta": 1.2,
         "volume": 55925188,
-        "avg_volume": 78227118,
+        "avg_volume": 77849119,
         "currency": "CNY"
       },
       "market_data_source": "Yahoo Finance / yfinance",
@@ -665,11 +667,11 @@
         "error": null,
         "window": {
           "start": "2026-12-11 16:00:00 CST",
-          "end": "2026-12-12 00:07:24 CST"
+          "end": "2026-12-12 23:24:25 CST"
         }
       },
       "conclusion": [
-        "上一交易日收盘波动 1.26%，价格相对平稳",
+        "上一交易日收盘波动 -0.50%，价格相对平稳",
         "窗口期内抓取到 1 条行业消息，需关注板块情绪"
       ]
     }
