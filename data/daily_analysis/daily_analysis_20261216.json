@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-16T04:02:44.712158+08:00",
+  "generated_at": "2026-12-16T20:06:54.456674+08:00",
   "industry_news": {
     "provider": "yfinance",
     "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
     "items": [
       {
-        "title": "AI Fears Weigh on Asian Markets, Closing Tuesday in Red",
+        "title": "Most Asian Markets Fall Wednesday, Weighed by AI, Interest Rate Concerns",
         "publisher": "MT Newswires",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/ai-fears-weigh-asian-markets-114509374.html",
-        "published_at": "2026-12-15T19:45:09+08:00",
-        "published_display": "2026-12-15 19:45",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/most-asian-markets-fall-wednesday-113248125.html",
+        "published_at": "2026-12-16T19:32:48+08:00",
+        "published_display": "2026-12-16 19:32",
         "source": "yfinance news",
         "source_symbol": "^HSI"
       }
     ],
     "error": null,
     "window": {
-      "start": "2026-12-15 16:00:00 CST",
-      "end": "2026-12-16 04:02:44 CST"
+      "start": "2026-12-16 16:00:00 CST",
+      "end": "2026-12-16 20:06:54 CST"
     }
   },
   "results": [
@@ -34,21 +34,13 @@
         "海外市场"
       ],
       "analysis_date": "2026-12-16",
-      "analysis_time": "2026-12-16 04:02:44 CST",
+      "analysis_time": "2026-12-16 20:06:54 CST",
       "news_window": {
-        "start": "2026-12-15 16:00:00 CST",
-        "end": "2026-12-16 04:02:44 CST"
+        "start": "2026-12-16 16:00:00 CST",
+        "end": "2026-12-16 20:06:54 CST"
       },
       "success": true,
       "history": [
-        {
-          "date": "2026-12-02",
-          "open": 25.34000015258789,
-          "high": 25.739999771118164,
-          "low": 24.780000686645508,
-          "close": 24.920000076293945,
-          "volume": 181749918
-        },
         {
           "date": "2026-12-03",
           "open": 25.0,
@@ -118,49 +110,75 @@
           "open": 24.899999618530273,
           "high": 25.360000610351562,
           "low": 24.84000015258789,
-          "close": null,
-          "volume": 81870165
+          "close": 25.100000381469727,
+          "volume": 81869965
+        },
+        {
+          "date": "2026-12-16",
+          "open": 24.940000534057617,
+          "high": 24.940000534057617,
+          "low": 24.360000610351562,
+          "close": 24.639999389648438,
+          "volume": 73791910
         }
       ],
       "price": {
-        "current": 25.2,
-        "previous": 24.1,
-        "change": 1.1,
-        "change_pct": 4.56,
-        "trend": "上涨"
+        "current": 24.64,
+        "previous": 25.1,
+        "change": -0.46,
+        "change_pct": -1.83,
+        "trend": "下跌"
       },
       "previous_session": {
-        "date": "2026-12-14",
-        "close": 25.2,
-        "previous_close": 24.1,
-        "change": 1.1,
-        "change_pct": 4.56,
-        "volume": 153769295
+        "date": "2026-12-16",
+        "close": 24.64,
+        "previous_close": 25.1,
+        "change": -0.46,
+        "change_pct": -1.83,
+        "volume": 73791910
       },
       "fundamentals": {
-        "market_cap": 645291835392,
-        "pe_ratio": 18.057554,
-        "pb_ratio": 2.011489,
+        "market_cap": 633465798656,
+        "pe_ratio": 18.117647,
+        "pb_ratio": 1.9746249,
         "dividend_yield": 0.0,
         "beta": 0.655,
-        "volume": 81870165,
-        "avg_volume": 155699991,
+        "volume": 73791910,
+        "avg_volume": 155823427,
         "currency": "HKD"
       },
       "market_data_source": "Yahoo Finance / yfinance",
       "market_data_notes": [],
       "company_news": {
-        "provider": "yfinance",
-        "source": "yfinance news: 1810.HK",
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 小米集团（yfinance 无结果，已回退）",
         "items": [
           {
-            "title": "Michael Burry Doubles Down on Beaten-Down Hong Kong Stocks",
-            "publisher": "GuruFocus.com",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-doubles-down-beaten-134819532.html",
-            "published_at": "2026-12-15T21:48:19+08:00",
-            "published_display": "2026-12-15 21:48",
-            "source": "yfinance news",
-            "source_symbol": "1810.HK"
+            "title": "显示芯片独角兽集创北方再冲IPO，曾获华为小米vivo投资 - Jiemian.com",
+            "publisher": "Jiemian.com",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPQzNBYmtHWU44NnNQUWYyYU1FMjZJUnhZZTdqdzdHVlFKbDVxSjZDb0JJWXRkLU16ZHB6MUtuTkZzZG1Ed0RjUHhOMWZHLWk2WFU1aHpTQTI?oc=5",
+            "published_at": "2026-12-16T19:17:08+08:00",
+            "published_display": "2026-12-16 19:17",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米在5G-A 及 6G 取得重要突破！手机射频团队论文入选全球半导体与电子器件领域顶会IEDM 2026 - 同花顺",
+            "publisher": "同花顺",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBILW41azl5ZUR0dE5oNWhoTjlqQ0had1dGR2FUaENYWUtwSXl5NFlwajBveTNiNUNNcVBCUFRFV0lXamJmaUt1Q25ENnNwLW1jTUZEczE3cmZRX3Q1REFuRHp3?oc=5",
+            "published_at": "2026-12-16T18:40:32+08:00",
+            "published_display": "2026-12-16 18:40",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "为新一代小金刚预热！卢伟冰：Note系列十二年累计销量517518528台 - 电子工程专辑EE Times China",
+            "publisher": "电子工程专辑EE Times China",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9INGZyQXZELVZkQ01kOVJsM3hRVGkxd0NvNHdxeU9WMEZUNGloRkYzbGY4eVlfYnIwYjlzbjFKa3lKQUVZOXNIR0IzN0RaOEVmNHh3?oc=5",
+            "published_at": "2026-12-16T18:17:00+08:00",
+            "published_display": "2026-12-16 18:17",
+            "source": "google-news-rss",
+            "source_symbol": ""
           }
         ],
         "error": null
@@ -170,24 +188,24 @@
         "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
         "items": [
           {
-            "title": "AI Fears Weigh on Asian Markets, Closing Tuesday in Red",
+            "title": "Most Asian Markets Fall Wednesday, Weighed by AI, Interest Rate Concerns",
             "publisher": "MT Newswires",
-            "link": "https://finance.yahoo.com/markets/world-indices/articles/ai-fears-weigh-asian-markets-114509374.html",
-            "published_at": "2026-12-15T19:45:09+08:00",
-            "published_display": "2026-12-15 19:45",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/most-asian-markets-fall-wednesday-113248125.html",
+            "published_at": "2026-12-16T19:32:48+08:00",
+            "published_display": "2026-12-16 19:32",
             "source": "yfinance news",
             "source_symbol": "^HSI"
           }
         ],
         "error": null,
         "window": {
-          "start": "2026-12-15 16:00:00 CST",
-          "end": "2026-12-16 04:02:44 CST"
+          "start": "2026-12-16 16:00:00 CST",
+          "end": "2026-12-16 20:06:54 CST"
         }
       },
       "conclusion": [
-        "上一交易日收盘涨幅 4.56%，短线动能偏强",
-        "窗口期内抓取到 1 条公司消息，需评估事件影响",
+        "上一交易日收盘波动 -1.83%，价格相对平稳",
+        "窗口期内抓取到 3 条公司消息，需评估事件影响",
         "窗口期内抓取到 1 条行业消息，需关注板块情绪"
       ]
     },
@@ -204,21 +222,13 @@
         "新业务"
       ],
       "analysis_date": "2026-12-16",
-      "analysis_time": "2026-12-16 04:02:44 CST",
+      "analysis_time": "2026-12-16 20:06:54 CST",
       "news_window": {
-        "start": "2026-12-15 16:00:00 CST",
-        "end": "2026-12-16 04:02:44 CST"
+        "start": "2026-12-16 16:00:00 CST",
+        "end": "2026-12-16 20:06:54 CST"
       },
       "success": true,
       "history": [
-        {
-          "date": "2026-12-02",
-          "open": 65.30000305175781,
-          "high": 67.25,
-          "low": 64.0999984741211,
-          "close": 66.5,
-          "volume": 41324830
-        },
         {
           "date": "2026-12-03",
           "open": 66.5,
@@ -288,49 +298,120 @@
           "open": 71.30000305175781,
           "high": 71.4000015258789,
           "low": 69.69999694824219,
-          "close": null,
-          "volume": 27258929
+          "close": 70.44999694824219,
+          "volume": 27403229
+        },
+        {
+          "date": "2026-12-16",
+          "open": 69.9000015258789,
+          "high": 69.9000015258789,
+          "low": 67.1500015258789,
+          "close": 68.94999694824219,
+          "volume": 31522401
         }
       ],
       "price": {
-        "current": 71.7,
-        "previous": 71.9,
-        "change": -0.2,
-        "change_pct": -0.28,
+        "current": 68.95,
+        "previous": 70.45,
+        "change": -1.5,
+        "change_pct": -2.13,
         "trend": "下跌"
       },
       "previous_session": {
-        "date": "2026-12-14",
-        "close": 71.7,
-        "previous_close": 71.9,
-        "change": -0.2,
-        "change_pct": -0.28,
-        "volume": 36208901
+        "date": "2026-12-16",
+        "close": 68.95,
+        "previous_close": 70.45,
+        "change": -1.5,
+        "change_pct": -2.13,
+        "volume": 31522401
       },
       "fundamentals": {
-        "market_cap": 434806194176,
+        "market_cap": 425548414976,
         "pe_ratio": null,
-        "pb_ratio": 2.4248116,
+        "pb_ratio": 2.3731833,
         "dividend_yield": 0.0,
         "beta": 0.19,
-        "volume": 27258929,
-        "avg_volume": 34940779,
+        "volume": 31522401,
+        "avg_volume": 35112645,
         "currency": "HKD"
       },
       "market_data_source": "Yahoo Finance / yfinance",
       "market_data_notes": [],
       "company_news": {
-        "provider": "yfinance",
-        "source": "yfinance news: 3690.HK",
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 美团（yfinance 无结果，已回退）",
         "items": [
           {
-            "title": "Michael Burry Doubles Down on Beaten-Down Hong Kong Stocks",
-            "publisher": "GuruFocus.com",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-doubles-down-beaten-134819532.html",
-            "published_at": "2026-12-15T21:48:19+08:00",
-            "published_display": "2026-12-15 21:48",
-            "source": "yfinance news",
-            "source_symbol": "3690.HK"
+            "title": "美团AI浏览器Tabbit 2.0上线，并同步启用中文名 - 三易生活",
+            "publisher": "三易生活",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44ZTVPOUZEQXFaRHZNOEdMRFRYb201WEdxRU45V09qM1dtUlJNblgwa2stNllYS0d5a2Z2T0dhVU5EaUo3RGZsTHliX25kbU90bzRMOTloZ1RqemtkOEo2UDhTNjdSNWlK?oc=5",
+            "published_at": "2026-12-16T19:51:25+08:00",
+            "published_display": "2026-12-16 19:51",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团新AI浏览器上线，页问的未来怎么看？ - 手机新浪网",
+            "publisher": "手机新浪网",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56RC0xOHR3WVJzVm5rd09HbDNkeHh2VkNnNlN5cktlR2Q1ZnhmSEVFTUhuVlZqUS16d1VMOTEzY3pBUG5DOWEyZ3Jsc19OcGNsNTlkTkJkWHRXNW1uRVJaVHBKWHRoZUtHRkxEd0Ribmo?oc=5",
+            "published_at": "2026-12-16T19:15:59+08:00",
+            "published_display": "2026-12-16 19:15",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "散播“骑手生日封号”谣言账号被封， 美团：绝不原谅传谣牟利者 - 新京报",
+            "publisher": "新京报",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12Z1BjZ0ZQMFdPaUx0aDRoWnU3VnVKc1p5R2N0QlgwZnl6UzdrdFdxaGlOUlJpSUtnTFUtUWxfVTFNQUVRX2JMdFlFM2hqWVphanJENjhLTmpxTzdPRjJST3JlRTY?oc=5",
+            "published_at": "2026-12-16T19:00:00+08:00",
+            "published_display": "2026-12-16 19:00",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "资金动向 | 北水净买入港股超65亿港元，连续10日加仓MINIMAX - Moomoo",
+            "publisher": "Moomoo",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAybnoyUlVNdzBZSmwxaEdXRy1JakdXcWllRHctRmJPS1dKOUlrSDYzMGgxQkQ1QVZ0alVTOWlQTDdQUlpmNmRCZFdTcERnaEl2VkdlWW5GNUNYYWR1?oc=5",
+            "published_at": "2026-12-16T18:14:41+08:00",
+            "published_display": "2026-12-16 18:14",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团创始人王兴，连续8个交易日减持理想汽车股票，套现超8亿港元！理想：就此事不予回应 - 每日经济新闻",
+            "publisher": "每日经济新闻",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZVGNTMXRXU2xlZHB1NFFSVGRxT25pc1VSYTVHVzd5LVZyZWxJQlkwTWlfcE0zVkdudERIT3ptZDdOMGFKVVZJSm9Ba3N3VE92Z25zOG1mRTJodFhJTzJ3Y2ZPZ09Zdw?oc=5",
+            "published_at": "2026-12-16T18:11:00+08:00",
+            "published_display": "2026-12-16 18:11",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "实测美团Tabbit：AI浏览器是不是伪命题？ - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVM1QWpkUHlhQ1ZQSzd0ZW1Db0hFeVVRTHZVTzlmOGI4UUNEN0FESjBPWC1ZTFk5RHhxeVlpbzdtU2o4R01uVTduMW9QNnpoSEVOaDFDTHZuX2FBSFJlSThqU1FOQV9wdDhZTDBmcmxMaDFFejBKVk1PTHcyQUJHX3R5elZPTGEy?oc=5",
+            "published_at": "2026-12-16T17:38:52+08:00",
+            "published_display": "2026-12-16 17:38",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "广州好运猫探店：1.9元烤肠，24小时营业，美团在下什么棋？ - 21财经",
+            "publisher": "21财经",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLUxTaFVUOUNzVkdKdVFmVXE5UG5QRjlVUG1zUEEzeDFIWlVFVTVvaXp3dHFKTndHRDVjdmlXbFRTWHM2Q0NIVkxZcHpON2dSMWpfajFidUhMTUJRZlZ3SGdhbW5hanFjZEc4M1ltN25tY1BZd2k5Y3hEMm9HQ3I5X0JwdE9ZRUtTOUt5Yg?oc=5",
+            "published_at": "2026-12-16T17:00:00+08:00",
+            "published_display": "2026-12-16 17:00",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团为何突然迷上开店？ - 风闻",
+            "publisher": "风闻",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaRnpPVjgxMVhwQXBJVUdDNzJvOExSc0gwei05NWo2eVF6dFVpUXpfdFhWeVhGNGkxYUh4ZFB3WWxnT1ZhU0JhdzdwNFFRVWluSFFsRjRiM0drT09XUU9DS1MxQm4ySDJTSUE?oc=5",
+            "published_at": "2026-12-16T16:39:43+08:00",
+            "published_display": "2026-12-16 16:39",
+            "source": "google-news-rss",
+            "source_symbol": ""
           }
         ],
         "error": null
@@ -340,24 +421,24 @@
         "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
         "items": [
           {
-            "title": "AI Fears Weigh on Asian Markets, Closing Tuesday in Red",
+            "title": "Most Asian Markets Fall Wednesday, Weighed by AI, Interest Rate Concerns",
             "publisher": "MT Newswires",
-            "link": "https://finance.yahoo.com/markets/world-indices/articles/ai-fears-weigh-asian-markets-114509374.html",
-            "published_at": "2026-12-15T19:45:09+08:00",
-            "published_display": "2026-12-15 19:45",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/most-asian-markets-fall-wednesday-113248125.html",
+            "published_at": "2026-12-16T19:32:48+08:00",
+            "published_display": "2026-12-16 19:32",
             "source": "yfinance news",
             "source_symbol": "^HSI"
           }
         ],
         "error": null,
         "window": {
-          "start": "2026-12-15 16:00:00 CST",
-          "end": "2026-12-16 04:02:44 CST"
+          "start": "2026-12-16 16:00:00 CST",
+          "end": "2026-12-16 20:06:54 CST"
         }
       },
       "conclusion": [
-        "上一交易日收盘波动 -0.28%，价格相对平稳",
-        "窗口期内抓取到 1 条公司消息，需评估事件影响",
+        "上一交易日收盘跌幅 2.13%，短线承压",
+        "窗口期内抓取到 8 条公司消息，需评估事件影响",
         "窗口期内抓取到 1 条行业消息，需关注板块情绪"
       ]
     },
@@ -374,71 +455,82 @@
         "技术优势"
       ],
       "analysis_date": "2026-12-16",
-      "analysis_time": "2026-12-16 04:02:44 CST",
+      "analysis_time": "2026-12-16 20:06:54 CST",
       "news_window": {
-        "start": "2026-12-15 16:00:00 CST",
-        "end": "2026-12-16 04:02:44 CST"
+        "start": "2026-12-16 16:00:00 CST",
+        "end": "2026-12-16 20:06:54 CST"
       },
       "success": true,
       "history": [],
       "price": {
-        "current": 3.415,
-        "previous": 3.455,
-        "change": -0.04,
-        "change_pct": -1.16,
+        "current": 3.39,
+        "previous": 3.415,
+        "change": -0.025,
+        "change_pct": -0.73,
         "trend": "下跌",
         "source": "Sina Finance"
       },
       "previous_session": {
-        "date": "2026-12-15",
-        "close": 3.415,
-        "previous_close": 3.455,
-        "change": -0.04,
-        "change_pct": -1.16,
-        "volume": 92593969,
+        "date": "2026-12-16",
+        "close": 3.39,
+        "previous_close": 3.415,
+        "change": -0.025,
+        "change_pct": -0.73,
+        "volume": 67883606,
         "source": "Sina Finance",
         "source_symbol": "hk09660",
         "source_url": "https://hq.sinajs.cn/list=hk09660",
-        "open": 3.42,
-        "high": 3.485,
-        "low": 3.355,
+        "open": 3.435,
+        "high": 3.46,
+        "low": 3.35,
         "raw_name": "地平线机器人－Ｗ"
       },
       "fundamentals": {
-        "volume": 92593969
+        "volume": 67883606
       },
       "market_data_source": "Sina Finance",
       "market_data_notes": [
         "配置为优先使用新浪财经行情"
       ],
       "company_news": {
-        "provider": "yfinance",
-        "source": "yfinance news: 09660.HK",
-        "items": [],
-        "error": "所有新闻源在当前窗口内均无结果"
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 地平线机器人（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "祝贺地平线 HWM-0 成功发布！光轮智能以大规模人类数据 EgoSuite 支撑统一世界建模 - 具身之家",
+            "publisher": "具身之家",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TNWotSUJ3NHBqSE5jclJWQkstUFdPM1RYZ00tcmNWelU1SFNDTmFmRkt3Vi1FV2c3Z29YcGxqbnhieFBUTFl3ZlNGTjU?oc=5",
+            "published_at": "2026-12-16T18:29:06+08:00",
+            "published_display": "2026-12-16 18:29",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
       },
       "industry_news": {
         "provider": "yfinance",
         "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
         "items": [
           {
-            "title": "AI Fears Weigh on Asian Markets, Closing Tuesday in Red",
+            "title": "Most Asian Markets Fall Wednesday, Weighed by AI, Interest Rate Concerns",
             "publisher": "MT Newswires",
-            "link": "https://finance.yahoo.com/markets/world-indices/articles/ai-fears-weigh-asian-markets-114509374.html",
-            "published_at": "2026-12-15T19:45:09+08:00",
-            "published_display": "2026-12-15 19:45",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/most-asian-markets-fall-wednesday-113248125.html",
+            "published_at": "2026-12-16T19:32:48+08:00",
+            "published_display": "2026-12-16 19:32",
             "source": "yfinance news",
             "source_symbol": "^HSI"
           }
         ],
         "error": null,
         "window": {
-          "start": "2026-12-15 16:00:00 CST",
-          "end": "2026-12-16 04:02:44 CST"
+          "start": "2026-12-16 16:00:00 CST",
+          "end": "2026-12-16 20:06:54 CST"
         }
       },
       "conclusion": [
-        "上一交易日收盘波动 -1.16%，价格相对平稳",
+        "上一交易日收盘波动 -0.73%，价格相对平稳",
+        "窗口期内抓取到 1 条公司消息，需评估事件影响",
         "窗口期内抓取到 1 条行业消息，需关注板块情绪"
       ]
     },
@@ -455,21 +547,13 @@
         "碳化硅"
       ],
       "analysis_date": "2026-12-16",
-      "analysis_time": "2026-12-16 04:02:44 CST",
+      "analysis_time": "2026-12-16 20:06:54 CST",
       "news_window": {
-        "start": "2026-12-15 15:00:00 CST",
-        "end": "2026-12-16 04:02:44 CST"
+        "start": "2026-12-16 15:00:00 CST",
+        "end": "2026-12-16 20:06:54 CST"
       },
       "success": true,
       "history": [
-        {
-          "date": "2026-12-02",
-          "open": 8.350000381469727,
-          "high": 8.399999618530273,
-          "low": 8.170000076293945,
-          "close": 8.329999923706055,
-          "volume": 79323303
-        },
         {
           "date": "2026-12-03",
           "open": 8.260000228881836,
@@ -539,76 +623,73 @@
           "open": 7.989999771118164,
           "high": 8.039999961853027,
           "low": 7.860000133514404,
-          "close": null,
+          "close": 8.0,
           "volume": 47565303
+        },
+        {
+          "date": "2026-12-16",
+          "open": 7.940000057220459,
+          "high": 8.069999694824219,
+          "low": 7.860000133514404,
+          "close": 8.010000228881836,
+          "volume": 48171769
         }
       ],
       "price": {
-        "current": 8.07,
+        "current": 8.01,
         "previous": 8.0,
-        "change": 0.07,
-        "change_pct": 0.87,
+        "change": 0.01,
+        "change_pct": 0.13,
         "trend": "上涨"
       },
       "previous_session": {
-        "date": "2026-12-14",
-        "close": 8.07,
+        "date": "2026-12-16",
+        "close": 8.01,
         "previous_close": 8.0,
-        "change": 0.07,
-        "change_pct": 0.87,
-        "volume": 50303344
+        "change": 0.01,
+        "change_pct": 0.13,
+        "volume": 48171769
       },
       "fundamentals": {
-        "market_cap": 39912148992,
+        "market_cap": 39962042368,
         "pe_ratio": null,
-        "pb_ratio": 1.0871042,
+        "pb_ratio": 1.0884631,
         "dividend_yield": 0.0,
         "beta": 1.2,
-        "volume": 47565303,
-        "avg_volume": 77639931,
+        "volume": 48171769,
+        "avg_volume": 76933908,
         "currency": "CNY"
       },
       "market_data_source": "Yahoo Finance / yfinance",
       "market_data_notes": [],
       "company_news": {
-        "provider": "google-news-rss",
-        "source": "Google 新闻 RSS: 三安光电（yfinance 无结果，已回退）",
-        "items": [
-          {
-            "title": "股票行情快报：三安光电（600703）12月15日主力资金净卖出2341.00万元_主力研究 - 证券之星",
-            "publisher": "证券之星",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3TDlNZEdMMnRGdEdYMmdBUHBqTkVkTDNJR19xak5wM2RHLVBBTW1LYlMwTGkyX2IxOG5JTGhKSlBmUHJ0TXpPazNWLWZHMUN4a2dGRmRFc2dHbG16WFU1SGRB?oc=5",
-            "published_at": "2026-12-15T19:25:36+08:00",
-            "published_display": "2026-12-15 19:25",
-            "source": "google-news-rss",
-            "source_symbol": ""
-          }
-        ],
-        "error": null
+        "provider": "yfinance",
+        "source": "yfinance news: 600703.SS",
+        "items": [],
+        "error": "所有新闻源在当前窗口内均无结果"
       },
       "industry_news": {
         "provider": "yfinance",
         "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
         "items": [
           {
-            "title": "AI Fears Weigh on Asian Markets, Closing Tuesday in Red",
+            "title": "Most Asian Markets Fall Wednesday, Weighed by AI, Interest Rate Concerns",
             "publisher": "MT Newswires",
-            "link": "https://finance.yahoo.com/markets/world-indices/articles/ai-fears-weigh-asian-markets-114509374.html",
-            "published_at": "2026-12-15T19:45:09+08:00",
-            "published_display": "2026-12-15 19:45",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/most-asian-markets-fall-wednesday-113248125.html",
+            "published_at": "2026-12-16T19:32:48+08:00",
+            "published_display": "2026-12-16 19:32",
             "source": "yfinance news",
             "source_symbol": "^HSI"
           }
         ],
         "error": null,
         "window": {
-          "start": "2026-12-15 16:00:00 CST",
-          "end": "2026-12-16 04:02:44 CST"
+          "start": "2026-12-16 16:00:00 CST",
+          "end": "2026-12-16 20:06:54 CST"
         }
       },
       "conclusion": [
-        "上一交易日收盘波动 0.87%，价格相对平稳",
-        "窗口期内抓取到 1 条公司消息，需评估事件影响",
+        "上一交易日收盘波动 0.13%，价格相对平稳",
         "窗口期内抓取到 1 条行业消息，需关注板块情绪"
       ]
     }
