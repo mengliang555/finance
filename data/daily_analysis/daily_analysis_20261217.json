@@ -1,0 +1,762 @@
+{
+  "generated_at": "2026-12-17T14:55:16.217152+08:00",
+  "industry_news": {
+    "provider": "yfinance",
+    "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+    "items": [
+      {
+        "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+        "publisher": "Associated Press",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html",
+        "published_at": "2026-12-17T13:06:24+08:00",
+        "published_display": "2026-12-17 13:06",
+        "source": "yfinance news",
+        "source_symbol": "000001.SS"
+      },
+      {
+        "title": "Most Asian Markets Fall Wednesday, Weighed by AI, Interest Rate Concerns",
+        "publisher": "MT Newswires",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/most-asian-markets-fall-wednesday-113248125.html",
+        "published_at": "2026-12-16T19:32:48+08:00",
+        "published_display": "2026-12-16 19:32",
+        "source": "yfinance news",
+        "source_symbol": "^HSI"
+      }
+    ],
+    "error": null,
+    "window": {
+      "start": "2026-12-16 16:00:00 CST",
+      "end": "2026-12-17 14:55:16 CST"
+    }
+  },
+  "results": [
+    {
+      "company_id": "xiaomi",
+      "company_name": "小米集团",
+      "ticker": "1810.HK",
+      "market": "港股",
+      "industry": "消费电子/智能硬件",
+      "analysis_focus": [
+        "智能手机",
+        "IoT",
+        "汽车业务",
+        "海外市场"
+      ],
+      "analysis_date": "2026-12-17",
+      "analysis_time": "2026-12-17 14:55:16 CST",
+      "news_window": {
+        "start": "2026-12-16 16:00:00 CST",
+        "end": "2026-12-17 14:55:16 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-04",
+          "open": 24.219999313354492,
+          "high": 24.8799991607666,
+          "low": 23.719999313354492,
+          "close": 24.020000457763672,
+          "volume": 258593674
+        },
+        {
+          "date": "2026-12-07",
+          "open": 24.020000457763672,
+          "high": 24.68000030517578,
+          "low": 23.559999465942383,
+          "close": 24.200000762939453,
+          "volume": 201846970
+        },
+        {
+          "date": "2026-12-08",
+          "open": 24.239999771118164,
+          "high": 25.360000610351562,
+          "low": 24.239999771118164,
+          "close": 24.959999084472656,
+          "volume": 176629048
+        },
+        {
+          "date": "2026-12-09",
+          "open": 25.020000457763672,
+          "high": 25.3799991607666,
+          "low": 24.639999389648438,
+          "close": 24.65999984741211,
+          "volume": 104596583
+        },
+        {
+          "date": "2026-12-10",
+          "open": 24.520000457763672,
+          "high": 24.719999313354492,
+          "low": 24.239999771118164,
+          "close": 24.280000686645508,
+          "volume": 86986340
+        },
+        {
+          "date": "2026-12-11",
+          "open": 23.799999237060547,
+          "high": 24.280000686645508,
+          "low": 23.719999313354492,
+          "close": 24.100000381469727,
+          "volume": 114900514
+        },
+        {
+          "date": "2026-12-14",
+          "open": 24.34000015258789,
+          "high": 25.540000915527344,
+          "low": 24.31999969482422,
+          "close": 25.200000762939453,
+          "volume": 153769295
+        },
+        {
+          "date": "2026-12-15",
+          "open": 24.899999618530273,
+          "high": 25.360000610351562,
+          "low": 24.84000015258789,
+          "close": 25.100000381469727,
+          "volume": 81869965
+        },
+        {
+          "date": "2026-12-16",
+          "open": 24.940000534057617,
+          "high": 24.940000534057617,
+          "low": 24.360000610351562,
+          "close": 24.639999389648438,
+          "volume": 73791310
+        },
+        {
+          "date": "2026-12-17",
+          "open": 24.399999618530273,
+          "high": 24.6200008392334,
+          "low": 24.18000030517578,
+          "close": 24.280000686645508,
+          "volume": 58181327
+        }
+      ],
+      "price": {
+        "current": 24.28,
+        "previous": 24.64,
+        "change": -0.36,
+        "change_pct": -1.46,
+        "trend": "下跌"
+      },
+      "previous_session": {
+        "date": "2026-12-16",
+        "close": 24.64,
+        "previous_close": 25.1,
+        "change": -0.46,
+        "change_pct": -1.83,
+        "volume": 73791310
+      },
+      "fundamentals": {
+        "market_cap": 624210608128,
+        "pe_ratio": 17.467627,
+        "pb_ratio": 1.9457749,
+        "dividend_yield": 0.0,
+        "beta": 0.655,
+        "volume": 58181327,
+        "avg_volume": 154521330,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 小米集团（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "卢伟冰晒REDMI Note成绩：十二年累计销量超5.17亿台 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN05HY3V5bHA4UWZCSDhqeXU5WHN5OGFuV3lBMGJVdHVMREMxYngyYUpPaGlYRVJBamU4dng2TWozbG5wbXZxd3F3bjJxMUR2MXdNdHBJdG9CZzRlWjVreHQ4enE2anZCLVFGLW5PUzJBdTVWT3ZVMGZSYi16azJRWlhpX05meWMteDdZTg?oc=5",
+            "published_at": "2026-12-17T14:28:51+08:00",
+            "published_display": "2026-12-17 14:28",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米华为供应商启动IPO，拟冲刺北交所 - 京报网",
+            "publisher": "京报网",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qcC0yaFV2MmI0R2M0WEZzUTE1NnZ4bXpHdFk0TUJSQjU0dVlrQTJzZlNTTldvckcwRlY2SWpiTmRHYmtZaXhKZUdKOHV6X1k5TEhBQ01YVGZLRnl2ZkE?oc=5",
+            "published_at": "2026-12-17T11:44:39+08:00",
+            "published_display": "2026-12-17 11:44",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "抗摔与防水能力远超国标，REDMI Note 18 Pro系列使用更放心 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYmdtLVpsZjdnNG52RWxYSE1oZjFxUG5kRG4wSXRFOHBRZmEyaDJ2LUpoYXMxNzdWc2VocmNUQTh2aG5mTjhEQ1pnVFpIUE9tUDRoejRqODZFY1I3NjNDYUhILWdfcVNGcFRDZXhwazhUSGxzNDhRRzBHcEZINHpicDIyT1dkUEZ1?oc=5",
+            "published_at": "2026-12-17T10:47:00+08:00",
+            "published_display": "2026-12-17 10:47",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "REDMI Note 18 Pro系列防护升级：至高支持IP69K_热点资讯 - 安兔兔",
+            "publisher": "安兔兔",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aT1E1MHVSQnNsLTJ5MzJjSEdBX3dIRGpreS14REE5TDM2UTcwQlY3T09rQmdvR1hLRzVnY0VHdEhRbGEyYTB2Vw?oc=5",
+            "published_at": "2026-12-17T10:27:25+08:00",
+            "published_display": "2026-12-17 10:27",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "IP66/IP68/IP69/IP69K防水大满贯！REDMI Note 18 Pro系列防水远超国标 - 驱动之家",
+            "publisher": "驱动之家",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YZWZIek5aakN0Rm0tRW9wQTU4Q2R6TndhNWV2NGQwaW5wejE1VWhURkljVUtPM0xqajJVNlRqWU5BdlJCbWNVVE0yejg2MVhXVlpidDg0LUE?oc=5",
+            "published_at": "2026-12-17T10:17:00+08:00",
+            "published_display": "2026-12-17 10:17",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米、华为供应商合川智能，启动北交所IPO辅导 - 大河财立方",
+            "publisher": "大河财立方",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxb2x0bDJYSzdabDRLSk5UV094cm1oeHkzRFhsOE5zN284ejVfdy1lN0s4NGRaRlY2ZzFNMjJvTlpnVFBKUXVFY0tnSHY4b21Md3hhVUJ3WFZTbi1zdVFTY25HY1RsUjBDY292SVdVNWR6Q0J1?oc=5",
+            "published_at": "2026-12-17T09:57:01+08:00",
+            "published_display": "2026-12-17 09:57",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米国内最大供应商，启动IPO - 大河财立方",
+            "publisher": "大河财立方",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wTlAxNnZNUmV0bW5PNkJuYTljNlBLVHJBUnBHVUFGa1hPTmJXSHptTDFYZnhLNi12NGxFTWhjbDZNOHZQc041ajAwcUY5YURPUWk0?oc=5",
+            "published_at": "2026-12-17T09:28:36+08:00",
+            "published_display": "2026-12-17 09:28",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "抗摔！REDMI Note 18 Pro系列通过三大权威机构认证 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRXR0am1ZdkRHeTU0TUxVSDVvWFdRQktYRC1hVjVfMGtpSEszMDZmNnNIVE14NE4tamhhZUhOS0MwZ1cwem9wRWtlZFROdkRPcTVwQnkycDJFQWFhdzJxMDdnVFpGenhzekZfNFVsRGpGU0JvbGZRQ0kwQzlMUDFXc2EtMHA5WXA0?oc=5",
+            "published_at": "2026-12-17T09:17:04+08:00",
+            "published_display": "2026-12-17 09:17",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+            "publisher": "Associated Press",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html",
+            "published_at": "2026-12-17T13:06:24+08:00",
+            "published_display": "2026-12-17 13:06",
+            "source": "yfinance news",
+            "source_symbol": "000001.SS"
+          },
+          {
+            "title": "Most Asian Markets Fall Wednesday, Weighed by AI, Interest Rate Concerns",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/most-asian-markets-fall-wednesday-113248125.html",
+            "published_at": "2026-12-16T19:32:48+08:00",
+            "published_display": "2026-12-16 19:32",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-16 16:00:00 CST",
+          "end": "2026-12-17 14:55:16 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 -1.83%，价格相对平稳",
+        "窗口期内抓取到 8 条公司消息，需评估事件影响",
+        "窗口期内抓取到 2 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "meituan",
+      "company_name": "美团",
+      "ticker": "3690.HK",
+      "market": "港股",
+      "industry": "本地生活服务",
+      "analysis_focus": [
+        "外卖业务",
+        "到店服务",
+        "酒店旅游",
+        "新业务"
+      ],
+      "analysis_date": "2026-12-17",
+      "analysis_time": "2026-12-17 14:55:16 CST",
+      "news_window": {
+        "start": "2026-12-16 16:00:00 CST",
+        "end": "2026-12-17 14:55:16 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-04",
+          "open": 64.19999694824219,
+          "high": 65.0999984741211,
+          "low": 63.0,
+          "close": 63.95000076293945,
+          "volume": 52187273
+        },
+        {
+          "date": "2026-12-07",
+          "open": 63.95000076293945,
+          "high": 67.4000015258789,
+          "low": 63.25,
+          "close": 66.05000305175781,
+          "volume": 43318556
+        },
+        {
+          "date": "2026-12-08",
+          "open": 66.80000305175781,
+          "high": 68.0999984741211,
+          "low": 65.8499984741211,
+          "close": 67.80000305175781,
+          "volume": 33839467
+        },
+        {
+          "date": "2026-12-09",
+          "open": 67.0,
+          "high": 67.5999984741211,
+          "low": 66.0999984741211,
+          "close": 67.19999694824219,
+          "volume": 20892985
+        },
+        {
+          "date": "2026-12-10",
+          "open": 66.5999984741211,
+          "high": 68.9000015258789,
+          "low": 65.80000305175781,
+          "close": 67.75,
+          "volume": 24382142
+        },
+        {
+          "date": "2026-12-11",
+          "open": 67.8499984741211,
+          "high": 72.1500015258789,
+          "low": 67.0999984741211,
+          "close": 71.9000015258789,
+          "volume": 71382279
+        },
+        {
+          "date": "2026-12-14",
+          "open": 72.8499984741211,
+          "high": 73.4000015258789,
+          "low": 71.25,
+          "close": 71.69999694824219,
+          "volume": 36208901
+        },
+        {
+          "date": "2026-12-15",
+          "open": 71.30000305175781,
+          "high": 71.4000015258789,
+          "low": 69.69999694824219,
+          "close": 70.44999694824219,
+          "volume": 27403229
+        },
+        {
+          "date": "2026-12-16",
+          "open": 69.9000015258789,
+          "high": 69.9000015258789,
+          "low": 67.1500015258789,
+          "close": 68.94999694824219,
+          "volume": 31611401
+        },
+        {
+          "date": "2026-12-17",
+          "open": 68.30000305175781,
+          "high": 69.19999694824219,
+          "low": 67.69999694824219,
+          "close": 68.4000015258789,
+          "volume": 13929509
+        }
+      ],
+      "price": {
+        "current": 68.4,
+        "previous": 68.95,
+        "change": -0.55,
+        "change_pct": -0.8,
+        "trend": "下跌"
+      },
+      "previous_session": {
+        "date": "2026-12-16",
+        "close": 68.95,
+        "previous_close": 70.45,
+        "change": -1.5,
+        "change_pct": -2.13,
+        "volume": 31611401
+      },
+      "fundamentals": {
+        "market_cap": 422153945088,
+        "pe_ratio": null,
+        "pb_ratio": 2.354253,
+        "dividend_yield": 0.0,
+        "beta": 0.19,
+        "volume": 13929509,
+        "avg_volume": 35057070,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 3690.HK",
+        "items": [
+          {
+            "title": "Michael Burry Is Hunting for Bargains in China: 2 ETFs that Could Ride the 2027 Rebound",
+            "publisher": "Benzinga",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-hunting-bargains-china-133012145.html",
+            "published_at": "2026-12-16T21:30:12+08:00",
+            "published_display": "2026-12-16 21:30",
+            "source": "yfinance news",
+            "source_symbol": "3690.HK"
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+            "publisher": "Associated Press",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html",
+            "published_at": "2026-12-17T13:06:24+08:00",
+            "published_display": "2026-12-17 13:06",
+            "source": "yfinance news",
+            "source_symbol": "000001.SS"
+          },
+          {
+            "title": "Most Asian Markets Fall Wednesday, Weighed by AI, Interest Rate Concerns",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/most-asian-markets-fall-wednesday-113248125.html",
+            "published_at": "2026-12-16T19:32:48+08:00",
+            "published_display": "2026-12-16 19:32",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-16 16:00:00 CST",
+          "end": "2026-12-17 14:55:16 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘跌幅 2.13%，短线承压",
+        "窗口期内抓取到 1 条公司消息，需评估事件影响",
+        "窗口期内抓取到 2 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "horizon",
+      "company_name": "地平线机器人",
+      "ticker": "09660.HK",
+      "market": "港股",
+      "industry": "自动驾驶/AI芯片",
+      "analysis_focus": [
+        "AI芯片",
+        "自动驾驶",
+        "合作伙伴",
+        "技术优势"
+      ],
+      "analysis_date": "2026-12-17",
+      "analysis_time": "2026-12-17 14:55:16 CST",
+      "news_window": {
+        "start": "2026-12-16 16:00:00 CST",
+        "end": "2026-12-17 14:55:16 CST"
+      },
+      "success": true,
+      "history": [],
+      "price": {
+        "current": 3.52,
+        "previous": 3.39,
+        "change": 0.13,
+        "change_pct": 3.83,
+        "trend": "上涨",
+        "source": "Sina Finance"
+      },
+      "previous_session": {
+        "date": "2026-12-17",
+        "close": 3.52,
+        "previous_close": 3.39,
+        "change": 0.13,
+        "change_pct": 3.83,
+        "volume": 112762208,
+        "source": "Sina Finance",
+        "source_symbol": "hk09660",
+        "source_url": "https://hq.sinajs.cn/list=hk09660",
+        "open": 3.4,
+        "high": 3.6,
+        "low": 3.395,
+        "raw_name": "地平线机器人－Ｗ"
+      },
+      "fundamentals": {
+        "volume": 112762208
+      },
+      "market_data_source": "Sina Finance",
+      "market_data_notes": [
+        "配置为优先使用新浪财经行情"
+      ],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 地平线机器人（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "地平线发布具身智能体框架HoloAgent-1，支持Harness递归自改进与多机协作 - 凤凰网科技",
+            "publisher": "凤凰网科技",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1X2lGLUY1amE4WGlPbVVBQ1JmdGZkWW5ZYk1mOGtuZjM1MVVwVDFkTVBRZ3Jrbmw1eEJ1cXVQSFFRc2czMlVZSDRnLWQ?oc=5",
+            "published_at": "2026-12-16T22:36:52+08:00",
+            "published_display": "2026-12-16 22:36",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "地平线发布HoloAgent-1机器人智能体框架 - DoNews",
+            "publisher": "DoNews",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13NzE5WnBPTy1YSzZnV055emIyRG43Y1NOdFpzdF9yOUpHSE1kUEFJbnRxcFFoOHdJTURlTFNGb3ZtS3hCd3hQaDJPT2x1cGg1V3RXNUo4cDZ4ZWdVM3c?oc=5",
+            "published_at": "2026-12-16T22:36:27+08:00",
+            "published_display": "2026-12-16 22:36",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "地平线发布具身智能体框架HoloAgent-1_7x24快讯_新浪财经 - 手机新浪网",
+            "publisher": "手机新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oLU1fWWZaWEVFek1URnBDY1U2bnNMVFQxdGQwQkt3a29oejhEUFhnb1JBbUdPLUkzX2Z2QzltY21rVVB6OThpRTY5bw?oc=5",
+            "published_at": "2026-12-16T21:42:48+08:00",
+            "published_display": "2026-12-16 21:42",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+            "publisher": "Associated Press",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html",
+            "published_at": "2026-12-17T13:06:24+08:00",
+            "published_display": "2026-12-17 13:06",
+            "source": "yfinance news",
+            "source_symbol": "000001.SS"
+          },
+          {
+            "title": "Most Asian Markets Fall Wednesday, Weighed by AI, Interest Rate Concerns",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/most-asian-markets-fall-wednesday-113248125.html",
+            "published_at": "2026-12-16T19:32:48+08:00",
+            "published_display": "2026-12-16 19:32",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-16 16:00:00 CST",
+          "end": "2026-12-17 14:55:16 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘涨幅 3.83%，短线动能偏强",
+        "窗口期内抓取到 3 条公司消息，需评估事件影响",
+        "窗口期内抓取到 2 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "sanan",
+      "company_name": "三安光电",
+      "ticker": "600703.SS",
+      "market": "A股",
+      "industry": "LED芯片/化合物半导体",
+      "analysis_focus": [
+        "LED芯片",
+        "化合物半导体",
+        "Mini/Micro LED",
+        "碳化硅"
+      ],
+      "analysis_date": "2026-12-17",
+      "analysis_time": "2026-12-17 14:55:16 CST",
+      "news_window": {
+        "start": "2026-12-16 15:00:00 CST",
+        "end": "2026-12-17 14:55:16 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-04",
+          "open": 8.359999656677246,
+          "high": 8.449999809265137,
+          "low": 7.860000133514404,
+          "close": 7.880000114440918,
+          "volume": 86444989
+        },
+        {
+          "date": "2026-12-07",
+          "open": 7.800000190734863,
+          "high": 8.25,
+          "low": 7.630000114440918,
+          "close": 7.710000038146973,
+          "volume": 78981049
+        },
+        {
+          "date": "2026-12-08",
+          "open": 7.739999771118164,
+          "high": 8.140000343322754,
+          "low": 7.590000152587891,
+          "close": 8.09000015258789,
+          "volume": 77573562
+        },
+        {
+          "date": "2026-12-09",
+          "open": 8.0,
+          "high": 8.069999694824219,
+          "low": 7.820000171661377,
+          "close": 7.940000057220459,
+          "volume": 53680088
+        },
+        {
+          "date": "2026-12-10",
+          "open": 8.050000190734863,
+          "high": 8.220000267028809,
+          "low": 7.929999828338623,
+          "close": 8.039999961853027,
+          "volume": 67089978
+        },
+        {
+          "date": "2026-12-11",
+          "open": 7.869999885559082,
+          "high": 8.010000228881836,
+          "low": 7.800000190734863,
+          "close": 8.0,
+          "volume": 55925188
+        },
+        {
+          "date": "2026-12-14",
+          "open": 8.0600004196167,
+          "high": 8.15999984741211,
+          "low": 7.989999771118164,
+          "close": 8.069999694824219,
+          "volume": 50303344
+        },
+        {
+          "date": "2026-12-15",
+          "open": 7.989999771118164,
+          "high": 8.039999961853027,
+          "low": 7.860000133514404,
+          "close": 8.0,
+          "volume": 47565303
+        },
+        {
+          "date": "2026-12-16",
+          "open": 7.940000057220459,
+          "high": 8.069999694824219,
+          "low": 7.860000133514404,
+          "close": 8.010000228881836,
+          "volume": 48171769
+        },
+        {
+          "date": "2026-12-17",
+          "open": 8.020000457763672,
+          "high": 8.119999885559082,
+          "low": 7.909999847412109,
+          "close": 7.940000057220459,
+          "volume": 39554191
+        }
+      ],
+      "price": {
+        "current": 7.94,
+        "previous": 8.01,
+        "change": -0.07,
+        "change_pct": -0.87,
+        "trend": "下跌"
+      },
+      "previous_session": {
+        "date": "2026-12-16",
+        "close": 8.01,
+        "previous_close": 8.0,
+        "change": 0.01,
+        "change_pct": 0.13,
+        "volume": 48171769
+      },
+      "fundamentals": {
+        "market_cap": 39612809216,
+        "pe_ratio": null,
+        "pb_ratio": 1.0789509,
+        "dividend_yield": 0.0,
+        "beta": 1.2,
+        "volume": 39554191,
+        "avg_volume": 76446414,
+        "currency": "CNY"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 三安光电（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "股票行情快报：三安光电（600703）12月16日主力资金净卖出2813.90万元 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LT01ZSTcwMUxxQ2l0VHYwVEVJRnZiZ2podEU3YzhGcnlGTV9tY1gycldlZGdvblNwX3JJVWZfZ2N0a3RfTUpxMVRKRGxDUDc3ZEhFTldR?oc=5",
+            "published_at": "2026-12-16T20:32:25+08:00",
+            "published_display": "2026-12-16 20:32",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "股票行情快报：三安光电（600703）12月16日主力资金净卖出2813.90万元_主力研究 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93Y3puN2pLSGlTcDN5ekE5YnR4dTZLeEZxS0JLOFRJWTJIcUtCVUJod3JiS2hPVHZFRkFKWkJ2eGcwa3l0V2YzNTR3WVEzS2RzTUZQbG9WNnp5cDVrUmFjWlVB?oc=5",
+            "published_at": "2026-12-16T20:03:39+08:00",
+            "published_display": "2026-12-16 20:03",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+            "publisher": "Associated Press",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html",
+            "published_at": "2026-12-17T13:06:24+08:00",
+            "published_display": "2026-12-17 13:06",
+            "source": "yfinance news",
+            "source_symbol": "000001.SS"
+          },
+          {
+            "title": "Most Asian Markets Fall Wednesday, Weighed by AI, Interest Rate Concerns",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/most-asian-markets-fall-wednesday-113248125.html",
+            "published_at": "2026-12-16T19:32:48+08:00",
+            "published_display": "2026-12-16 19:32",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-16 16:00:00 CST",
+          "end": "2026-12-17 14:55:16 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 0.13%，价格相对平稳",
+        "窗口期内抓取到 2 条公司消息，需评估事件影响",
+        "窗口期内抓取到 2 条行业消息，需关注板块情绪"
+      ]
+    }
+  ]
+}
