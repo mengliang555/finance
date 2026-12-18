@@ -1,0 +1,715 @@
+{
+  "generated_at": "2026-12-18T14:17:55.265184+08:00",
+  "industry_news": {
+    "provider": "yfinance",
+    "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+    "items": [
+      {
+        "title": "Asian Exchanges Mixed at Thursday's Close as Investors Weigh Recent Tech Deals",
+        "publisher": "MT Newswires",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-exchanges-mixed-thursday-apos-114302180.html",
+        "published_at": "2026-12-17T19:43:02+08:00",
+        "published_display": "2026-12-17 19:43",
+        "source": "yfinance news",
+        "source_symbol": "^HSI"
+      }
+    ],
+    "error": null,
+    "window": {
+      "start": "2026-12-17 16:00:00 CST",
+      "end": "2026-12-18 14:17:55 CST"
+    }
+  },
+  "results": [
+    {
+      "company_id": "xiaomi",
+      "company_name": "小米集团",
+      "ticker": "1810.HK",
+      "market": "港股",
+      "industry": "消费电子/智能硬件",
+      "analysis_focus": [
+        "智能手机",
+        "IoT",
+        "汽车业务",
+        "海外市场"
+      ],
+      "analysis_date": "2026-12-18",
+      "analysis_time": "2026-12-18 14:17:55 CST",
+      "news_window": {
+        "start": "2026-12-17 16:00:00 CST",
+        "end": "2026-12-18 14:17:55 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "open": 24.020000457763672,
+          "high": 24.68000030517578,
+          "low": 23.559999465942383,
+          "close": 24.200000762939453,
+          "volume": 201846970
+        },
+        {
+          "date": "2026-12-08",
+          "open": 24.239999771118164,
+          "high": 25.360000610351562,
+          "low": 24.239999771118164,
+          "close": 24.959999084472656,
+          "volume": 176629048
+        },
+        {
+          "date": "2026-12-09",
+          "open": 25.020000457763672,
+          "high": 25.3799991607666,
+          "low": 24.639999389648438,
+          "close": 24.65999984741211,
+          "volume": 104596583
+        },
+        {
+          "date": "2026-12-10",
+          "open": 24.520000457763672,
+          "high": 24.719999313354492,
+          "low": 24.239999771118164,
+          "close": 24.280000686645508,
+          "volume": 86986340
+        },
+        {
+          "date": "2026-12-11",
+          "open": 23.799999237060547,
+          "high": 24.280000686645508,
+          "low": 23.719999313354492,
+          "close": 24.100000381469727,
+          "volume": 114900514
+        },
+        {
+          "date": "2026-12-14",
+          "open": 24.34000015258789,
+          "high": 25.540000915527344,
+          "low": 24.31999969482422,
+          "close": 25.200000762939453,
+          "volume": 153769295
+        },
+        {
+          "date": "2026-12-15",
+          "open": 24.899999618530273,
+          "high": 25.360000610351562,
+          "low": 24.84000015258789,
+          "close": 25.100000381469727,
+          "volume": 81869965
+        },
+        {
+          "date": "2026-12-16",
+          "open": 24.940000534057617,
+          "high": 24.940000534057617,
+          "low": 24.360000610351562,
+          "close": 24.639999389648438,
+          "volume": 73791310
+        },
+        {
+          "date": "2026-12-17",
+          "open": 24.399999618530273,
+          "high": 24.6200008392334,
+          "low": 24.139999389648438,
+          "close": 24.15999984741211,
+          "volume": 90579089
+        },
+        {
+          "date": "2026-12-18",
+          "open": 24.399999618530273,
+          "high": 24.780000686645508,
+          "low": 24.15999984741211,
+          "close": 24.219999313354492,
+          "volume": 48137616
+        }
+      ],
+      "price": {
+        "current": 24.22,
+        "previous": 24.16,
+        "change": 0.06,
+        "change_pct": 0.25,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-17",
+        "close": 24.16,
+        "previous_close": 24.64,
+        "change": -0.48,
+        "change_pct": -1.95,
+        "volume": 90579089
+      },
+      "fundamentals": {
+        "market_cap": 622668087296,
+        "pe_ratio": 17.808823,
+        "pb_ratio": 1.9409665,
+        "dividend_yield": 0.0,
+        "beta": 0.655,
+        "volume": 48137616,
+        "avg_volume": 154541559,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 小米集团（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "首周激活8.5万台！开售4小时干翻上代28小时，小米18开局有点猛 - 新浪财经",
+            "publisher": "新浪财经",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPUjJNNDdtekR2Q1BpSXBxSTBhc1p2Vlp0RU0yTUtzN1dEcXc1bDI4VDJ2SDFiekJOeExGYkpJdkthSEtyYV9ZYmdtTm03eVBOV0lNYlVtRWVCcVNQVFdiejhXM0V5NlZvTHJQNEJ5UnQ5bm90TGNDd3VkWS1MaTg?oc=5",
+            "published_at": "2026-12-18T11:52:26+08:00",
+            "published_display": "2026-12-18 11:52",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "首发价2899元：小米米家冰箱巨能装Pro 513L法式开启预约 - 凤凰网科技",
+            "publisher": "凤凰网科技",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RRDIwaHMyem9ydmp3U2tKbkZTRzBLYXpfTDVkZTQ5UTU0VTlRajYwdEFnMmQ4SU5tNWQ0MmNwaWhzT1JsblR2MTNfYzQ?oc=5",
+            "published_at": "2026-12-18T11:45:23+08:00",
+            "published_display": "2026-12-18 11:45",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "雷军公布小米汽车极寒穿越成绩 四款车型均行驶超349公里 - 凤凰网",
+            "publisher": "凤凰网",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vQlJiMnViWmE1RTdGeGlxbS1MTlFMV2FfaXh5WkpROHc4U29YcVppQWFtZXhhV3ljQk82aGFUUkF2a29OWG9tano1MHo?oc=5",
+            "published_at": "2026-12-18T11:36:09+08:00",
+            "published_display": "2026-12-18 11:36",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "“雷军”驱动，小米失速？ - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kLXBIcmVESDd3NTFpVUQ2anFPaDZvNUNJQWNsWmE2N2FRdUVMSzlUOTJiMXM2N1BzOVlSOTEyNm0wZWR5Nm5lZ1M0dWM2NS1QWHRybnpYSUxPeTB5MWxTSkV5M21ZaE5nWEhfYlhiU2szSHd3YXJUSjJzWUxzUQ?oc=5",
+            "published_at": "2026-12-18T11:35:34+08:00",
+            "published_display": "2026-12-18 11:35",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "雷军的光环，不灵了？ - 新浪财经_金融信息服务商",
+            "publisher": "新浪财经_金融信息服务商",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NQl9DUUZMQ2xBN2lTd2lyQmpIdGRMcVFFZXFzMXRYTG1zei1nbXNDMzVQYTh6dWR0VWR2Snd5YWlBUHlvSGY5NXAybm84b0ltaHJnbW5MT2NrZzByREthUE1CUlVXMTRqVGc0VmRWMA?oc=5",
+            "published_at": "2026-12-18T09:49:48+08:00",
+            "published_display": "2026-12-18 09:49",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "港股开盘：恒指、恒科高开，网易、百度、小米上涨 - 凤凰网财经",
+            "publisher": "凤凰网财经",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83OHdNYzRDdHEzMU5JLUNzTFJXd09fQUFTS0pnS0ZBYnhQbS02SWIyYUJvS0p1UGIwWlNHemhRWnZ2VmthWERlYllvS1d0Wlg5?oc=5",
+            "published_at": "2026-12-18T09:23:03+08:00",
+            "published_display": "2026-12-18 09:23",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米、美团、滴滴，为什么都盯上了同一种芯片？ - 凤凰网科技",
+            "publisher": "凤凰网科技",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGZERNN3IxZ3ptd3h2LTVJYmViN1BGSEFlUkctZTVsWXhpeEZuMkhRdlJIa1V3TXIzLVlwQVItMEVhTXZCZ21oS0d2OWo?oc=5",
+            "published_at": "2026-12-18T08:00:00+08:00",
+            "published_display": "2026-12-18 08:00",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米澎湃OS 4.0.100.1 Beta推送：小米18 Fold传奇一瞬、调色盘上线 - 新浪财经",
+            "publisher": "新浪财经",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0dXhLMTN3MXdrRGtJb0dTcjhjU21xTXFUQXBXaWlHM2tuR1BQQTRVQm4tOFFjeDRXbnQ3ckUtZWVOM01MVkR0QjV5S29wN3lZNnVCb0VzUEpLbVNZTGdCQkw5RllGN2FORnpaTUlHZ2JDdUdJZkRkRy1KVE1nY1U?oc=5",
+            "published_at": "2026-12-18T07:04:03+08:00",
+            "published_display": "2026-12-18 07:04",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Asian Exchanges Mixed at Thursday's Close as Investors Weigh Recent Tech Deals",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-exchanges-mixed-thursday-apos-114302180.html",
+            "published_at": "2026-12-17T19:43:02+08:00",
+            "published_display": "2026-12-17 19:43",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-17 16:00:00 CST",
+          "end": "2026-12-18 14:17:55 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 -1.95%，价格相对平稳",
+        "窗口期内抓取到 8 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "meituan",
+      "company_name": "美团",
+      "ticker": "3690.HK",
+      "market": "港股",
+      "industry": "本地生活服务",
+      "analysis_focus": [
+        "外卖业务",
+        "到店服务",
+        "酒店旅游",
+        "新业务"
+      ],
+      "analysis_date": "2026-12-18",
+      "analysis_time": "2026-12-18 14:17:55 CST",
+      "news_window": {
+        "start": "2026-12-17 16:00:00 CST",
+        "end": "2026-12-18 14:17:55 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "open": 63.95000076293945,
+          "high": 67.4000015258789,
+          "low": 63.25,
+          "close": 66.05000305175781,
+          "volume": 43318556
+        },
+        {
+          "date": "2026-12-08",
+          "open": 66.80000305175781,
+          "high": 68.0999984741211,
+          "low": 65.8499984741211,
+          "close": 67.80000305175781,
+          "volume": 33839467
+        },
+        {
+          "date": "2026-12-09",
+          "open": 67.0,
+          "high": 67.5999984741211,
+          "low": 66.0999984741211,
+          "close": 67.19999694824219,
+          "volume": 20892985
+        },
+        {
+          "date": "2026-12-10",
+          "open": 66.5999984741211,
+          "high": 68.9000015258789,
+          "low": 65.80000305175781,
+          "close": 67.75,
+          "volume": 24382142
+        },
+        {
+          "date": "2026-12-11",
+          "open": 67.8499984741211,
+          "high": 72.1500015258789,
+          "low": 67.0999984741211,
+          "close": 71.9000015258789,
+          "volume": 71382279
+        },
+        {
+          "date": "2026-12-14",
+          "open": 72.8499984741211,
+          "high": 73.4000015258789,
+          "low": 71.25,
+          "close": 71.69999694824219,
+          "volume": 36208901
+        },
+        {
+          "date": "2026-12-15",
+          "open": 71.30000305175781,
+          "high": 71.4000015258789,
+          "low": 69.69999694824219,
+          "close": 70.44999694824219,
+          "volume": 27403229
+        },
+        {
+          "date": "2026-12-16",
+          "open": 69.9000015258789,
+          "high": 69.9000015258789,
+          "low": 67.1500015258789,
+          "close": 68.94999694824219,
+          "volume": 31611401
+        },
+        {
+          "date": "2026-12-17",
+          "open": 68.30000305175781,
+          "high": 69.19999694824219,
+          "low": 67.69999694824219,
+          "close": 68.05000305175781,
+          "volume": 19834824
+        },
+        {
+          "date": "2026-12-18",
+          "open": 68.0,
+          "high": 68.8499984741211,
+          "low": 66.6500015258789,
+          "close": 66.6500015258789,
+          "volume": 14612238
+        }
+      ],
+      "price": {
+        "current": 66.65,
+        "previous": 68.05,
+        "change": -1.4,
+        "change_pct": -2.06,
+        "trend": "下跌"
+      },
+      "previous_session": {
+        "date": "2026-12-17",
+        "close": 68.05,
+        "previous_close": 68.95,
+        "change": -0.9,
+        "change_pct": -1.31,
+        "volume": 19834824
+      },
+      "fundamentals": {
+        "market_cap": 411353219072,
+        "pe_ratio": null,
+        "pb_ratio": 2.29402,
+        "dividend_yield": 0.0,
+        "beta": 0.19,
+        "volume": 14612238,
+        "avg_volume": 34937858,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 3690.HK",
+        "items": [],
+        "error": "google-news-rss: 美团: HTTP Error 429: Too Many Requests"
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Asian Exchanges Mixed at Thursday's Close as Investors Weigh Recent Tech Deals",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-exchanges-mixed-thursday-apos-114302180.html",
+            "published_at": "2026-12-17T19:43:02+08:00",
+            "published_display": "2026-12-17 19:43",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-17 16:00:00 CST",
+          "end": "2026-12-18 14:17:55 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 -1.31%，价格相对平稳",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "horizon",
+      "company_name": "地平线机器人",
+      "ticker": "09660.HK",
+      "market": "港股",
+      "industry": "自动驾驶/AI芯片",
+      "analysis_focus": [
+        "AI芯片",
+        "自动驾驶",
+        "合作伙伴",
+        "技术优势"
+      ],
+      "analysis_date": "2026-12-18",
+      "analysis_time": "2026-12-18 14:17:55 CST",
+      "news_window": {
+        "start": "2026-12-17 16:00:00 CST",
+        "end": "2026-12-18 14:17:55 CST"
+      },
+      "success": true,
+      "history": [],
+      "price": {
+        "current": 3.52,
+        "previous": 3.565,
+        "change": -0.045,
+        "change_pct": -1.26,
+        "trend": "下跌",
+        "source": "Sina Finance"
+      },
+      "previous_session": {
+        "date": "2026-12-18",
+        "close": 3.52,
+        "previous_close": 3.565,
+        "change": -0.045,
+        "change_pct": -1.26,
+        "volume": 99158186,
+        "source": "Sina Finance",
+        "source_symbol": "hk09660",
+        "source_url": "https://hq.sinajs.cn/list=hk09660",
+        "open": 3.6,
+        "high": 3.705,
+        "low": 3.52,
+        "raw_name": "地平线机器人－Ｗ"
+      },
+      "fundamentals": {
+        "volume": 99158186
+      },
+      "market_data_source": "Sina Finance",
+      "market_data_notes": [
+        "配置为优先使用新浪财经行情"
+      ],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 地平线机器人（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "L4 级自动驾驶 - 解决大模型带宽瓶颈，地平线征程7P 明年量产 - 手机新浪网",
+            "publisher": "手机新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WNm9hd3lsTlVFUmFZN3pfdjczNWpnNllvTEhnNDBBbVJiU1V5T25JLVA0M2NCZW9sOEY5ZTlnMHJiSE9lQ204NGQ3Q3JZc1JKb3JkV0VSTDRPYU5QbUtabUVJSQ?oc=5",
+            "published_at": "2026-12-18T12:01:00+08:00",
+            "published_display": "2026-12-18 12:01",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "从智驾到机器人，地平线这两块“最大”海报有点东西|地平线|智能机器人计算平台|智能驾驶计算平台|智驾芯片 - 手机新浪网",
+            "publisher": "手机新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UOGdLZktocm9wMzdXTFhFQ1JFdE1HNTd0QXJnOXJyNkItYUJMdkxmellZa1Nha0VXbGdYNmVCNW9CcFFDblBzR25XaVVXSmtTZERCVWNpei1IX2J2WDFpREZHdw?oc=5",
+            "published_at": "2026-12-18T11:37:00+08:00",
+            "published_display": "2026-12-18 11:37",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "地平线机器人－W(09660)出现大手卖出99.84万股，成交价$3.6，涉资359.424万 - AAstocks",
+            "publisher": "AAstocks",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhajhvRVBZWmI3ajJWVmREbVN3Wk5DakpvS2lpU3pRUWZwRG85U19TeV9ic3Jrd1oxdnRfV3I5aFFfMXhsOWpLZFIyQy1OZ01HQ0VNTGRSRF80bzhEX3JjMDlzSDNJeFhETTEwY0ZfcWg?oc=5",
+            "published_at": "2026-12-18T09:48:34+08:00",
+            "published_display": "2026-12-18 09:48",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Asian Exchanges Mixed at Thursday's Close as Investors Weigh Recent Tech Deals",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-exchanges-mixed-thursday-apos-114302180.html",
+            "published_at": "2026-12-17T19:43:02+08:00",
+            "published_display": "2026-12-17 19:43",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-17 16:00:00 CST",
+          "end": "2026-12-18 14:17:55 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 -1.26%，价格相对平稳",
+        "窗口期内抓取到 3 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "sanan",
+      "company_name": "三安光电",
+      "ticker": "600703.SS",
+      "market": "A股",
+      "industry": "LED芯片/化合物半导体",
+      "analysis_focus": [
+        "LED芯片",
+        "化合物半导体",
+        "Mini/Micro LED",
+        "碳化硅"
+      ],
+      "analysis_date": "2026-12-18",
+      "analysis_time": "2026-12-18 14:17:55 CST",
+      "news_window": {
+        "start": "2026-12-17 15:00:00 CST",
+        "end": "2026-12-18 14:17:55 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-07",
+          "open": 7.800000190734863,
+          "high": 8.25,
+          "low": 7.630000114440918,
+          "close": 7.710000038146973,
+          "volume": 78981049
+        },
+        {
+          "date": "2026-12-08",
+          "open": 7.739999771118164,
+          "high": 8.140000343322754,
+          "low": 7.590000152587891,
+          "close": 8.09000015258789,
+          "volume": 77573562
+        },
+        {
+          "date": "2026-12-09",
+          "open": 8.0,
+          "high": 8.069999694824219,
+          "low": 7.820000171661377,
+          "close": 7.940000057220459,
+          "volume": 53680088
+        },
+        {
+          "date": "2026-12-10",
+          "open": 8.050000190734863,
+          "high": 8.220000267028809,
+          "low": 7.929999828338623,
+          "close": 8.039999961853027,
+          "volume": 67089978
+        },
+        {
+          "date": "2026-12-11",
+          "open": 7.869999885559082,
+          "high": 8.010000228881836,
+          "low": 7.800000190734863,
+          "close": 8.0,
+          "volume": 55925188
+        },
+        {
+          "date": "2026-12-14",
+          "open": 8.0600004196167,
+          "high": 8.15999984741211,
+          "low": 7.989999771118164,
+          "close": 8.069999694824219,
+          "volume": 50303344
+        },
+        {
+          "date": "2026-12-15",
+          "open": 7.989999771118164,
+          "high": 8.039999961853027,
+          "low": 7.860000133514404,
+          "close": 8.0,
+          "volume": 47565303
+        },
+        {
+          "date": "2026-12-16",
+          "open": 7.940000057220459,
+          "high": 8.069999694824219,
+          "low": 7.860000133514404,
+          "close": 8.010000228881836,
+          "volume": 48171769
+        },
+        {
+          "date": "2026-12-17",
+          "open": 8.020000457763672,
+          "high": 8.119999885559082,
+          "low": 7.909999847412109,
+          "close": 7.940000057220459,
+          "volume": 43595391
+        },
+        {
+          "date": "2026-12-18",
+          "open": 8.130000114440918,
+          "high": 8.489999771118164,
+          "low": 7.860000133514404,
+          "close": 7.909999847412109,
+          "volume": 116641200
+        }
+      ],
+      "price": {
+        "current": 7.91,
+        "previous": 7.94,
+        "change": -0.03,
+        "change_pct": -0.38,
+        "trend": "下跌"
+      },
+      "previous_session": {
+        "date": "2026-12-17",
+        "close": 7.94,
+        "previous_close": 8.01,
+        "change": -0.07,
+        "change_pct": -0.87,
+        "volume": 43595391
+      },
+      "fundamentals": {
+        "market_cap": 39463137280,
+        "pe_ratio": null,
+        "pb_ratio": 1.0748743,
+        "dividend_yield": 0.0,
+        "beta": 1.2,
+        "volume": 116641200,
+        "avg_volume": 75502936,
+        "currency": "CNY"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 三安光电（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "美光宣布6亿美元的战略合作协议！碳化硅概念震荡走高 露笑科技涨停 - Sohu",
+            "publisher": "Sohu",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT0FCNkRTWXYyeEJFb0lhbE5Xd0hqWU1FV1EyM3lveU4tYWVpNzBnQ0hpb2Z3WHJFaWJNYUM5SWhtLU13SFBaeFZyc2Jmb0tRT1BFUlNQV19NRjlUQXVIR0RNUmtNeVVyUnoxUzFqSS1fdktLODF0UDVONm1FeFpaQjFtZHNIOC04REI5Nw?oc=5",
+            "published_at": "2026-12-18T09:40:00+08:00",
+            "published_display": "2026-12-18 09:40",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "股票行情快报：三安光电（600703）12月17日主力资金净卖出5471.27万元_主力研究 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUdHlWbmZOeDl2NHAyLUZBNEJpVW1oZnoxUUZHUlFYZk10c2JUZ0llQThWdFpmV2N4ZjUxQlA0Z3hyaFVKNzk3Z3hYQVRTeFE3aUVDbElidlJrWi1pT3h6VjJ3?oc=5",
+            "published_at": "2026-12-17T19:13:13+08:00",
+            "published_display": "2026-12-17 19:13",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "三安光电：三安光电股份有限公司关于聘任公司总经理的公告 - Moomoo",
+            "publisher": "Moomoo",
+            "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxORlYwc2drbUNqYjhpVVJXYjZjLXpVdUlqeVV1VTdCNURJMF9hNGlXQWFNeU1HZkc1MWJnYXRkXzVzbWlSSGFzLUppeUxhZ2l5bnYzVFF6OTFCTVE1ZFcwQ2xDTDRac29yWmptSVdHOW8tcGxKSHdBVnVhYmxDUlZvRWFzSnBPRkxSeTZmb0hoNmZ0R0QxbnJOZjhBQV82YVprLWFIS3hwMzdKQnFLQUxDX3hEQ2VaNGZvYWRETVVRZE5qVEZzY0dqTlFOR2lRREMyRUhkbmw0UkFHOHJ5T1NGalNvRnR1bGJTRzFLWGVXTUU0YnNnYUZfZUg5dXgySmd6ajBlcURxdUhyV3F1alNBX2ZDU3ZQaGZVWkhqM1RvS0dFMUIzVVRHaDhpM05lOFE2LWJ1TnhFWjhTOFd2cUxxTmZPSDE4bm5WTEllWVQ2WklVcmtoV2RYQnJBWXc5cjdwdjlqUEFMUk0?oc=5",
+            "published_at": "2026-12-17T17:38:57+08:00",
+            "published_display": "2026-12-17 17:38",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Asian Exchanges Mixed at Thursday's Close as Investors Weigh Recent Tech Deals",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-exchanges-mixed-thursday-apos-114302180.html",
+            "published_at": "2026-12-17T19:43:02+08:00",
+            "published_display": "2026-12-17 19:43",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-17 16:00:00 CST",
+          "end": "2026-12-18 14:17:55 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 -0.87%，价格相对平稳",
+        "窗口期内抓取到 3 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    }
+  ]
+}
