@@ -1,0 +1,634 @@
+{
+  "generated_at": "2026-12-26T15:00:24.838537+08:00",
+  "industry_news": {
+    "provider": "yfinance",
+    "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+    "items": [],
+    "error": "google-news-rss: 半导体: HTTP Error 429: Too Many Requests",
+    "window": {
+      "start": "2026-12-25 16:00:00 CST",
+      "end": "2026-12-26 15:00:24 CST"
+    }
+  },
+  "results": [
+    {
+      "company_id": "xiaomi",
+      "company_name": "小米集团",
+      "ticker": "1810.HK",
+      "market": "港股",
+      "industry": "消费电子/智能硬件",
+      "analysis_focus": [
+        "智能手机",
+        "IoT",
+        "汽车业务",
+        "海外市场"
+      ],
+      "analysis_date": "2026-12-26",
+      "analysis_time": "2026-12-26 15:00:24 CST",
+      "news_window": {
+        "start": "2026-12-25 16:00:00 CST",
+        "end": "2026-12-26 15:00:24 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-11",
+          "open": 23.799999237060547,
+          "high": 24.280000686645508,
+          "low": 23.719999313354492,
+          "close": 24.100000381469727,
+          "volume": 114900514
+        },
+        {
+          "date": "2026-12-14",
+          "open": 24.34000015258789,
+          "high": 25.540000915527344,
+          "low": 24.31999969482422,
+          "close": 25.200000762939453,
+          "volume": 153769295
+        },
+        {
+          "date": "2026-12-15",
+          "open": 24.899999618530273,
+          "high": 25.360000610351562,
+          "low": 24.84000015258789,
+          "close": 25.100000381469727,
+          "volume": 81869965
+        },
+        {
+          "date": "2026-12-16",
+          "open": 24.940000534057617,
+          "high": 24.940000534057617,
+          "low": 24.360000610351562,
+          "close": 24.639999389648438,
+          "volume": 73791310
+        },
+        {
+          "date": "2026-12-17",
+          "open": 24.399999618530273,
+          "high": 24.6200008392334,
+          "low": 24.139999389648438,
+          "close": 24.15999984741211,
+          "volume": 90579089
+        },
+        {
+          "date": "2026-12-18",
+          "open": 24.399999618530273,
+          "high": 24.780000686645508,
+          "low": 24.139999389648438,
+          "close": 24.219999313354492,
+          "volume": 104761651
+        },
+        {
+          "date": "2026-12-21",
+          "open": 24.260000228881836,
+          "high": 24.780000686645508,
+          "low": 24.260000228881836,
+          "close": 24.700000762939453,
+          "volume": 105218376
+        },
+        {
+          "date": "2026-12-22",
+          "open": 24.600000381469727,
+          "high": 24.84000015258789,
+          "low": 24.200000762939453,
+          "close": 24.459999084472656,
+          "volume": 64838873
+        },
+        {
+          "date": "2026-12-23",
+          "open": 24.520000457763672,
+          "high": 25.34000015258789,
+          "low": 24.520000457763672,
+          "close": 24.700000762939453,
+          "volume": 109116429
+        },
+        {
+          "date": "2026-12-24",
+          "open": 25.219999313354492,
+          "high": 25.219999313354492,
+          "low": 25.219999313354492,
+          "close": 25.219999313354492,
+          "volume": 0
+        }
+      ],
+      "price": {
+        "current": 25.22,
+        "previous": 24.7,
+        "change": 0.52,
+        "change_pct": 2.11,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-24",
+        "close": 25.22,
+        "previous_close": 24.7,
+        "change": 0.52,
+        "change_pct": 2.11,
+        "volume": 0
+      },
+      "fundamentals": {
+        "market_cap": 649919463424,
+        "pe_ratio": 18.187052,
+        "pb_ratio": 2.025914,
+        "dividend_yield": 0.0,
+        "beta": 0.655,
+        "volume": 65660182,
+        "avg_volume": 152546194,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 1810.HK",
+        "items": [
+          {
+            "title": "3 ETFs That Hold Xiaomi Very Differently After Its Q3 Update",
+            "publisher": "Simply Wall St.",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-hold-xiaomi-very-170640476.html",
+            "published_at": "2026-12-26T01:06:40+08:00",
+            "published_display": "2026-12-26 01:06",
+            "source": "yfinance news",
+            "source_symbol": "1810.HK"
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [],
+        "error": "google-news-rss: 半导体: HTTP Error 429: Too Many Requests",
+        "window": {
+          "start": "2026-12-25 16:00:00 CST",
+          "end": "2026-12-26 15:00:24 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘涨幅 2.11%，短线动能偏强",
+        "窗口期内抓取到 1 条公司消息，需评估事件影响"
+      ]
+    },
+    {
+      "company_id": "meituan",
+      "company_name": "美团",
+      "ticker": "3690.HK",
+      "market": "港股",
+      "industry": "本地生活服务",
+      "analysis_focus": [
+        "外卖业务",
+        "到店服务",
+        "酒店旅游",
+        "新业务"
+      ],
+      "analysis_date": "2026-12-26",
+      "analysis_time": "2026-12-26 15:00:24 CST",
+      "news_window": {
+        "start": "2026-12-25 16:00:00 CST",
+        "end": "2026-12-26 15:00:24 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-11",
+          "open": 67.8499984741211,
+          "high": 72.1500015258789,
+          "low": 67.0999984741211,
+          "close": 71.9000015258789,
+          "volume": 71382279
+        },
+        {
+          "date": "2026-12-14",
+          "open": 72.8499984741211,
+          "high": 73.4000015258789,
+          "low": 71.25,
+          "close": 71.69999694824219,
+          "volume": 36208901
+        },
+        {
+          "date": "2026-12-15",
+          "open": 71.30000305175781,
+          "high": 71.4000015258789,
+          "low": 69.69999694824219,
+          "close": 70.44999694824219,
+          "volume": 27403229
+        },
+        {
+          "date": "2026-12-16",
+          "open": 69.9000015258789,
+          "high": 69.9000015258789,
+          "low": 67.1500015258789,
+          "close": 68.94999694824219,
+          "volume": 31611401
+        },
+        {
+          "date": "2026-12-17",
+          "open": 68.30000305175781,
+          "high": 69.19999694824219,
+          "low": 67.69999694824219,
+          "close": 68.05000305175781,
+          "volume": 19834824
+        },
+        {
+          "date": "2026-12-18",
+          "open": 68.0,
+          "high": 68.8499984741211,
+          "low": 66.5,
+          "close": 67.3499984741211,
+          "volume": 36955021
+        },
+        {
+          "date": "2026-12-21",
+          "open": 67.3499984741211,
+          "high": 70.19999694824219,
+          "low": 67.3499984741211,
+          "close": 69.25,
+          "volume": 28004514
+        },
+        {
+          "date": "2026-12-22",
+          "open": 68.80000305175781,
+          "high": 69.30000305175781,
+          "low": 68.05000305175781,
+          "close": 68.3499984741211,
+          "volume": 18854045
+        },
+        {
+          "date": "2026-12-23",
+          "open": 69.5,
+          "high": 72.44999694824219,
+          "low": 69.5,
+          "close": 70.94999694824219,
+          "volume": 39631214
+        },
+        {
+          "date": "2026-12-24",
+          "open": 71.4000015258789,
+          "high": 71.4000015258789,
+          "low": 71.4000015258789,
+          "close": 71.4000015258789,
+          "volume": 0
+        }
+      ],
+      "price": {
+        "current": 71.4,
+        "previous": 70.95,
+        "change": 0.45,
+        "change_pct": 0.63,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-24",
+        "close": 71.4,
+        "previous_close": 70.95,
+        "change": 0.45,
+        "change_pct": 0.63,
+        "volume": 0
+      },
+      "fundamentals": {
+        "market_cap": 440360861696,
+        "pe_ratio": null,
+        "pb_ratio": 2.4557886,
+        "dividend_yield": 0.0,
+        "beta": 0.19,
+        "volume": 13229406,
+        "avg_volume": 35451735,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 美团（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "美团外卖专项治理不合理打包费，零元口味选项不得再收费 - 美团",
+            "publisher": "美团",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wYU1tYW9GbnZlNjlYNV8teWdRcG5NZDFnV1RhbGtwYzB6SGV3N1FhZlM2QkxaR1Z0bDFULXZHQlRNMlFsVGgzblBPcjNrRVJlM2REQ1YyRll5QQ?oc=5",
+            "published_at": "2026-12-26T13:03:13+08:00",
+            "published_display": "2026-12-26 13:03",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "外卖超时罚款终于死了，结果骑手反而怀念扣钱？ - 风闻",
+            "publisher": "风闻",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kUVA0ZXB1UVVaNl9WdzZEOFZ0YXRlbHpBQWhNMjVtejhvc3YtU2Q0dmdDUTVRc1g0cEhpdHloLUh6dGJnRlhuNFBoeU9kU1JmSGN3S3gybEdRQkE?oc=5",
+            "published_at": "2026-12-26T12:44:51+08:00",
+            "published_display": "2026-12-26 12:44",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "外卖超时罚款终于死了，结果骑手反而怀念扣钱？ - News.QQ.com",
+            "publisher": "News.QQ.com",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03ZUhsZlpadm1FalVhTFpaZndrdC1ITkQyV2hKbUpFNDBrYUkxa2FVaWtScVhWTjlHLVJXaDN6ZlVwQUJmb0ZjV1oyU2V0WHB2UDJRVzZ3?oc=5",
+            "published_at": "2026-12-26T11:27:06+08:00",
+            "published_display": "2026-12-26 11:27",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "外卖超时罚款终于死了，结果骑手反而怀念扣钱？ - 搜狐网",
+            "publisher": "搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanlINnFYZVhpWW1Ga016TFY2U3ltcVR3b2FtUU9wUnFxUDNUdGZUdjZqTVJROHhza0FCMEpIckx6NkVYZVVIZ056dUNiMEhHOEZZYkJ6cm5Gd1dXWDI2OHB5QTZoYU5sWW04Q2VKaGFQQWtxTDQwNlNGTnFfQS1zeUhnMkxhNmJJ?oc=5",
+            "published_at": "2026-12-26T10:00:46+08:00",
+            "published_display": "2026-12-26 10:00",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团“小美”上线，功能很全，用户决定授权 - 搜狐网",
+            "publisher": "搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeUJxOWRWeXlRaDRUcHRXajVYZTNnZ0M3dUhJYmRseGRfdW1RZkdsQUVqa0JBM290TVVkeHlGVi1oNEtaQnRSZUpKM3B3RXRhUUlxRWdmZTc2VlVTNVdGejlmMU5mb0tfVXAzUzdaZm5RX0lFa25NeEhzR2k0bGk2YngwRE43YVJLakhVaw?oc=5",
+            "published_at": "2026-12-25T23:21:56+08:00",
+            "published_display": "2026-12-25 23:21",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "选个辣度，商家还要收打包费？美团上线新功能直接拦截 - 新京报",
+            "publisher": "新京报",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BWHVIc3Jic3ljUTRjZlF1ODZWS2tsaC0zZTdXanFOdjBOVzJycU1oM3hJckg2b29tV0pIb0ZHMzRNQ2FvWGluYkJmdTNicG1mbm9WVFBTNHJLazExVWZ6SzBmSWI?oc=5",
+            "published_at": "2026-12-25T22:03:00+08:00",
+            "published_display": "2026-12-25 22:03",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "赠品、无需餐具均不得设置打包费 美团上线新功能拦截商家不合理设置 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qTlo3V3VhVUpqUU5sc0oxaUdCY1hQRTVya2Y3bm9HMkp1U3NYcmFqNWU1M184aWgza180aXFONFJOV2ZncHZBcmpJZw?oc=5",
+            "published_at": "2026-12-25T21:09:28+08:00",
+            "published_display": "2026-12-25 21:09",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "赠品、无需餐具均不得设置打包费 美团上线新功能拦截商家不合理设置 - 东方财富",
+            "publisher": "东方财富",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tNnF5a1c3eHRFc3NpN3ZiNDc0OUZnZWZoZjZzM2xWVndrU2lDRGVWcE9GaE9FSTN5NENSOGktVGRQTmNYbE1YQVFzYVQ5Sms4RFNxYkk5VkhTc3BvUVc2Ng?oc=5",
+            "published_at": "2026-12-25T20:51:12+08:00",
+            "published_display": "2026-12-25 20:51",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [],
+        "error": "google-news-rss: 半导体: HTTP Error 429: Too Many Requests",
+        "window": {
+          "start": "2026-12-25 16:00:00 CST",
+          "end": "2026-12-26 15:00:24 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 0.63%，价格相对平稳",
+        "窗口期内抓取到 8 条公司消息，需评估事件影响"
+      ]
+    },
+    {
+      "company_id": "horizon",
+      "company_name": "地平线机器人",
+      "ticker": "09660.HK",
+      "market": "港股",
+      "industry": "自动驾驶/AI芯片",
+      "analysis_focus": [
+        "AI芯片",
+        "自动驾驶",
+        "合作伙伴",
+        "技术优势"
+      ],
+      "analysis_date": "2026-12-26",
+      "analysis_time": "2026-12-26 15:00:24 CST",
+      "news_window": {
+        "start": "2026-12-25 16:00:00 CST",
+        "end": "2026-12-26 15:00:24 CST"
+      },
+      "success": true,
+      "history": [],
+      "price": {
+        "current": 3.62,
+        "previous": 3.535,
+        "change": 0.085,
+        "change_pct": 2.4,
+        "trend": "上涨",
+        "source": "Sina Finance"
+      },
+      "previous_session": {
+        "date": "2026-12-24",
+        "close": 3.62,
+        "previous_close": 3.535,
+        "change": 0.085,
+        "change_pct": 2.4,
+        "volume": 89342777,
+        "source": "Sina Finance",
+        "source_symbol": "hk09660",
+        "source_url": "https://hq.sinajs.cn/list=hk09660",
+        "open": 3.535,
+        "high": 3.74,
+        "low": 3.52,
+        "raw_name": "地平线机器人－Ｗ"
+      },
+      "fundamentals": {
+        "volume": 89342777
+      },
+      "market_data_source": "Sina Finance",
+      "market_data_notes": [
+        "配置为优先使用新浪财经行情"
+      ],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 09660.HK",
+        "items": [],
+        "error": "所有新闻源在当前窗口内均无结果"
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [],
+        "error": "google-news-rss: 半导体: HTTP Error 429: Too Many Requests",
+        "window": {
+          "start": "2026-12-25 16:00:00 CST",
+          "end": "2026-12-26 15:00:24 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘涨幅 2.40%，短线动能偏强"
+      ]
+    },
+    {
+      "company_id": "sanan",
+      "company_name": "三安光电",
+      "ticker": "600703.SS",
+      "market": "A股",
+      "industry": "LED芯片/化合物半导体",
+      "analysis_focus": [
+        "LED芯片",
+        "化合物半导体",
+        "Mini/Micro LED",
+        "碳化硅"
+      ],
+      "analysis_date": "2026-12-26",
+      "analysis_time": "2026-12-26 15:00:24 CST",
+      "news_window": {
+        "start": "2026-12-25 15:00:00 CST",
+        "end": "2026-12-26 15:00:24 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "open": 8.0600004196167,
+          "high": 8.15999984741211,
+          "low": 7.989999771118164,
+          "close": 8.069999694824219,
+          "volume": 50303344
+        },
+        {
+          "date": "2026-12-15",
+          "open": 7.989999771118164,
+          "high": 8.039999961853027,
+          "low": 7.860000133514404,
+          "close": 8.0,
+          "volume": 47565303
+        },
+        {
+          "date": "2026-12-16",
+          "open": 7.940000057220459,
+          "high": 8.069999694824219,
+          "low": 7.860000133514404,
+          "close": 8.010000228881836,
+          "volume": 48171769
+        },
+        {
+          "date": "2026-12-17",
+          "open": 8.020000457763672,
+          "high": 8.119999885559082,
+          "low": 7.909999847412109,
+          "close": 7.940000057220459,
+          "volume": 43595391
+        },
+        {
+          "date": "2026-12-18",
+          "open": 8.130000114440918,
+          "high": 8.489999771118164,
+          "low": 7.829999923706055,
+          "close": 7.900000095367432,
+          "volume": 136125900
+        },
+        {
+          "date": "2026-12-21",
+          "open": 7.849999904632568,
+          "high": 8.029999732971191,
+          "low": 7.820000171661377,
+          "close": 7.989999771118164,
+          "volume": 68953083
+        },
+        {
+          "date": "2026-12-22",
+          "open": 7.949999809265137,
+          "high": 7.980000019073486,
+          "low": 7.670000076293945,
+          "close": 7.679999828338623,
+          "volume": 70296826
+        },
+        {
+          "date": "2026-12-23",
+          "open": 7.679999828338623,
+          "high": 7.690000057220459,
+          "low": 7.340000152587891,
+          "close": 7.369999885559082,
+          "volume": 61521000
+        },
+        {
+          "date": "2026-12-24",
+          "open": 7.380000114440918,
+          "high": 7.420000076293945,
+          "low": 7.28000020980835,
+          "close": 7.300000190734863,
+          "volume": 45106549
+        },
+        {
+          "date": "2026-12-25",
+          "open": 7.289999961853027,
+          "high": 7.420000076293945,
+          "low": 7.059999942779541,
+          "close": 7.059999942779541,
+          "volume": 60646843
+        }
+      ],
+      "price": {
+        "current": 7.06,
+        "previous": 7.3,
+        "change": -0.24,
+        "change_pct": -3.29,
+        "trend": "下跌"
+      },
+      "previous_session": {
+        "date": "2026-12-25",
+        "close": 7.06,
+        "previous_close": 7.3,
+        "change": -0.24,
+        "change_pct": -3.29,
+        "volume": 60646843
+      },
+      "fundamentals": {
+        "market_cap": 35222470656,
+        "pe_ratio": null,
+        "pb_ratio": 0.9593694,
+        "dividend_yield": 0.0,
+        "beta": 1.2,
+        "volume": 60646843,
+        "avg_volume": 74321218,
+        "currency": "CNY"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 三安光电（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "12月23日，三安光电下跌4.04%，解码当前机构状态 - 9fzt.com",
+            "publisher": "9fzt.com",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSEhJNC1GNDRaWW1wOVZRVGM1S1FWUnd0MXRveWR5aVlxcXVxSER6QnBoYnh2OUVGMWJmcEZORkpXN09Qak85RmF1MmNsSlhyVVBJam9vbFVKR09xand3LXJXN1liMmNXdFZhYVBRc1NVMExWalN0UkFsRzFwRHpBeUNDTQ?oc=5",
+            "published_at": "2026-12-25T22:31:02+08:00",
+            "published_display": "2026-12-25 22:31",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "股票行情快报：三安光电（600703）12月25日主力资金净卖出7552.04万元 - 搜狐网",
+            "publisher": "搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR2RuS1NPckp2OElLb1R5UFhOQzlka2pDMUI1MURpOXZyejQ2aFZBcGFCRUQ4aHktTVVHRjlEU3poMm5nZ2hvYmhTekROUXBqbGk3WTF1djdrVUhqZGo4MmROX0JzVGhEbGpENEhuQzdyOG4xNWRFc2s3MVJ2U0MtSXdGcWo3amRXQzJSMw?oc=5",
+            "published_at": "2026-12-25T19:48:54+08:00",
+            "published_display": "2026-12-25 19:48",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [],
+        "error": "google-news-rss: 半导体: HTTP Error 429: Too Many Requests",
+        "window": {
+          "start": "2026-12-25 16:00:00 CST",
+          "end": "2026-12-26 15:00:24 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘跌幅 3.29%，短线承压",
+        "窗口期内抓取到 2 条公司消息，需评估事件影响"
+      ]
+    }
+  ]
+}
