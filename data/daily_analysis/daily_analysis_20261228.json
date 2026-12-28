@@ -1,0 +1,742 @@
+{
+  "generated_at": "2026-12-28T15:47:20.889483+08:00",
+  "industry_news": {
+    "provider": "yfinance",
+    "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+    "items": [
+      {
+        "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+        "publisher": "Associated Press",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+        "published_at": "2026-12-28T13:13:40+08:00",
+        "published_display": "2026-12-28 13:13",
+        "source": "yfinance news",
+        "source_symbol": "000001.SS"
+      }
+    ],
+    "error": null,
+    "window": {
+      "start": "2026-12-25 16:00:00 CST",
+      "end": "2026-12-28 15:47:20 CST"
+    }
+  },
+  "results": [
+    {
+      "company_id": "xiaomi",
+      "company_name": "小米集团",
+      "ticker": "1810.HK",
+      "market": "港股",
+      "industry": "消费电子/智能硬件",
+      "analysis_focus": [
+        "智能手机",
+        "IoT",
+        "汽车业务",
+        "海外市场"
+      ],
+      "analysis_date": "2026-12-28",
+      "analysis_time": "2026-12-28 15:47:20 CST",
+      "news_window": {
+        "start": "2026-12-25 16:00:00 CST",
+        "end": "2026-12-28 15:47:20 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "open": 24.34000015258789,
+          "high": 25.540000915527344,
+          "low": 24.31999969482422,
+          "close": 25.200000762939453,
+          "volume": 153769295
+        },
+        {
+          "date": "2026-12-15",
+          "open": 24.899999618530273,
+          "high": 25.360000610351562,
+          "low": 24.84000015258789,
+          "close": 25.100000381469727,
+          "volume": 81869965
+        },
+        {
+          "date": "2026-12-16",
+          "open": 24.940000534057617,
+          "high": 24.940000534057617,
+          "low": 24.360000610351562,
+          "close": 24.639999389648438,
+          "volume": 73791310
+        },
+        {
+          "date": "2026-12-17",
+          "open": 24.399999618530273,
+          "high": 24.6200008392334,
+          "low": 24.139999389648438,
+          "close": 24.15999984741211,
+          "volume": 90579089
+        },
+        {
+          "date": "2026-12-18",
+          "open": 24.399999618530273,
+          "high": 24.780000686645508,
+          "low": 24.139999389648438,
+          "close": 24.219999313354492,
+          "volume": 104761651
+        },
+        {
+          "date": "2026-12-21",
+          "open": 24.260000228881836,
+          "high": 24.780000686645508,
+          "low": 24.260000228881836,
+          "close": 24.700000762939453,
+          "volume": 105218376
+        },
+        {
+          "date": "2026-12-22",
+          "open": 24.600000381469727,
+          "high": 24.84000015258789,
+          "low": 24.200000762939453,
+          "close": 24.459999084472656,
+          "volume": 64838873
+        },
+        {
+          "date": "2026-12-23",
+          "open": 24.520000457763672,
+          "high": 25.34000015258789,
+          "low": 24.520000457763672,
+          "close": 24.700000762939453,
+          "volume": 109116429
+        },
+        {
+          "date": "2026-12-24",
+          "open": 25.219999313354492,
+          "high": 25.219999313354492,
+          "low": 25.219999313354492,
+          "close": 25.219999313354492,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-28",
+          "open": 25.0,
+          "high": 25.040000915527344,
+          "low": 23.8799991607666,
+          "close": 23.940000534057617,
+          "volume": 131510695
+        }
+      ],
+      "price": {
+        "current": 23.94,
+        "previous": 25.22,
+        "change": -1.28,
+        "change_pct": -5.08,
+        "trend": "下跌"
+      },
+      "previous_session": {
+        "date": "2026-12-24",
+        "close": 25.22,
+        "previous_close": 24.7,
+        "change": 0.52,
+        "change_pct": 2.11,
+        "volume": 0
+      },
+      "fundamentals": {
+        "market_cap": 615469613056,
+        "pe_ratio": 17.602942,
+        "pb_ratio": 1.9185277,
+        "dividend_yield": 0.0,
+        "beta": 0.655,
+        "volume": 131510695,
+        "avg_volume": 152546194,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 1810.HK",
+        "items": [
+          {
+            "title": "Why Nobody Wants German Cars in China Anymore",
+            "publisher": "The Hustle",
+            "link": "https://thehustle.videonest.co/videos/1786839/why-nobody-wants-german-cars-in-china-anymore-uA0BINNRrT",
+            "published_at": "2026-12-28T09:32:37+08:00",
+            "published_display": "2026-12-28 09:32",
+            "source": "yfinance news",
+            "source_symbol": "1810.HK"
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+            "publisher": "Associated Press",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+            "published_at": "2026-12-28T13:13:40+08:00",
+            "published_display": "2026-12-28 13:13",
+            "source": "yfinance news",
+            "source_symbol": "000001.SS"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-25 16:00:00 CST",
+          "end": "2026-12-28 15:47:20 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘涨幅 2.11%，短线动能偏强",
+        "窗口期内抓取到 1 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "meituan",
+      "company_name": "美团",
+      "ticker": "3690.HK",
+      "market": "港股",
+      "industry": "本地生活服务",
+      "analysis_focus": [
+        "外卖业务",
+        "到店服务",
+        "酒店旅游",
+        "新业务"
+      ],
+      "analysis_date": "2026-12-28",
+      "analysis_time": "2026-12-28 15:47:20 CST",
+      "news_window": {
+        "start": "2026-12-25 16:00:00 CST",
+        "end": "2026-12-28 15:47:20 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "open": 72.8499984741211,
+          "high": 73.4000015258789,
+          "low": 71.25,
+          "close": 71.69999694824219,
+          "volume": 36208901
+        },
+        {
+          "date": "2026-12-15",
+          "open": 71.30000305175781,
+          "high": 71.4000015258789,
+          "low": 69.69999694824219,
+          "close": 70.44999694824219,
+          "volume": 27403229
+        },
+        {
+          "date": "2026-12-16",
+          "open": 69.9000015258789,
+          "high": 69.9000015258789,
+          "low": 67.1500015258789,
+          "close": 68.94999694824219,
+          "volume": 31611401
+        },
+        {
+          "date": "2026-12-17",
+          "open": 68.30000305175781,
+          "high": 69.19999694824219,
+          "low": 67.69999694824219,
+          "close": 68.05000305175781,
+          "volume": 19834824
+        },
+        {
+          "date": "2026-12-18",
+          "open": 68.0,
+          "high": 68.8499984741211,
+          "low": 66.5,
+          "close": 67.3499984741211,
+          "volume": 36955021
+        },
+        {
+          "date": "2026-12-21",
+          "open": 67.3499984741211,
+          "high": 70.19999694824219,
+          "low": 67.3499984741211,
+          "close": 69.25,
+          "volume": 28004514
+        },
+        {
+          "date": "2026-12-22",
+          "open": 68.80000305175781,
+          "high": 69.30000305175781,
+          "low": 68.05000305175781,
+          "close": 68.3499984741211,
+          "volume": 18854045
+        },
+        {
+          "date": "2026-12-23",
+          "open": 69.5,
+          "high": 72.44999694824219,
+          "low": 69.5,
+          "close": 70.94999694824219,
+          "volume": 39631214
+        },
+        {
+          "date": "2026-12-24",
+          "open": 71.4000015258789,
+          "high": 71.4000015258789,
+          "low": 71.4000015258789,
+          "close": 71.4000015258789,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-28",
+          "open": 71.25,
+          "high": 71.25,
+          "low": 69.0,
+          "close": 69.75,
+          "volume": 17591896
+        }
+      ],
+      "price": {
+        "current": 69.75,
+        "previous": 71.4,
+        "change": -1.65,
+        "change_pct": -2.31,
+        "trend": "下跌"
+      },
+      "previous_session": {
+        "date": "2026-12-24",
+        "close": 71.4,
+        "previous_close": 70.95,
+        "change": 0.45,
+        "change_pct": 0.63,
+        "volume": 0
+      },
+      "fundamentals": {
+        "market_cap": 430485897216,
+        "pe_ratio": null,
+        "pb_ratio": 2.4007185,
+        "dividend_yield": 0.0,
+        "beta": 0.19,
+        "volume": 17591896,
+        "avg_volume": 35451735,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 美团（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "美团等入股九天睿芯_公司新闻_财经 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qWE44aktvWmZWYW1NUDVqb2RSWVA4eVR6N2ZvSlRHUWVYWm1UQXk3UnhaYUh5TDBNZ3lEU05ObG81blp4SVlrNmViWktfTE5Od056NlBmLWJvWHdCdk5rdA?oc=5",
+            "published_at": "2026-12-28T15:20:48+08:00",
+            "published_display": "2026-12-28 15:20",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团入股存算融合AI芯片公司九天睿芯_商业资讯 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VdEhCQUZLYl8zcTZoSXJwZlRrX0FVOUk0bGdIT09uVFNncFdLVmtqQVVmdVR2VXhZWHgxZm80TnZ0akczN2tSSFVBQnBKM2NWMUNfaUJVTk82ZlVobDRrag?oc=5",
+            "published_at": "2026-12-28T14:39:17+08:00",
+            "published_display": "2026-12-28 14:39",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "港股午评：恒指跌、恒科大跌超2%，小米、美团、阿里巴巴等集体下跌 - 凤凰网",
+            "publisher": "凤凰网",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMRnhEa3NEWXdKVDBsS3dMUlUxdGN4REVjdVFYVnZOX1J2VHl5RWtaa0RXRUwtbVc2czA0VWt1ZzBrd25UQ3BsMUVrTW12NUhn?oc=5",
+            "published_at": "2026-12-28T13:42:51+08:00",
+            "published_display": "2026-12-28 13:42",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团2026健身消费观察：“社区健身房”成家门口新基建- 零售 - 亿邦动力网",
+            "publisher": "亿邦动力网",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jckV4ZXJJQUxoZkhiTDhKd2NsR3NUYWw2TjFPY2xEbTNlZHc2cGg5dG1ZUU1lbHN6anR6QU5UN3gxbU5UekZhUzJUYnVJQWdnbjJMSGlR?oc=5",
+            "published_at": "2026-12-28T12:36:08+08:00",
+            "published_display": "2026-12-28 12:36",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团入股存算融合AI芯片公司九天睿芯 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SdFR3Y0tfWC1XMHdEcGl1WVdFVllBczlSQ2VGb01pc19SNDNYSnpJcnNUVnBhN1VPdEJoOHR2MVRPendhWHRGVjB6dw?oc=5",
+            "published_at": "2026-12-28T10:24:20+08:00",
+            "published_display": "2026-12-28 10:24",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团入股存算融合AI芯片公司九天睿芯 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QbUhLcy1DVUV0Ykt4YWxBbDAyQTFUS3h1d1pISHM3RWtwOWFGLVJPNzlUR1l0SEhKbkh1MEZLRjg3eXVyTGdXX0gxMEp4VjJudnEtcTJic01vbWIxVklHSVNn?oc=5",
+            "published_at": "2026-12-28T10:24:01+08:00",
+            "published_display": "2026-12-28 10:24",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "“领到的物资都很实用！”美团在沪开展骑手冬季关怀 - 新浪财经",
+            "publisher": "新浪财经",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Yb0Q2TDRCMF9nYzlpRU9CdGpvSFB4Mi1Eb05JX2RweWQybXdjRUJ4cVlIdk9QREp1V2trdFhSMFRxUHQzNUt4Z250c0M1bWhvWFdYR3Q4V3ZKN0k5Umk5ZjhjbGZxWkNRNTJVSkFJYU93Q1RETVE?oc=5",
+            "published_at": "2026-12-28T10:22:02+08:00",
+            "published_display": "2026-12-28 10:22",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团外卖优惠券领取入口在哪领，2026年12月美团外卖红包及天天神券 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVSFI3NUlpNHBJMFRKZ2ZYdUlWWnJoRTMxZm5nNHFxcF9VMlR5OUlqSHZVLUhNd3Z1MlN0NGVMOEJPdWljVXd6YWpLemQ4QmtMOThUbkVRX3ZUYWcyelgtSGZrQUZrRVVCWkllbkM5SXg?oc=5",
+            "published_at": "2026-12-28T10:00:28+08:00",
+            "published_display": "2026-12-28 10:00",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+            "publisher": "Associated Press",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+            "published_at": "2026-12-28T13:13:40+08:00",
+            "published_display": "2026-12-28 13:13",
+            "source": "yfinance news",
+            "source_symbol": "000001.SS"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-25 16:00:00 CST",
+          "end": "2026-12-28 15:47:20 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 0.63%，价格相对平稳",
+        "窗口期内抓取到 8 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "horizon",
+      "company_name": "地平线机器人",
+      "ticker": "09660.HK",
+      "market": "港股",
+      "industry": "自动驾驶/AI芯片",
+      "analysis_focus": [
+        "AI芯片",
+        "自动驾驶",
+        "合作伙伴",
+        "技术优势"
+      ],
+      "analysis_date": "2026-12-28",
+      "analysis_time": "2026-12-28 15:47:20 CST",
+      "news_window": {
+        "start": "2026-12-25 16:00:00 CST",
+        "end": "2026-12-28 15:47:20 CST"
+      },
+      "success": true,
+      "history": [],
+      "price": {
+        "current": 3.435,
+        "previous": 3.62,
+        "change": -0.185,
+        "change_pct": -5.11,
+        "trend": "下跌",
+        "source": "Sina Finance"
+      },
+      "previous_session": {
+        "date": "2026-12-28",
+        "close": 3.435,
+        "previous_close": 3.62,
+        "change": -0.185,
+        "change_pct": -5.11,
+        "volume": 198195959,
+        "source": "Sina Finance",
+        "source_symbol": "hk09660",
+        "source_url": "https://hq.sinajs.cn/list=hk09660",
+        "open": 3.73,
+        "high": 3.93,
+        "low": 3.43,
+        "raw_name": "地平线机器人－Ｗ"
+      },
+      "fundamentals": {
+        "volume": 198195959
+      },
+      "market_data_source": "Sina Finance",
+      "market_data_notes": [
+        "配置为优先使用新浪财经行情"
+      ],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 地平线机器人（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "地平线机器人－W(09660)出现大手卖出83.16万股，成交价$3.5，涉资291.06万 - AASTOCKS.com",
+            "publisher": "AASTOCKS.com",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ScU5rc1FBWFFTZWZ1RXZ3aklmVDNXQnYwSUZ5eWV0VWF4THpacWZDWXFaN3FFTUhkMVpOVTl0elgtbmgycUEyTVRVU3BDMXVER194aUExWlA4WHI0QVhlT3RJMWRVd3RxTDl6TUIzbWRrd1U?oc=5",
+            "published_at": "2026-12-28T13:11:47+08:00",
+            "published_display": "2026-12-28 13:11",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "《大行》德银：地平线(09660.HK)发布新一代处理器征程7P、融合版星河6P及HoloWorld - AASTOCKS.com",
+            "publisher": "AASTOCKS.com",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nSGFuVjc5RXE3RFFwSFV6Zlo0bVA4ekdhSGNBX2Frczd6S2pLQmtST3JtaVRSN1d4dU1ndi1oVjRpb3pPYkotY1B3REw5bEtSeXhfaXVZX3JDal84T0JvU2tFLXhuUmFoTHdjRUF6X1I?oc=5",
+            "published_at": "2026-12-28T11:56:00+08:00",
+            "published_display": "2026-12-28 11:56",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "比亚迪拟斥资约1亿美元入股地平线，五年战略合作释放哪些信号？_IPO观察_新股 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SSzJ2aW04ZEQ0X2Y5Y0Z0ZEtObGZyZmI1aHNQWXFMRlhCZ1hWVkxuVEFmc1lTTUljN1FOdEZaRjFjZjdtZm44cVRXNTJ5OUhIa3NQSjlyaFBMUGRfTjJPbVp3?oc=5",
+            "published_at": "2026-12-28T11:35:45+08:00",
+            "published_display": "2026-12-28 11:35",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "比亚迪战略加码，地平线机器人-W（09660.HK）早盘由涨转跌 - 新浪财经_金融信息服务商",
+            "publisher": "新浪财经_金融信息服务商",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84SUZBVGp2ZmdQUXlmekhPTmJnRzNyYWVGVlZHM1hHNXhNMVhaakoteHB1c3V6YkJDTEhva1lPZDJWTU5iVkZTei1rRF91U2hmX3BkTWk4VlJKR3ZHaXM3MzY5dS0yYzdwQzdOQUZ3?oc=5",
+            "published_at": "2026-12-28T11:23:27+08:00",
+            "published_display": "2026-12-28 11:23",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "地平线机器人拟获比亚迪附属公司入股，拟筹资最高超7亿港元 - 财中社",
+            "publisher": "财中社",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFRTFYYl85ZFcyODdSQ2tDY3lkRGZfM1plNjhKZEpGVHFYeC1ZMjFMeEMtX2xVdDRWTk5mSy0zcVBXVnBVazJCODFEMlY2bGxhRVhNX1pJdFAydk9lNm5RYmUzbDY?oc=5",
+            "published_at": "2026-12-28T11:18:00+08:00",
+            "published_display": "2026-12-28 11:18",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "地平线机器人盘中一度涨超4% 获比亚迪7.8亿港元战略投资 - 东方财富",
+            "publisher": "东方财富",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zNXdLRU1lQW90dEMtZldVcEt0ci12Y1JoazU2ZmdYdTZOd3QyX21rQTFubkFCSmVaaWNVUTczLVlNWWdiZmVadEZkS3U1dlN3QVZhNzhiZ1Q3ZkU0UHJLc0RmMG5qdw?oc=5",
+            "published_at": "2026-12-28T10:07:04+08:00",
+            "published_display": "2026-12-28 10:07",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "地平线机器人－W(09660)出现大手买入80.16万股，成交价$3.675，涉资294.588万 - AASTOCKS.com",
+            "publisher": "AASTOCKS.com",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96Q21ER2ZlTXIxZHlYMDBfb3Ezc181dkR3aG5WaWFMVER2ZTdBcTNvYW5TS1N3NUh6MkI0Q0NHOTJwdV8tN3ZaWGZfcUVDM1VYb1lOejRBUDJiTF94c3hGTXJKZXgyX05wWS0xNVJndm0tcTA?oc=5",
+            "published_at": "2026-12-28T10:03:10+08:00",
+            "published_display": "2026-12-28 10:03",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "比亚迪追加投资地平线，战略合作全面覆盖芯片、智驾、供应链与出海等核心领域_公司新闻_财经 - 证券之星",
+            "publisher": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtcFlrTHY0VVV6RFNfNmgxZ0tITlU5RjhzWV9CZWhlSThPenBXWFozNmZMYURwWmJ6LWRtTjRFVGFndUZDUHh3Z3l0TU9Gd3djeDJQUmJZZU0zeVVPdllZbQ?oc=5",
+            "published_at": "2026-12-28T10:03:08+08:00",
+            "published_display": "2026-12-28 10:03",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+            "publisher": "Associated Press",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+            "published_at": "2026-12-28T13:13:40+08:00",
+            "published_display": "2026-12-28 13:13",
+            "source": "yfinance news",
+            "source_symbol": "000001.SS"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-25 16:00:00 CST",
+          "end": "2026-12-28 15:47:20 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘跌幅 5.11%，短线承压",
+        "窗口期内抓取到 8 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "sanan",
+      "company_name": "三安光电",
+      "ticker": "600703.SS",
+      "market": "A股",
+      "industry": "LED芯片/化合物半导体",
+      "analysis_focus": [
+        "LED芯片",
+        "化合物半导体",
+        "Mini/Micro LED",
+        "碳化硅"
+      ],
+      "analysis_date": "2026-12-28",
+      "analysis_time": "2026-12-28 15:47:20 CST",
+      "news_window": {
+        "start": "2026-12-28 15:00:00 CST",
+        "end": "2026-12-28 15:47:20 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-15",
+          "open": 7.989999771118164,
+          "high": 8.039999961853027,
+          "low": 7.860000133514404,
+          "close": 8.0,
+          "volume": 47565303
+        },
+        {
+          "date": "2026-12-16",
+          "open": 7.940000057220459,
+          "high": 8.069999694824219,
+          "low": 7.860000133514404,
+          "close": 8.010000228881836,
+          "volume": 48171769
+        },
+        {
+          "date": "2026-12-17",
+          "open": 8.020000457763672,
+          "high": 8.119999885559082,
+          "low": 7.909999847412109,
+          "close": 7.940000057220459,
+          "volume": 43595391
+        },
+        {
+          "date": "2026-12-18",
+          "open": 8.130000114440918,
+          "high": 8.489999771118164,
+          "low": 7.829999923706055,
+          "close": 7.900000095367432,
+          "volume": 136125900
+        },
+        {
+          "date": "2026-12-21",
+          "open": 7.849999904632568,
+          "high": 8.029999732971191,
+          "low": 7.820000171661377,
+          "close": 7.989999771118164,
+          "volume": 68953083
+        },
+        {
+          "date": "2026-12-22",
+          "open": 7.949999809265137,
+          "high": 7.980000019073486,
+          "low": 7.670000076293945,
+          "close": 7.679999828338623,
+          "volume": 70296826
+        },
+        {
+          "date": "2026-12-23",
+          "open": 7.679999828338623,
+          "high": 7.690000057220459,
+          "low": 7.340000152587891,
+          "close": 7.369999885559082,
+          "volume": 61521000
+        },
+        {
+          "date": "2026-12-24",
+          "open": 7.380000114440918,
+          "high": 7.420000076293945,
+          "low": 7.28000020980835,
+          "close": 7.300000190734863,
+          "volume": 45106549
+        },
+        {
+          "date": "2026-12-25",
+          "open": 7.289999961853027,
+          "high": 7.420000076293945,
+          "low": 7.059999942779541,
+          "close": 7.059999942779541,
+          "volume": 60646843
+        },
+        {
+          "date": "2026-12-28",
+          "open": 7.03000020980835,
+          "high": 7.190000057220459,
+          "low": 7.0,
+          "close": 7.110000133514404,
+          "volume": 41388996
+        }
+      ],
+      "price": {
+        "current": 7.11,
+        "previous": 7.06,
+        "change": 0.05,
+        "change_pct": 0.71,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-28",
+        "close": 7.11,
+        "previous_close": 7.06,
+        "change": 0.05,
+        "change_pct": 0.71,
+        "volume": 41388996
+      },
+      "fundamentals": {
+        "market_cap": 35471921152,
+        "pe_ratio": null,
+        "pb_ratio": 0.9661639,
+        "dividend_yield": 0.0,
+        "beta": 1.2,
+        "volume": 41388996,
+        "avg_volume": 74321218,
+        "currency": "CNY"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 600703.SS",
+        "items": [],
+        "error": "所有新闻源在当前窗口内均无结果"
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+            "publisher": "Associated Press",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+            "published_at": "2026-12-28T13:13:40+08:00",
+            "published_display": "2026-12-28 13:13",
+            "source": "yfinance news",
+            "source_symbol": "000001.SS"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-25 16:00:00 CST",
+          "end": "2026-12-28 15:47:20 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 0.71%，价格相对平稳",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    }
+  ]
+}
