@@ -1,0 +1,731 @@
+{
+  "generated_at": "2027-01-01T15:54:14.733118+08:00",
+  "industry_news": {
+    "provider": "yfinance",
+    "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+    "items": [
+      {
+        "title": "Higher Crude Prices Cap Asian Stock Markets in Thinned Trading",
+        "publisher": "MT Newswires",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/higher-crude-prices-cap-asian-103937772.html",
+        "published_at": "2026-12-31T18:39:37+08:00",
+        "published_display": "2026-12-31 18:39",
+        "source": "yfinance news",
+        "source_symbol": "^HSI"
+      }
+    ],
+    "error": null,
+    "window": {
+      "start": "2026-12-31 16:00:00 CST",
+      "end": "2027-01-01 15:54:14 CST"
+    }
+  },
+  "results": [
+    {
+      "company_id": "xiaomi",
+      "company_name": "小米集团",
+      "ticker": "1810.HK",
+      "market": "港股",
+      "industry": "消费电子/智能硬件",
+      "analysis_focus": [
+        "智能手机",
+        "IoT",
+        "汽车业务",
+        "海外市场"
+      ],
+      "analysis_date": "2027-01-01",
+      "analysis_time": "2027-01-01 15:54:14 CST",
+      "news_window": {
+        "start": "2026-12-31 16:00:00 CST",
+        "end": "2027-01-01 15:54:14 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "open": 24.399999618530273,
+          "high": 24.6200008392334,
+          "low": 24.139999389648438,
+          "close": 24.15999984741211,
+          "volume": 90579089
+        },
+        {
+          "date": "2026-12-18",
+          "open": 24.399999618530273,
+          "high": 24.780000686645508,
+          "low": 24.139999389648438,
+          "close": 24.219999313354492,
+          "volume": 104761651
+        },
+        {
+          "date": "2026-12-21",
+          "open": 24.260000228881836,
+          "high": 24.780000686645508,
+          "low": 24.260000228881836,
+          "close": 24.700000762939453,
+          "volume": 105218376
+        },
+        {
+          "date": "2026-12-22",
+          "open": 24.600000381469727,
+          "high": 24.84000015258789,
+          "low": 24.200000762939453,
+          "close": 24.459999084472656,
+          "volume": 64838873
+        },
+        {
+          "date": "2026-12-23",
+          "open": 24.520000457763672,
+          "high": 25.34000015258789,
+          "low": 24.520000457763672,
+          "close": 24.700000762939453,
+          "volume": 109116429
+        },
+        {
+          "date": "2026-12-24",
+          "open": 25.219999313354492,
+          "high": 25.219999313354492,
+          "low": 25.219999313354492,
+          "close": 25.219999313354492,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-28",
+          "open": 25.0,
+          "high": 25.040000915527344,
+          "low": 23.81999969482422,
+          "close": 23.940000534057617,
+          "volume": 153755747
+        },
+        {
+          "date": "2026-12-29",
+          "open": 24.200000762939453,
+          "high": 24.3799991607666,
+          "low": 23.8799991607666,
+          "close": 23.979999542236328,
+          "volume": 67027423
+        },
+        {
+          "date": "2026-12-30",
+          "open": 23.979999542236328,
+          "high": 24.420000076293945,
+          "low": 23.84000015258789,
+          "close": 24.1200008392334,
+          "volume": 80026900
+        },
+        {
+          "date": "2026-12-31",
+          "open": 24.459999084472656,
+          "high": 24.459999084472656,
+          "low": 24.459999084472656,
+          "close": 24.459999084472656,
+          "volume": 0
+        }
+      ],
+      "price": {
+        "current": 24.46,
+        "previous": 24.12,
+        "change": 0.34,
+        "change_pct": 1.41,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-31",
+        "close": 24.46,
+        "previous_close": 24.12,
+        "change": 0.34,
+        "change_pct": 1.41,
+        "volume": 0
+      },
+      "fundamentals": {
+        "market_cap": 630336258048,
+        "pe_ratio": 17.640287,
+        "pb_ratio": 1.9650083,
+        "dividend_yield": 0.0,
+        "beta": 0.655,
+        "volume": 49392181,
+        "avg_volume": 148919617,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 小米集团（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "2026新势力销量：零跑上岸，小米、理想放缓，格局真变了？ - 凤凰网汽车",
+            "publisher": "凤凰网汽车",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtbEhTWHo4TmxFTERiSE5BS1E0WGxZQXBoeXVVeTdtVjVabVVlU2tGbUJGTURYd1pzVTZjbWU4QXdjRVN0Y2JZQUpyTUc?oc=5",
+            "published_at": "2027-01-01T14:10:13+08:00",
+            "published_display": "2027-01-01 14:10",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米徕卡跨年影展厦门鼓浪屿开幕 - 新浪财经",
+            "publisher": "新浪财经",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jRnpoZGp4cXMxMFUweXV2NWhmdmpVZENDUDRtTzEta2dfTXV6S2VFMV9VNkNxNWVWaWNsSlZ4b1BseFphVzd4VDlfcy1sVk9aSmJGZm02eU13S2xRSTl5ckxVUVpGYTRLVlZjajFR?oc=5",
+            "published_at": "2027-01-01T11:58:55+08:00",
+            "published_display": "2027-01-01 11:58",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米卢伟冰：内存涨价还没到头 - 凤凰网科技",
+            "publisher": "凤凰网科技",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oaUNVUk5SaVhOb19QeEhRbEpfa29ob1FLaWRXaTQ4cHZ4QXZmc2dzaXdOTGVlcm9DMjAySFJQYXFjdDdEc2Z5TVZIUlA?oc=5",
+            "published_at": "2027-01-01T10:38:43+08:00",
+            "published_display": "2027-01-01 10:38",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "新能源汽车2026年交付数据：小米超过43万台，零跑超过100万台 - 腾讯新闻",
+            "publisher": "腾讯新闻",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zNXM0WERGMklhVFVRYVBHc3ZzYnQ5Z3R4TXRmdGJiMThod3dfNUZhajRCN1RYSDI5QjM4d001Ti10UWVFUTk4TlV2dU5waFMxekZpdnFR?oc=5",
+            "published_at": "2027-01-01T10:11:34+08:00",
+            "published_display": "2027-01-01 10:11",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "卢伟冰：小米汽车2026年全年交付量超过43万台 - 东方财富",
+            "publisher": "东方财富",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rOS1xQ1FTYmFWaDlJNFhDcDd0QzFfbXBkMmI1ZURKN08wU3p0YzdacUJDVXVZNUp1RktGTUVMbjJMZDNOMEJVTnpCTzFWU0ZkVEpwa2sySjJMR05reUFkY3BncDVpUQ?oc=5",
+            "published_at": "2027-01-01T09:54:46+08:00",
+            "published_display": "2027-01-01 09:54",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米汽车2026年交付超43万台未达55万辆目标，增程SUV开始贡献增量 - 凤凰网科技",
+            "publisher": "凤凰网科技",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Oakt5S1h5TDN0QS1mUDlONThTMVdDRk5odnE2SUZuczg2eHZCaVk5MVpfbFBZTFNRR0dDZkVTOG16MnlDalpyQW1BcVI?oc=5",
+            "published_at": "2027-01-01T08:39:06+08:00",
+            "published_display": "2027-01-01 08:39",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "小米汽车公布2026年全年销量 - 凤凰网财经",
+            "publisher": "凤凰网财经",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmVloxTUVNcDJFTFM3SEtqbnpUbkZfckUwWF9BeklZdWtKX1liQnF1X1VNZExBUjA4aGV5aFpSb1NzR1AtcDUzcjlHSXB2MEky?oc=5",
+            "published_at": "2027-01-01T08:35:46+08:00",
+            "published_display": "2027-01-01 08:35",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "雷军：2026年小米汽车全年交付量超43万台 - 富途牛牛",
+            "publisher": "富途牛牛",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZjN5c1U4VTdxc0dKdXZiaXhvaE5aRzRLal93bjZ5V011cWM3dVBoM2toRVhtNVBHYmtFb1l0bmVJM2tWQ1dQa1BoM0dQOEZIZWFpRXBGcWpIT3JickktbF9kb1hRNHF1TTF1VnBLTnhmNDBTdUg4bTlHY29DcjNrSDZfY2gzUnVHZWh3WTdCRFRFU1d6UnpIcjVzQ1lUUQ?oc=5",
+            "published_at": "2027-01-01T08:18:53+08:00",
+            "published_display": "2027-01-01 08:18",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Higher Crude Prices Cap Asian Stock Markets in Thinned Trading",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/higher-crude-prices-cap-asian-103937772.html",
+            "published_at": "2026-12-31T18:39:37+08:00",
+            "published_display": "2026-12-31 18:39",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-31 16:00:00 CST",
+          "end": "2027-01-01 15:54:14 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 1.41%，价格相对平稳",
+        "窗口期内抓取到 8 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "meituan",
+      "company_name": "美团",
+      "ticker": "3690.HK",
+      "market": "港股",
+      "industry": "本地生活服务",
+      "analysis_focus": [
+        "外卖业务",
+        "到店服务",
+        "酒店旅游",
+        "新业务"
+      ],
+      "analysis_date": "2027-01-01",
+      "analysis_time": "2027-01-01 15:54:14 CST",
+      "news_window": {
+        "start": "2026-12-31 16:00:00 CST",
+        "end": "2027-01-01 15:54:14 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "open": 68.30000305175781,
+          "high": 69.19999694824219,
+          "low": 67.69999694824219,
+          "close": 68.05000305175781,
+          "volume": 19834824
+        },
+        {
+          "date": "2026-12-18",
+          "open": 68.0,
+          "high": 68.8499984741211,
+          "low": 66.5,
+          "close": 67.3499984741211,
+          "volume": 36955021
+        },
+        {
+          "date": "2026-12-21",
+          "open": 67.3499984741211,
+          "high": 70.19999694824219,
+          "low": 67.3499984741211,
+          "close": 69.25,
+          "volume": 28004514
+        },
+        {
+          "date": "2026-12-22",
+          "open": 68.80000305175781,
+          "high": 69.30000305175781,
+          "low": 68.05000305175781,
+          "close": 68.3499984741211,
+          "volume": 18854045
+        },
+        {
+          "date": "2026-12-23",
+          "open": 69.5,
+          "high": 72.44999694824219,
+          "low": 69.5,
+          "close": 70.94999694824219,
+          "volume": 39631214
+        },
+        {
+          "date": "2026-12-24",
+          "open": 71.4000015258789,
+          "high": 71.4000015258789,
+          "low": 71.4000015258789,
+          "close": 71.4000015258789,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-28",
+          "open": 71.25,
+          "high": 71.25,
+          "low": 69.0,
+          "close": 69.80000305175781,
+          "volume": 21450435
+        },
+        {
+          "date": "2026-12-29",
+          "open": 70.69999694824219,
+          "high": 71.0,
+          "low": 68.69999694824219,
+          "close": 68.80000305175781,
+          "volume": 17434956
+        },
+        {
+          "date": "2026-12-30",
+          "open": 68.5,
+          "high": 70.55000305175781,
+          "low": 68.1500015258789,
+          "close": 69.75,
+          "volume": 26488497
+        },
+        {
+          "date": "2026-12-31",
+          "open": 69.9000015258789,
+          "high": 69.9000015258789,
+          "low": 69.9000015258789,
+          "close": 69.9000015258789,
+          "volume": 0
+        }
+      ],
+      "price": {
+        "current": 69.9,
+        "previous": 69.75,
+        "change": 0.15,
+        "change_pct": 0.22,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-31",
+        "close": 69.9,
+        "previous_close": 69.75,
+        "change": 0.15,
+        "change_pct": 0.22,
+        "volume": 0
+      },
+      "fundamentals": {
+        "market_cap": 432403709952,
+        "pe_ratio": null,
+        "pb_ratio": 2.4110441,
+        "dividend_yield": 0.0,
+        "beta": 0.19,
+        "volume": 20229500,
+        "avg_volume": 34617403,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 美团（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "美团黑珍珠十周年发榜在即，元旦假期黑珍珠餐厅预订量同比增长11% - ThePaper.cn",
+            "publisher": "ThePaper.cn",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iSUt1ZGxnS1UwV3N6Q00taVBQY0NVZ0FIUXZvTnlrRndNSExLNFNwckhKaWhwcm5QNEJFLUphX3JyM3VvV1hENklta0YtZEU2R0dUZDZJMk1pcm01TnF2bQ?oc=5",
+            "published_at": "2027-01-01T14:35:17+08:00",
+            "published_display": "2027-01-01 14:35",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "外卖平台擅自为拼好饭、爆品团商户改价？罚200万元！“外卖十条”同日落地 - 东方财富",
+            "publisher": "东方财富",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKeGx5UGFaUjhBTFU3aTR6SURUcC0zbUVQTGhMMlpLbUM3TndmX0ZhRkR4UTBvQmRKekFQRzZFMVRrWWFSWm1uZDZqNm5oWVFidWxCdk9kVWdhdXBBeHR1SHVaUHNMUQ?oc=5",
+            "published_at": "2027-01-01T03:56:30+08:00",
+            "published_display": "2027-01-01 03:56",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "又一个联合创始人“交权” 美团董事会仅剩王兴一名执董 - 搜狐网",
+            "publisher": "搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3ExMlB2UWhOZFdJWTllT1hHb0Q2YnhmYmJWNFB6VHpGbXlzdTVGVFlhTHRzelBIVTdiUUhSQWt6LXdGNkM4SmhKbWU3bXgwYUZyMXZjSmI1ZFMtZWNlQ0U2eC1fZTFuOVBqTWp0bTlMLW1YQ000TE5PdlNiUkRyYmV1a3M3SG4y?oc=5",
+            "published_at": "2026-12-31T22:54:17+08:00",
+            "published_display": "2026-12-31 22:54",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团：穆荣均辞任执行董事，其他职务不变，将投入更多时间专注公司业务发展 - ThePaper.cn",
+            "publisher": "ThePaper.cn",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fckhzSFBNdkZUN1c2X29rTHItYXdrWlBJSjdXWGVXbkhGeWhTSmhkYzVqTFVJZ0plTE1IUmswdGk3MU9rNlJIZDlPV3V4M2tzaDZJNE5xaVIzQmVaOG8xZg?oc=5",
+            "published_at": "2026-12-31T20:59:45+08:00",
+            "published_display": "2026-12-31 20:59",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团元旦假期黑珍珠餐厅预订量同比增长11% 上海北京广州位居前三 - 新京报",
+            "publisher": "新京报",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NakN0ZnlxdDJ3NllpVFhNNnRfam5tckFwVHlVbTdxbk1YcnY1STl4Q0dlZE82UFRkR2l2S1pnUWljWVUycGxEdEFsX3ZKWE9kMG5tdW56OUFiXzd0T0laSzFfbl8?oc=5",
+            "published_at": "2026-12-31T20:41:00+08:00",
+            "published_display": "2026-12-31 20:41",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团联合创始人穆荣均，辞任执行董事，其他职务保持不变，未来将聚焦AI转型和发展等方向 - 搜狐网",
+            "publisher": "搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd21ZR2UtTWw5c3VrR0tmU2pvZzAyWGk3dHZ5VHdZTk9odjhETW94VkdYV1F0em9ING9ZV0xPY21VdVpUZ0pzM0ZNeC1zVnNWQzIzUXJTaFlyNk5TQnVFbldsNDlBdWluTGRPb3VyWWZrMFYyY1FqN1NveFVXM043cVBtRjdCNEVjeThPZQ?oc=5",
+            "published_at": "2026-12-31T20:37:00+08:00",
+            "published_display": "2026-12-31 20:37",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "顶格处罚美团、淘宝闪购 只是外卖监管组合拳的“前奏”｜热点评 - 搜狐网",
+            "publisher": "搜狐网",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNTZibGhwSTVSWEJVbWZrYVNMbHVyczZIZ0xKS0g1bUh5QkJFb05WSENXWmRCLTQ4SWlKa283MlF0emJYM3VpMXp5ME9MQUFPSVM1a2kwelNGSEVwR0JiVDZMM0Fic0JVUV9wN2ZyZ1VuWUZ6b01KSEZzampXX0d1UXlnQm5xXzhyUXZmWA?oc=5",
+            "published_at": "2026-12-31T20:16:12+08:00",
+            "published_display": "2026-12-31 20:16",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "千亿元短剧市场能否迎来品牌营销新增量？淘宝、美团、京东、拼多多拿出流量和补贴争抢创作者 - 每日经济新闻",
+            "publisher": "每日经济新闻",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xNUI3RFhySUt2bEFsUFBkRGR2WnpaclBjcks4Ykl3cW1IVWwweFZ3X0V2VUVWQkUtTGJyZml0LWQ3OFBUOV9SOWhvQjJVYmVKNm1QLUoxMTdxM3cxaFh2RWRNR2hxdw?oc=5",
+            "published_at": "2026-12-31T19:48:00+08:00",
+            "published_display": "2026-12-31 19:48",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Higher Crude Prices Cap Asian Stock Markets in Thinned Trading",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/higher-crude-prices-cap-asian-103937772.html",
+            "published_at": "2026-12-31T18:39:37+08:00",
+            "published_display": "2026-12-31 18:39",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-31 16:00:00 CST",
+          "end": "2027-01-01 15:54:14 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 0.22%，价格相对平稳",
+        "窗口期内抓取到 8 条公司消息，需评估事件影响",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "horizon",
+      "company_name": "地平线机器人",
+      "ticker": "09660.HK",
+      "market": "港股",
+      "industry": "自动驾驶/AI芯片",
+      "analysis_focus": [
+        "AI芯片",
+        "自动驾驶",
+        "合作伙伴",
+        "技术优势"
+      ],
+      "analysis_date": "2027-01-01",
+      "analysis_time": "2027-01-01 15:54:14 CST",
+      "news_window": {
+        "start": "2026-12-31 16:00:00 CST",
+        "end": "2027-01-01 15:54:14 CST"
+      },
+      "success": true,
+      "history": [],
+      "price": {
+        "current": 3.64,
+        "previous": 3.495,
+        "change": 0.145,
+        "change_pct": 4.15,
+        "trend": "上涨",
+        "source": "Sina Finance"
+      },
+      "previous_session": {
+        "date": "2026-12-31",
+        "close": 3.64,
+        "previous_close": 3.495,
+        "change": 0.145,
+        "change_pct": 4.15,
+        "volume": 126627877,
+        "source": "Sina Finance",
+        "source_symbol": "hk09660",
+        "source_url": "https://hq.sinajs.cn/list=hk09660",
+        "open": 3.485,
+        "high": 3.715,
+        "low": 3.435,
+        "raw_name": "地平线机器人－Ｗ"
+      },
+      "fundamentals": {
+        "volume": 126627877
+      },
+      "market_data_source": "Sina Finance",
+      "market_data_notes": [
+        "配置为优先使用新浪财经行情"
+      ],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 09660.HK",
+        "items": [],
+        "error": "所有新闻源在当前窗口内均无结果"
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Higher Crude Prices Cap Asian Stock Markets in Thinned Trading",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/higher-crude-prices-cap-asian-103937772.html",
+            "published_at": "2026-12-31T18:39:37+08:00",
+            "published_display": "2026-12-31 18:39",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-31 16:00:00 CST",
+          "end": "2027-01-01 15:54:14 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘涨幅 4.15%，短线动能偏强",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "sanan",
+      "company_name": "三安光电",
+      "ticker": "600703.SS",
+      "market": "A股",
+      "industry": "LED芯片/化合物半导体",
+      "analysis_focus": [
+        "LED芯片",
+        "化合物半导体",
+        "Mini/Micro LED",
+        "碳化硅"
+      ],
+      "analysis_date": "2027-01-01",
+      "analysis_time": "2027-01-01 15:54:14 CST",
+      "news_window": {
+        "start": "2027-01-01 15:00:00 CST",
+        "end": "2027-01-01 15:54:14 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-18",
+          "open": 8.130000114440918,
+          "high": 8.489999771118164,
+          "low": 7.829999923706055,
+          "close": 7.900000095367432,
+          "volume": 136125900
+        },
+        {
+          "date": "2026-12-21",
+          "open": 7.849999904632568,
+          "high": 8.029999732971191,
+          "low": 7.820000171661377,
+          "close": 7.989999771118164,
+          "volume": 68953083
+        },
+        {
+          "date": "2026-12-22",
+          "open": 7.949999809265137,
+          "high": 7.980000019073486,
+          "low": 7.670000076293945,
+          "close": 7.679999828338623,
+          "volume": 70296826
+        },
+        {
+          "date": "2026-12-23",
+          "open": 7.679999828338623,
+          "high": 7.690000057220459,
+          "low": 7.340000152587891,
+          "close": 7.369999885559082,
+          "volume": 61521000
+        },
+        {
+          "date": "2026-12-24",
+          "open": 7.380000114440918,
+          "high": 7.420000076293945,
+          "low": 7.28000020980835,
+          "close": 7.300000190734863,
+          "volume": 45106549
+        },
+        {
+          "date": "2026-12-25",
+          "open": 7.289999961853027,
+          "high": 7.420000076293945,
+          "low": 7.059999942779541,
+          "close": 7.059999942779541,
+          "volume": 60646843
+        },
+        {
+          "date": "2026-12-28",
+          "open": 7.03000020980835,
+          "high": 7.190000057220459,
+          "low": 7.0,
+          "close": 7.110000133514404,
+          "volume": 41388996
+        },
+        {
+          "date": "2026-12-29",
+          "open": 7.079999923706055,
+          "high": 7.179999828338623,
+          "low": 6.940000057220459,
+          "close": 7.059999942779541,
+          "volume": 45897466
+        },
+        {
+          "date": "2026-12-30",
+          "open": 7.0,
+          "high": 7.090000152587891,
+          "low": 6.809999942779541,
+          "close": 6.880000114440918,
+          "volume": 52516711
+        },
+        {
+          "date": "2026-12-31",
+          "open": 6.869999885559082,
+          "high": 6.989999771118164,
+          "low": 6.860000133514404,
+          "close": 6.980000019073486,
+          "volume": 44043392
+        }
+      ],
+      "price": {
+        "current": 6.98,
+        "previous": 6.88,
+        "change": 0.1,
+        "change_pct": 1.45,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-31",
+        "close": 6.98,
+        "previous_close": 6.88,
+        "change": 0.1,
+        "change_pct": 1.45,
+        "volume": 44043392
+      },
+      "fundamentals": {
+        "market_cap": 34823348224,
+        "pe_ratio": null,
+        "pb_ratio": 0.9484984,
+        "dividend_yield": 0.0,
+        "beta": 1.2,
+        "volume": 44043392,
+        "avg_volume": 72109825,
+        "currency": "CNY"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 600703.SS",
+        "items": [],
+        "error": "所有新闻源在当前窗口内均无结果"
+      },
+      "industry_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: ^HSI, ^HSTECH, 000001.SS, 159995.SZ",
+        "items": [
+          {
+            "title": "Higher Crude Prices Cap Asian Stock Markets in Thinned Trading",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/higher-crude-prices-cap-asian-103937772.html",
+            "published_at": "2026-12-31T18:39:37+08:00",
+            "published_display": "2026-12-31 18:39",
+            "source": "yfinance news",
+            "source_symbol": "^HSI"
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2026-12-31 16:00:00 CST",
+          "end": "2027-01-01 15:54:14 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 1.45%，价格相对平稳",
+        "窗口期内抓取到 1 条行业消息，需关注板块情绪"
+      ]
+    }
+  ]
+}
