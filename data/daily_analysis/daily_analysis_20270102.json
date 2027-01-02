@@ -1,0 +1,974 @@
+{
+  "generated_at": "2027-01-02T15:33:31.490868+08:00",
+  "industry_news": {
+    "provider": "google-news-rss",
+    "source": "Google 新闻 RSS: 港股、A股、半导体（yfinance 无结果，已回退）",
+    "items": [
+      {
+        "title": "A股龙头下周大手笔分红，拟10派6元 - 同花顺财经",
+        "publisher": "同花顺财经",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5MktveTlaSV9pblZzQ09pZElUd1FLcVNiNzZZRmlQdUpjeW1kTEYzMGhLUmhEVjVEM2dRRm9MVzFEYXVscUZfVUtWaWRQY2IyMnNnTkRKLTlmYzVSTjZlcDl3?oc=5",
+        "published_at": "2027-01-02T15:25:28+08:00",
+        "published_display": "2027-01-02 15:25",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "电科网安深度分析：他是如何一步一步走妖的，主力考虑了哪些问题#a股##财经##美股# ​ - 新浪网",
+        "publisher": "新浪网",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOellVZkVsSEVacm1OX1Fha002ZkpGNzJfNjFDSWp3cDA5N2c3Rjl0Y3hZUDBsQ2pfdDUzUHExVm9mb1Z5YXNGRWhmS0tReTZFQXk5MGNERV8ycXNWU24zTkdjYzVvSUlucHMyMlFBMlFTbHYxYk5nUmJjSUhWRkFfWTZRNjE?oc=5",
+        "published_at": "2027-01-02T15:10:33+08:00",
+        "published_display": "2027-01-02 15:10",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "A股银行股，全线下跌 - 新浪网",
+        "publisher": "新浪网",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tUjBndG5JczRvWmcydUd2VlFMcEtKQUllV1o2MzdQMFhuSkw4UHhsZF9zN3NrQ1hYdEdFenhobzdvTHlrN3ptVzNZMHlVd00tRlhSQm1VY0lSN0JZOWRGazdwS0hQRW1BYXA0V0ZTOV83QQ?oc=5",
+        "published_at": "2027-01-02T14:50:00+08:00",
+        "published_display": "2027-01-02 14:50",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "京东方要打一场硬仗了 - 新浪网",
+        "publisher": "新浪网",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLVh4aWhPTmg3QWswMGFkbml4b2p6b0lrOWRSdHR1blJaUHJoV2drRFFhT3ZNUlpGTmdfQm53bFByY0hPVnc1bmlBa2RWRGJVelJJSjhMWGNIZ0FKRWZId0JhSmxvbWRzU3BTVW1RdmpFVXRDdGlTb19IMHFKNXhMbmZNSQ?oc=5",
+        "published_at": "2027-01-02T14:20:00+08:00",
+        "published_display": "2027-01-02 14:20",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "A股含科量提升A股现金分红连续五年超2万亿 - 新浪网",
+        "publisher": "新浪网",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHRNT2ZsYURiTVNVekJyOHQzcEFXOXdVUklXSWxtV3JRVGlsQUtXVGFCR3BaQV91emEtdEJ3d0p5V0VrYzBMdWJZeFFqSkwydGhZZmtEMXZWaHUtVWVQSTNONF9YTjZrQUVvbldtRXNtMEVsOTFHdXlKWU92NTdjNHFTTQ?oc=5",
+        "published_at": "2027-01-02T14:06:30+08:00",
+        "published_display": "2027-01-02 14:06",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "2026年A股融资净偿还排名 融资客撤离光模块赛道 - 证券时报网",
+        "publisher": "证券时报网",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ONjdpUDB2dU14ZTVMZWkyZVFHUWV5cm8xaVdHcFJrajktaU0zRDBUUVEyb2tXNFJMeTRMRlhjaEFhMjlpNVhpaUhScVJxeEE4Ym15elF4OWY0Yk1MaVE?oc=5",
+        "published_at": "2027-01-02T13:59:00+08:00",
+        "published_display": "2027-01-02 13:59",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "2026年A股融资净买入排名 6股获融资客净买入超20亿元 - 证券时报网",
+        "publisher": "证券时报网",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40bmFqT1VzZnlUR3BwUmlkUWpTUm1lVTNrSEVYQnJBbVA3cVBGdEV3enM0V3VheGJzcUZsYmptUkJNOTlLZFFrcFlydGR1akFnMGIzeWxhdHNkT1pfd2c?oc=5",
+        "published_at": "2027-01-02T13:59:00+08:00",
+        "published_display": "2027-01-02 13:59",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      },
+      {
+        "title": "2026湘股涨跌红绿榜：谁是涨幅王，谁上了跌幅榜？ - 新浪网",
+        "publisher": "新浪网",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTJ6eFdVczBmUkcwNllwV1FDejhSTHBsX1VpUnAxdjQ5MXpvNzM4RTA5eE9UdG9rb1lpV2pDR1M2bnc1YTN3aTRZX2pSbko3dVA2YjFkRkpEZzZyeFV3cVFVczdpbGJwb1VueHdTSnY5TC04b1NIWDFnbHVKaU15SFRiUC01QVRFYXBsX01MM0JDVXNMdVE?oc=5",
+        "published_at": "2027-01-02T13:52:00+08:00",
+        "published_display": "2027-01-02 13:52",
+        "source": "google-news-rss",
+        "source_symbol": ""
+      }
+    ],
+    "error": null,
+    "window": {
+      "start": "2027-01-01 16:00:00 CST",
+      "end": "2027-01-02 15:33:31 CST"
+    }
+  },
+  "results": [
+    {
+      "company_id": "xiaomi",
+      "company_name": "小米集团",
+      "ticker": "1810.HK",
+      "market": "港股",
+      "industry": "消费电子/智能硬件",
+      "analysis_focus": [
+        "智能手机",
+        "IoT",
+        "汽车业务",
+        "海外市场"
+      ],
+      "analysis_date": "2027-01-02",
+      "analysis_time": "2027-01-02 15:33:31 CST",
+      "news_window": {
+        "start": "2027-01-01 16:00:00 CST",
+        "end": "2027-01-02 15:33:31 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "open": 24.399999618530273,
+          "high": 24.6200008392334,
+          "low": 24.139999389648438,
+          "close": 24.15999984741211,
+          "volume": 90579089
+        },
+        {
+          "date": "2026-12-18",
+          "open": 24.399999618530273,
+          "high": 24.780000686645508,
+          "low": 24.139999389648438,
+          "close": 24.219999313354492,
+          "volume": 104761651
+        },
+        {
+          "date": "2026-12-21",
+          "open": 24.260000228881836,
+          "high": 24.780000686645508,
+          "low": 24.260000228881836,
+          "close": 24.700000762939453,
+          "volume": 105218376
+        },
+        {
+          "date": "2026-12-22",
+          "open": 24.600000381469727,
+          "high": 24.84000015258789,
+          "low": 24.200000762939453,
+          "close": 24.459999084472656,
+          "volume": 64838873
+        },
+        {
+          "date": "2026-12-23",
+          "open": 24.520000457763672,
+          "high": 25.34000015258789,
+          "low": 24.520000457763672,
+          "close": 24.700000762939453,
+          "volume": 109116429
+        },
+        {
+          "date": "2026-12-24",
+          "open": 25.219999313354492,
+          "high": 25.219999313354492,
+          "low": 25.219999313354492,
+          "close": 25.219999313354492,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-28",
+          "open": 25.0,
+          "high": 25.040000915527344,
+          "low": 23.81999969482422,
+          "close": 23.940000534057617,
+          "volume": 153755747
+        },
+        {
+          "date": "2026-12-29",
+          "open": 24.200000762939453,
+          "high": 24.3799991607666,
+          "low": 23.8799991607666,
+          "close": 23.979999542236328,
+          "volume": 67027423
+        },
+        {
+          "date": "2026-12-30",
+          "open": 23.979999542236328,
+          "high": 24.420000076293945,
+          "low": 23.84000015258789,
+          "close": 24.1200008392334,
+          "volume": 80026900
+        },
+        {
+          "date": "2026-12-31",
+          "open": 24.459999084472656,
+          "high": 24.459999084472656,
+          "low": 24.459999084472656,
+          "close": 24.459999084472656,
+          "volume": 0
+        }
+      ],
+      "price": {
+        "current": 24.46,
+        "previous": 24.12,
+        "change": 0.34,
+        "change_pct": 1.41,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-31",
+        "close": 24.46,
+        "previous_close": 24.12,
+        "change": 0.34,
+        "change_pct": 1.41,
+        "volume": 0
+      },
+      "fundamentals": {
+        "market_cap": 630336258048,
+        "pe_ratio": 17.768116,
+        "pb_ratio": 1.9650083,
+        "dividend_yield": 0.0,
+        "beta": 0.655,
+        "volume": 49392181,
+        "avg_volume": 148919617,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 小米集团（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "南方财经全媒体集团 - 南方财经",
+            "publisher": "南方财经",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zTnpjSVNjcDRWWTZRRVRzSVV2Rng0am5TV2haWEZoRnQzNTVzcFJ4RFlTbGlpX1o2NVo1ZFF3d0prUjFRQmh4NEJmNUZVMTlrV0d6RjlVYnE4YUNFTmMyMWwtNm5DSlE?oc=5",
+            "published_at": "2027-01-02T12:35:14+08:00",
+            "published_display": "2027-01-02 12:35",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "618和双十一哪个买手机便宜？2026年两轮大促真实到手价对比，看完再下单+FAQ - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WV0FNNFNrRGZnNkpGZnRLMnpNRWFiQzF2NEpaY3RGYWZEYWowbHVGOTFhVGswNmh6bDhldEl2R2hwTmZsNmpxQzdsVjAxc29id2NKN0Y5LUk5TTBMaFZn?oc=5",
+            "published_at": "2027-01-02T01:49:18+08:00",
+            "published_display": "2027-01-02 01:49",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "鸿蒙智行、小鹏、小米、理想、蔚来，最新销量公布 - 北京日报",
+            "publisher": "北京日报",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXQzQWZ6YmN4Q2ZiVHB3VVBoYjRWa2trSlAyTy1RT1BHVzY2TWVWZ1lQbFJFOEpkbU1ueFA0ZUVLMmxmUllXUHNoZnhTUDgwYnMtMzFxTjZvX0MxdENlTk91aDFMZWpwak9LZVdETk9meDJpWGdFbVJiWjNPcnFVVFRIYVhka2tEWDZKOHFWcG84MEVoZDlkUWE3aFB2ekItaDBGa0I0dDNSZ0ZmNlE?oc=5",
+            "published_at": "2027-01-01T23:18:24+08:00",
+            "published_display": "2027-01-01 23:18",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "新势力2026销量成绩单：零跑跨过百万辆，小鹏、小米、蔚来均创历史新高 - ThePaper.cn",
+            "publisher": "ThePaper.cn",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ib3NkVFB2di1yTFZyTG14eVRrdFc3RnVoYjF0S2tENzU4dlpNZnpQQmJVS3p2VzNvOHc2Q3VWYzlaQVVIcjVqTEswNXdQcXp2dHBfaU1ITmhUREVJQjVabQ?oc=5",
+            "published_at": "2027-01-01T20:30:26+08:00",
+            "published_display": "2027-01-01 20:30",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "“新汽车”2026年落子：小米全年交付超43万辆、开年即涨价，鸿蒙智行成交价创新高 - 富途牛牛",
+            "publisher": "富途牛牛",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0l1T2VwUnltd2xHZHpaUUc3LXZsclh6dmM2LUFUX3BJY0tvdFgyYUZEbFpNUUJYemFuZkhZWEphSjViTkVrbFBUZWZGQk82X1pGX3VaMFBmbGx0d1N0RTRxem5YUDlxeTZIczF3dWM0bVEzZzBxejNNZTZxRUdHN0VoaHN0dnlwRXUwZk9hLVppcjZVdWgw?oc=5",
+            "published_at": "2027-01-01T20:25:00+08:00",
+            "published_display": "2027-01-01 20:25",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 港股、A股、半导体（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "A股龙头下周大手笔分红，拟10派6元 - 同花顺财经",
+            "publisher": "同花顺财经",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5MktveTlaSV9pblZzQ09pZElUd1FLcVNiNzZZRmlQdUpjeW1kTEYzMGhLUmhEVjVEM2dRRm9MVzFEYXVscUZfVUtWaWRQY2IyMnNnTkRKLTlmYzVSTjZlcDl3?oc=5",
+            "published_at": "2027-01-02T15:25:28+08:00",
+            "published_display": "2027-01-02 15:25",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "电科网安深度分析：他是如何一步一步走妖的，主力考虑了哪些问题#a股##财经##美股# ​ - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOellVZkVsSEVacm1OX1Fha002ZkpGNzJfNjFDSWp3cDA5N2c3Rjl0Y3hZUDBsQ2pfdDUzUHExVm9mb1Z5YXNGRWhmS0tReTZFQXk5MGNERV8ycXNWU24zTkdjYzVvSUlucHMyMlFBMlFTbHYxYk5nUmJjSUhWRkFfWTZRNjE?oc=5",
+            "published_at": "2027-01-02T15:10:33+08:00",
+            "published_display": "2027-01-02 15:10",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "A股银行股，全线下跌 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tUjBndG5JczRvWmcydUd2VlFMcEtKQUllV1o2MzdQMFhuSkw4UHhsZF9zN3NrQ1hYdEdFenhobzdvTHlrN3ptVzNZMHlVd00tRlhSQm1VY0lSN0JZOWRGazdwS0hQRW1BYXA0V0ZTOV83QQ?oc=5",
+            "published_at": "2027-01-02T14:50:00+08:00",
+            "published_display": "2027-01-02 14:50",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "京东方要打一场硬仗了 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLVh4aWhPTmg3QWswMGFkbml4b2p6b0lrOWRSdHR1blJaUHJoV2drRFFhT3ZNUlpGTmdfQm53bFByY0hPVnc1bmlBa2RWRGJVelJJSjhMWGNIZ0FKRWZId0JhSmxvbWRzU3BTVW1RdmpFVXRDdGlTb19IMHFKNXhMbmZNSQ?oc=5",
+            "published_at": "2027-01-02T14:20:00+08:00",
+            "published_display": "2027-01-02 14:20",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "A股含科量提升A股现金分红连续五年超2万亿 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHRNT2ZsYURiTVNVekJyOHQzcEFXOXdVUklXSWxtV3JRVGlsQUtXVGFCR3BaQV91emEtdEJ3d0p5V0VrYzBMdWJZeFFqSkwydGhZZmtEMXZWaHUtVWVQSTNONF9YTjZrQUVvbldtRXNtMEVsOTFHdXlKWU92NTdjNHFTTQ?oc=5",
+            "published_at": "2027-01-02T14:06:30+08:00",
+            "published_display": "2027-01-02 14:06",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "2026年A股融资净偿还排名 融资客撤离光模块赛道 - 证券时报网",
+            "publisher": "证券时报网",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ONjdpUDB2dU14ZTVMZWkyZVFHUWV5cm8xaVdHcFJrajktaU0zRDBUUVEyb2tXNFJMeTRMRlhjaEFhMjlpNVhpaUhScVJxeEE4Ym15elF4OWY0Yk1MaVE?oc=5",
+            "published_at": "2027-01-02T13:59:00+08:00",
+            "published_display": "2027-01-02 13:59",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "2026年A股融资净买入排名 6股获融资客净买入超20亿元 - 证券时报网",
+            "publisher": "证券时报网",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40bmFqT1VzZnlUR3BwUmlkUWpTUm1lVTNrSEVYQnJBbVA3cVBGdEV3enM0V3VheGJzcUZsYmptUkJNOTlLZFFrcFlydGR1akFnMGIzeWxhdHNkT1pfd2c?oc=5",
+            "published_at": "2027-01-02T13:59:00+08:00",
+            "published_display": "2027-01-02 13:59",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "2026湘股涨跌红绿榜：谁是涨幅王，谁上了跌幅榜？ - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTJ6eFdVczBmUkcwNllwV1FDejhSTHBsX1VpUnAxdjQ5MXpvNzM4RTA5eE9UdG9rb1lpV2pDR1M2bnc1YTN3aTRZX2pSbko3dVA2YjFkRkpEZzZyeFV3cVFVczdpbGJwb1VueHdTSnY5TC04b1NIWDFnbHVKaU15SFRiUC01QVRFYXBsX01MM0JDVXNMdVE?oc=5",
+            "published_at": "2027-01-02T13:52:00+08:00",
+            "published_display": "2027-01-02 13:52",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2027-01-01 16:00:00 CST",
+          "end": "2027-01-02 15:33:31 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 1.41%，价格相对平稳",
+        "窗口期内抓取到 5 条公司消息，需评估事件影响",
+        "窗口期内抓取到 8 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "meituan",
+      "company_name": "美团",
+      "ticker": "3690.HK",
+      "market": "港股",
+      "industry": "本地生活服务",
+      "analysis_focus": [
+        "外卖业务",
+        "到店服务",
+        "酒店旅游",
+        "新业务"
+      ],
+      "analysis_date": "2027-01-02",
+      "analysis_time": "2027-01-02 15:33:31 CST",
+      "news_window": {
+        "start": "2027-01-01 16:00:00 CST",
+        "end": "2027-01-02 15:33:31 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "open": 68.30000305175781,
+          "high": 69.19999694824219,
+          "low": 67.69999694824219,
+          "close": 68.05000305175781,
+          "volume": 19834824
+        },
+        {
+          "date": "2026-12-18",
+          "open": 68.0,
+          "high": 68.8499984741211,
+          "low": 66.5,
+          "close": 67.3499984741211,
+          "volume": 36955021
+        },
+        {
+          "date": "2026-12-21",
+          "open": 67.3499984741211,
+          "high": 70.19999694824219,
+          "low": 67.3499984741211,
+          "close": 69.25,
+          "volume": 28004514
+        },
+        {
+          "date": "2026-12-22",
+          "open": 68.80000305175781,
+          "high": 69.30000305175781,
+          "low": 68.05000305175781,
+          "close": 68.3499984741211,
+          "volume": 18854045
+        },
+        {
+          "date": "2026-12-23",
+          "open": 69.5,
+          "high": 72.44999694824219,
+          "low": 69.5,
+          "close": 70.94999694824219,
+          "volume": 39631214
+        },
+        {
+          "date": "2026-12-24",
+          "open": 71.4000015258789,
+          "high": 71.4000015258789,
+          "low": 71.4000015258789,
+          "close": 71.4000015258789,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-28",
+          "open": 71.25,
+          "high": 71.25,
+          "low": 69.0,
+          "close": 69.80000305175781,
+          "volume": 21450435
+        },
+        {
+          "date": "2026-12-29",
+          "open": 70.69999694824219,
+          "high": 71.0,
+          "low": 68.69999694824219,
+          "close": 68.80000305175781,
+          "volume": 17434956
+        },
+        {
+          "date": "2026-12-30",
+          "open": 68.5,
+          "high": 70.55000305175781,
+          "low": 68.1500015258789,
+          "close": 69.75,
+          "volume": 26488497
+        },
+        {
+          "date": "2026-12-31",
+          "open": 69.9000015258789,
+          "high": 69.9000015258789,
+          "low": 69.9000015258789,
+          "close": 69.9000015258789,
+          "volume": 0
+        }
+      ],
+      "price": {
+        "current": 69.9,
+        "previous": 69.75,
+        "change": 0.15,
+        "change_pct": 0.22,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-31",
+        "close": 69.9,
+        "previous_close": 69.75,
+        "change": 0.15,
+        "change_pct": 0.22,
+        "volume": 0
+      },
+      "fundamentals": {
+        "market_cap": 432403709952,
+        "pe_ratio": null,
+        "pb_ratio": 2.4110441,
+        "dividend_yield": 0.0,
+        "beta": 0.19,
+        "volume": 20202600,
+        "avg_volume": 34617403,
+        "currency": "HKD"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 美团（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "四大电商平台首次集结 “微短剧 + 品牌” 解锁消费新赛道 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fQ1BqR0ZteXIwbTVrc29wSmJzYXUtTWtLUGxhT1NFVHZncGNRSms2SVU5anNIVjlYVEtKS2prbUN5VXR3cTZHY2VobXZOdVVqQlU4Wmk0a05nczJVSmtjODhPR1MwSWZkMXYxMXRSa0NRT01zdWowTnFMNDZMdDQ?oc=5",
+            "published_at": "2027-01-02T11:25:58+08:00",
+            "published_display": "2027-01-02 11:25",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "美团外卖优惠券领取入口2027年免费领券，美团天天神券外卖红包口令 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Xc2JEWnFObWtZdk1LTG1RY0ZtRloxZ1hhMl81c0lZNGNSWXVHYzNCVFd2aG8wSDRYeTVVVW5YYTBHM1h5Y2h6SE5raEFhbWlCcXNiczVfUkY1ODYtejVSbEZlVUp3ZnZ2NDA1aHVxMkE?oc=5",
+            "published_at": "2027-01-02T09:36:06+08:00",
+            "published_display": "2027-01-02 09:36",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "加菲猫新番乔恩忘买跨年礼，加菲猫上美团闪购救场 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HOXBCZWxaR3l3c3BPQzZnd0VzeDRTbWhoYlZKWXozeTNwb3FyX0lIOER2TnkzRWtsY2tCQ0hTRjRkajMtV2xSaDdnS3VGenZPbnJ5MlU2STg5SUFoZGxlZGhvbGZuTkE4RWJwNGR0cEl3dw?oc=5",
+            "published_at": "2027-01-01T22:58:03+08:00",
+            "published_display": "2027-01-01 22:58",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null
+      },
+      "industry_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 港股、A股、半导体（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "A股龙头下周大手笔分红，拟10派6元 - 同花顺财经",
+            "publisher": "同花顺财经",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5MktveTlaSV9pblZzQ09pZElUd1FLcVNiNzZZRmlQdUpjeW1kTEYzMGhLUmhEVjVEM2dRRm9MVzFEYXVscUZfVUtWaWRQY2IyMnNnTkRKLTlmYzVSTjZlcDl3?oc=5",
+            "published_at": "2027-01-02T15:25:28+08:00",
+            "published_display": "2027-01-02 15:25",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "电科网安深度分析：他是如何一步一步走妖的，主力考虑了哪些问题#a股##财经##美股# ​ - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOellVZkVsSEVacm1OX1Fha002ZkpGNzJfNjFDSWp3cDA5N2c3Rjl0Y3hZUDBsQ2pfdDUzUHExVm9mb1Z5YXNGRWhmS0tReTZFQXk5MGNERV8ycXNWU24zTkdjYzVvSUlucHMyMlFBMlFTbHYxYk5nUmJjSUhWRkFfWTZRNjE?oc=5",
+            "published_at": "2027-01-02T15:10:33+08:00",
+            "published_display": "2027-01-02 15:10",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "A股银行股，全线下跌 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tUjBndG5JczRvWmcydUd2VlFMcEtKQUllV1o2MzdQMFhuSkw4UHhsZF9zN3NrQ1hYdEdFenhobzdvTHlrN3ptVzNZMHlVd00tRlhSQm1VY0lSN0JZOWRGazdwS0hQRW1BYXA0V0ZTOV83QQ?oc=5",
+            "published_at": "2027-01-02T14:50:00+08:00",
+            "published_display": "2027-01-02 14:50",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "京东方要打一场硬仗了 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLVh4aWhPTmg3QWswMGFkbml4b2p6b0lrOWRSdHR1blJaUHJoV2drRFFhT3ZNUlpGTmdfQm53bFByY0hPVnc1bmlBa2RWRGJVelJJSjhMWGNIZ0FKRWZId0JhSmxvbWRzU3BTVW1RdmpFVXRDdGlTb19IMHFKNXhMbmZNSQ?oc=5",
+            "published_at": "2027-01-02T14:20:00+08:00",
+            "published_display": "2027-01-02 14:20",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "A股含科量提升A股现金分红连续五年超2万亿 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHRNT2ZsYURiTVNVekJyOHQzcEFXOXdVUklXSWxtV3JRVGlsQUtXVGFCR3BaQV91emEtdEJ3d0p5V0VrYzBMdWJZeFFqSkwydGhZZmtEMXZWaHUtVWVQSTNONF9YTjZrQUVvbldtRXNtMEVsOTFHdXlKWU92NTdjNHFTTQ?oc=5",
+            "published_at": "2027-01-02T14:06:30+08:00",
+            "published_display": "2027-01-02 14:06",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "2026年A股融资净偿还排名 融资客撤离光模块赛道 - 证券时报网",
+            "publisher": "证券时报网",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ONjdpUDB2dU14ZTVMZWkyZVFHUWV5cm8xaVdHcFJrajktaU0zRDBUUVEyb2tXNFJMeTRMRlhjaEFhMjlpNVhpaUhScVJxeEE4Ym15elF4OWY0Yk1MaVE?oc=5",
+            "published_at": "2027-01-02T13:59:00+08:00",
+            "published_display": "2027-01-02 13:59",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "2026年A股融资净买入排名 6股获融资客净买入超20亿元 - 证券时报网",
+            "publisher": "证券时报网",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40bmFqT1VzZnlUR3BwUmlkUWpTUm1lVTNrSEVYQnJBbVA3cVBGdEV3enM0V3VheGJzcUZsYmptUkJNOTlLZFFrcFlydGR1akFnMGIzeWxhdHNkT1pfd2c?oc=5",
+            "published_at": "2027-01-02T13:59:00+08:00",
+            "published_display": "2027-01-02 13:59",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "2026湘股涨跌红绿榜：谁是涨幅王，谁上了跌幅榜？ - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTJ6eFdVczBmUkcwNllwV1FDejhSTHBsX1VpUnAxdjQ5MXpvNzM4RTA5eE9UdG9rb1lpV2pDR1M2bnc1YTN3aTRZX2pSbko3dVA2YjFkRkpEZzZyeFV3cVFVczdpbGJwb1VueHdTSnY5TC04b1NIWDFnbHVKaU15SFRiUC01QVRFYXBsX01MM0JDVXNMdVE?oc=5",
+            "published_at": "2027-01-02T13:52:00+08:00",
+            "published_display": "2027-01-02 13:52",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2027-01-01 16:00:00 CST",
+          "end": "2027-01-02 15:33:31 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 0.22%，价格相对平稳",
+        "窗口期内抓取到 3 条公司消息，需评估事件影响",
+        "窗口期内抓取到 8 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "horizon",
+      "company_name": "地平线机器人",
+      "ticker": "09660.HK",
+      "market": "港股",
+      "industry": "自动驾驶/AI芯片",
+      "analysis_focus": [
+        "AI芯片",
+        "自动驾驶",
+        "合作伙伴",
+        "技术优势"
+      ],
+      "analysis_date": "2027-01-02",
+      "analysis_time": "2027-01-02 15:33:31 CST",
+      "news_window": {
+        "start": "2027-01-01 16:00:00 CST",
+        "end": "2027-01-02 15:33:31 CST"
+      },
+      "success": true,
+      "history": [],
+      "price": {
+        "current": 3.64,
+        "previous": 3.495,
+        "change": 0.145,
+        "change_pct": 4.15,
+        "trend": "上涨",
+        "source": "Sina Finance"
+      },
+      "previous_session": {
+        "date": "2026-12-31",
+        "close": 3.64,
+        "previous_close": 3.495,
+        "change": 0.145,
+        "change_pct": 4.15,
+        "volume": 126627877,
+        "source": "Sina Finance",
+        "source_symbol": "hk09660",
+        "source_url": "https://hq.sinajs.cn/list=hk09660",
+        "open": 3.485,
+        "high": 3.715,
+        "low": 3.435,
+        "raw_name": "地平线机器人－Ｗ"
+      },
+      "fundamentals": {
+        "volume": 126627877
+      },
+      "market_data_source": "Sina Finance",
+      "market_data_notes": [
+        "配置为优先使用新浪财经行情"
+      ],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 09660.HK",
+        "items": [],
+        "error": "所有新闻源在当前窗口内均无结果"
+      },
+      "industry_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 港股、A股、半导体（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "A股龙头下周大手笔分红，拟10派6元 - 同花顺财经",
+            "publisher": "同花顺财经",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5MktveTlaSV9pblZzQ09pZElUd1FLcVNiNzZZRmlQdUpjeW1kTEYzMGhLUmhEVjVEM2dRRm9MVzFEYXVscUZfVUtWaWRQY2IyMnNnTkRKLTlmYzVSTjZlcDl3?oc=5",
+            "published_at": "2027-01-02T15:25:28+08:00",
+            "published_display": "2027-01-02 15:25",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "电科网安深度分析：他是如何一步一步走妖的，主力考虑了哪些问题#a股##财经##美股# ​ - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOellVZkVsSEVacm1OX1Fha002ZkpGNzJfNjFDSWp3cDA5N2c3Rjl0Y3hZUDBsQ2pfdDUzUHExVm9mb1Z5YXNGRWhmS0tReTZFQXk5MGNERV8ycXNWU24zTkdjYzVvSUlucHMyMlFBMlFTbHYxYk5nUmJjSUhWRkFfWTZRNjE?oc=5",
+            "published_at": "2027-01-02T15:10:33+08:00",
+            "published_display": "2027-01-02 15:10",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "A股银行股，全线下跌 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tUjBndG5JczRvWmcydUd2VlFMcEtKQUllV1o2MzdQMFhuSkw4UHhsZF9zN3NrQ1hYdEdFenhobzdvTHlrN3ptVzNZMHlVd00tRlhSQm1VY0lSN0JZOWRGazdwS0hQRW1BYXA0V0ZTOV83QQ?oc=5",
+            "published_at": "2027-01-02T14:50:00+08:00",
+            "published_display": "2027-01-02 14:50",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "京东方要打一场硬仗了 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLVh4aWhPTmg3QWswMGFkbml4b2p6b0lrOWRSdHR1blJaUHJoV2drRFFhT3ZNUlpGTmdfQm53bFByY0hPVnc1bmlBa2RWRGJVelJJSjhMWGNIZ0FKRWZId0JhSmxvbWRzU3BTVW1RdmpFVXRDdGlTb19IMHFKNXhMbmZNSQ?oc=5",
+            "published_at": "2027-01-02T14:20:00+08:00",
+            "published_display": "2027-01-02 14:20",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "A股含科量提升A股现金分红连续五年超2万亿 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHRNT2ZsYURiTVNVekJyOHQzcEFXOXdVUklXSWxtV3JRVGlsQUtXVGFCR3BaQV91emEtdEJ3d0p5V0VrYzBMdWJZeFFqSkwydGhZZmtEMXZWaHUtVWVQSTNONF9YTjZrQUVvbldtRXNtMEVsOTFHdXlKWU92NTdjNHFTTQ?oc=5",
+            "published_at": "2027-01-02T14:06:30+08:00",
+            "published_display": "2027-01-02 14:06",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "2026年A股融资净偿还排名 融资客撤离光模块赛道 - 证券时报网",
+            "publisher": "证券时报网",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ONjdpUDB2dU14ZTVMZWkyZVFHUWV5cm8xaVdHcFJrajktaU0zRDBUUVEyb2tXNFJMeTRMRlhjaEFhMjlpNVhpaUhScVJxeEE4Ym15elF4OWY0Yk1MaVE?oc=5",
+            "published_at": "2027-01-02T13:59:00+08:00",
+            "published_display": "2027-01-02 13:59",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "2026年A股融资净买入排名 6股获融资客净买入超20亿元 - 证券时报网",
+            "publisher": "证券时报网",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40bmFqT1VzZnlUR3BwUmlkUWpTUm1lVTNrSEVYQnJBbVA3cVBGdEV3enM0V3VheGJzcUZsYmptUkJNOTlLZFFrcFlydGR1akFnMGIzeWxhdHNkT1pfd2c?oc=5",
+            "published_at": "2027-01-02T13:59:00+08:00",
+            "published_display": "2027-01-02 13:59",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "2026湘股涨跌红绿榜：谁是涨幅王，谁上了跌幅榜？ - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTJ6eFdVczBmUkcwNllwV1FDejhSTHBsX1VpUnAxdjQ5MXpvNzM4RTA5eE9UdG9rb1lpV2pDR1M2bnc1YTN3aTRZX2pSbko3dVA2YjFkRkpEZzZyeFV3cVFVczdpbGJwb1VueHdTSnY5TC04b1NIWDFnbHVKaU15SFRiUC01QVRFYXBsX01MM0JDVXNMdVE?oc=5",
+            "published_at": "2027-01-02T13:52:00+08:00",
+            "published_display": "2027-01-02 13:52",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2027-01-01 16:00:00 CST",
+          "end": "2027-01-02 15:33:31 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘涨幅 4.15%，短线动能偏强",
+        "窗口期内抓取到 8 条行业消息，需关注板块情绪"
+      ]
+    },
+    {
+      "company_id": "sanan",
+      "company_name": "三安光电",
+      "ticker": "600703.SS",
+      "market": "A股",
+      "industry": "LED芯片/化合物半导体",
+      "analysis_focus": [
+        "LED芯片",
+        "化合物半导体",
+        "Mini/Micro LED",
+        "碳化硅"
+      ],
+      "analysis_date": "2027-01-02",
+      "analysis_time": "2027-01-02 15:33:31 CST",
+      "news_window": {
+        "start": "2027-01-01 15:00:00 CST",
+        "end": "2027-01-02 15:33:31 CST"
+      },
+      "success": true,
+      "history": [
+        {
+          "date": "2026-12-18",
+          "open": 8.130000114440918,
+          "high": 8.489999771118164,
+          "low": 7.829999923706055,
+          "close": 7.900000095367432,
+          "volume": 136125900
+        },
+        {
+          "date": "2026-12-21",
+          "open": 7.849999904632568,
+          "high": 8.029999732971191,
+          "low": 7.820000171661377,
+          "close": 7.989999771118164,
+          "volume": 68953083
+        },
+        {
+          "date": "2026-12-22",
+          "open": 7.949999809265137,
+          "high": 7.980000019073486,
+          "low": 7.670000076293945,
+          "close": 7.679999828338623,
+          "volume": 70296826
+        },
+        {
+          "date": "2026-12-23",
+          "open": 7.679999828338623,
+          "high": 7.690000057220459,
+          "low": 7.340000152587891,
+          "close": 7.369999885559082,
+          "volume": 61521000
+        },
+        {
+          "date": "2026-12-24",
+          "open": 7.380000114440918,
+          "high": 7.420000076293945,
+          "low": 7.28000020980835,
+          "close": 7.300000190734863,
+          "volume": 45106549
+        },
+        {
+          "date": "2026-12-25",
+          "open": 7.289999961853027,
+          "high": 7.420000076293945,
+          "low": 7.059999942779541,
+          "close": 7.059999942779541,
+          "volume": 60646843
+        },
+        {
+          "date": "2026-12-28",
+          "open": 7.03000020980835,
+          "high": 7.190000057220459,
+          "low": 7.0,
+          "close": 7.110000133514404,
+          "volume": 41388996
+        },
+        {
+          "date": "2026-12-29",
+          "open": 7.079999923706055,
+          "high": 7.179999828338623,
+          "low": 6.940000057220459,
+          "close": 7.059999942779541,
+          "volume": 45897466
+        },
+        {
+          "date": "2026-12-30",
+          "open": 7.0,
+          "high": 7.090000152587891,
+          "low": 6.809999942779541,
+          "close": 6.880000114440918,
+          "volume": 52516711
+        },
+        {
+          "date": "2026-12-31",
+          "open": 6.869999885559082,
+          "high": 6.989999771118164,
+          "low": 6.860000133514404,
+          "close": 6.980000019073486,
+          "volume": 44043392
+        }
+      ],
+      "price": {
+        "current": 6.98,
+        "previous": 6.88,
+        "change": 0.1,
+        "change_pct": 1.45,
+        "trend": "上涨"
+      },
+      "previous_session": {
+        "date": "2026-12-31",
+        "close": 6.98,
+        "previous_close": 6.88,
+        "change": 0.1,
+        "change_pct": 1.45,
+        "volume": 44043392
+      },
+      "fundamentals": {
+        "market_cap": 34823348224,
+        "pe_ratio": null,
+        "pb_ratio": 0.9484984,
+        "dividend_yield": 0.0,
+        "beta": 1.2,
+        "volume": 44043392,
+        "avg_volume": 72109825,
+        "currency": "CNY"
+      },
+      "market_data_source": "Yahoo Finance / yfinance",
+      "market_data_notes": [],
+      "company_news": {
+        "provider": "yfinance",
+        "source": "yfinance news: 600703.SS",
+        "items": [],
+        "error": "所有新闻源在当前窗口内均无结果"
+      },
+      "industry_news": {
+        "provider": "google-news-rss",
+        "source": "Google 新闻 RSS: 港股、A股、半导体（yfinance 无结果，已回退）",
+        "items": [
+          {
+            "title": "A股龙头下周大手笔分红，拟10派6元 - 同花顺财经",
+            "publisher": "同花顺财经",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5MktveTlaSV9pblZzQ09pZElUd1FLcVNiNzZZRmlQdUpjeW1kTEYzMGhLUmhEVjVEM2dRRm9MVzFEYXVscUZfVUtWaWRQY2IyMnNnTkRKLTlmYzVSTjZlcDl3?oc=5",
+            "published_at": "2027-01-02T15:25:28+08:00",
+            "published_display": "2027-01-02 15:25",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "电科网安深度分析：他是如何一步一步走妖的，主力考虑了哪些问题#a股##财经##美股# ​ - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOellVZkVsSEVacm1OX1Fha002ZkpGNzJfNjFDSWp3cDA5N2c3Rjl0Y3hZUDBsQ2pfdDUzUHExVm9mb1Z5YXNGRWhmS0tReTZFQXk5MGNERV8ycXNWU24zTkdjYzVvSUlucHMyMlFBMlFTbHYxYk5nUmJjSUhWRkFfWTZRNjE?oc=5",
+            "published_at": "2027-01-02T15:10:33+08:00",
+            "published_display": "2027-01-02 15:10",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "A股银行股，全线下跌 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tUjBndG5JczRvWmcydUd2VlFMcEtKQUllV1o2MzdQMFhuSkw4UHhsZF9zN3NrQ1hYdEdFenhobzdvTHlrN3ptVzNZMHlVd00tRlhSQm1VY0lSN0JZOWRGazdwS0hQRW1BYXA0V0ZTOV83QQ?oc=5",
+            "published_at": "2027-01-02T14:50:00+08:00",
+            "published_display": "2027-01-02 14:50",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "京东方要打一场硬仗了 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLVh4aWhPTmg3QWswMGFkbml4b2p6b0lrOWRSdHR1blJaUHJoV2drRFFhT3ZNUlpGTmdfQm53bFByY0hPVnc1bmlBa2RWRGJVelJJSjhMWGNIZ0FKRWZId0JhSmxvbWRzU3BTVW1RdmpFVXRDdGlTb19IMHFKNXhMbmZNSQ?oc=5",
+            "published_at": "2027-01-02T14:20:00+08:00",
+            "published_display": "2027-01-02 14:20",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "A股含科量提升A股现金分红连续五年超2万亿 - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHRNT2ZsYURiTVNVekJyOHQzcEFXOXdVUklXSWxtV3JRVGlsQUtXVGFCR3BaQV91emEtdEJ3d0p5V0VrYzBMdWJZeFFqSkwydGhZZmtEMXZWaHUtVWVQSTNONF9YTjZrQUVvbldtRXNtMEVsOTFHdXlKWU92NTdjNHFTTQ?oc=5",
+            "published_at": "2027-01-02T14:06:30+08:00",
+            "published_display": "2027-01-02 14:06",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "2026年A股融资净偿还排名 融资客撤离光模块赛道 - 证券时报网",
+            "publisher": "证券时报网",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ONjdpUDB2dU14ZTVMZWkyZVFHUWV5cm8xaVdHcFJrajktaU0zRDBUUVEyb2tXNFJMeTRMRlhjaEFhMjlpNVhpaUhScVJxeEE4Ym15elF4OWY0Yk1MaVE?oc=5",
+            "published_at": "2027-01-02T13:59:00+08:00",
+            "published_display": "2027-01-02 13:59",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "2026年A股融资净买入排名 6股获融资客净买入超20亿元 - 证券时报网",
+            "publisher": "证券时报网",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40bmFqT1VzZnlUR3BwUmlkUWpTUm1lVTNrSEVYQnJBbVA3cVBGdEV3enM0V3VheGJzcUZsYmptUkJNOTlLZFFrcFlydGR1akFnMGIzeWxhdHNkT1pfd2c?oc=5",
+            "published_at": "2027-01-02T13:59:00+08:00",
+            "published_display": "2027-01-02 13:59",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          },
+          {
+            "title": "2026湘股涨跌红绿榜：谁是涨幅王，谁上了跌幅榜？ - 新浪网",
+            "publisher": "新浪网",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTJ6eFdVczBmUkcwNllwV1FDejhSTHBsX1VpUnAxdjQ5MXpvNzM4RTA5eE9UdG9rb1lpV2pDR1M2bnc1YTN3aTRZX2pSbko3dVA2YjFkRkpEZzZyeFV3cVFVczdpbGJwb1VueHdTSnY5TC04b1NIWDFnbHVKaU15SFRiUC01QVRFYXBsX01MM0JDVXNMdVE?oc=5",
+            "published_at": "2027-01-02T13:52:00+08:00",
+            "published_display": "2027-01-02 13:52",
+            "source": "google-news-rss",
+            "source_symbol": ""
+          }
+        ],
+        "error": null,
+        "window": {
+          "start": "2027-01-01 16:00:00 CST",
+          "end": "2027-01-02 15:33:31 CST"
+        }
+      },
+      "conclusion": [
+        "上一交易日收盘波动 1.45%，价格相对平稳",
+        "窗口期内抓取到 8 条行业消息，需关注板块情绪"
+      ]
+    }
+  ]
+}
